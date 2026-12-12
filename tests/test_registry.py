@@ -95,5 +95,29 @@ def test_registry_loads_repository_sources() -> None:
     sources = {s.id: s for s in load_sources(root)}
     assert sources["lotte-himart"].kind == "official_chain"
     assert sources["gentle-monster"].kind == "official_chain"
+    assert sources["gentle-monster"].status == "trial_confirmed"
+    assert sources["samsung-store"].kind == "official_list"
     assert sources["papyrus"].kind == "official_list"
     assert sources["electro-mart"].kind == "official_list"
+
+
+def test_registry_chain_status_is_optional(tmp_path: pathlib.Path) -> None:
+    _write_source(tmp_path, "fake-mart", _chain())
+    (source,) = load_sources(tmp_path)
+    assert source.status == ""
+
+
+def test_registry_chain_accepts_list_status(tmp_path: pathlib.Path) -> None:
+    data = _chain()
+    data["status"] = "trial_confirmed"
+    _write_source(tmp_path, "fake-mart", data)
+    (source,) = load_sources(tmp_path)
+    assert source.status == "trial_confirmed"
+
+
+def test_registry_chain_status_unknown_value_raises(tmp_path: pathlib.Path) -> None:
+    data = _chain()
+    data["status"] = "checking"
+    _write_source(tmp_path, "fake-mart", data)
+    with pytest.raises(ValueError, match="status"):
+        load_sources(tmp_path)

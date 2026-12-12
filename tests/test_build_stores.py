@@ -115,6 +115,25 @@ def test_build_chain_store_fields_and_checking_status(tmp_path: pathlib.Path) ->
     assert store.geo == Geo(lat=37.5, lng=127.0, level="building")
 
 
+def test_build_chain_status_from_source_overrides_checking(tmp_path: pathlib.Path) -> None:
+    confirmed = Source(
+        id="fake-mart",
+        name="가짜마트",
+        kind="official_chain",
+        products=("ray-ban-meta",),
+        basis_url=BASIS,
+        basis_note="테스트",
+        raw_file="fake-mart_stores",
+        locator_url=LOCATOR,
+        status="trial_confirmed",
+    )
+    _write_raw(tmp_path, "fake-mart_stores_2026-12-11.json", [_road_row()])
+    stores, errors, _report = build_stores([confirmed], tmp_path, KR, _road_at, _no_jibun, [])
+    assert errors == []
+    (cell,) = stores[0].products
+    assert (cell.status, cell.evidence_url) == ("trial_confirmed", BASIS)
+
+
 def test_build_uses_only_newest_raw_file(tmp_path: pathlib.Path) -> None:
     _write_raw(
         tmp_path,

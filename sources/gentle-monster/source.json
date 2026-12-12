@@ -8,5 +8,6 @@
   "raw_file": "gentle-monster_stores",
   "basis_url": "https://news.samsung.com/kr/삼성전자-구글·젠틀몬스터·워비파커와-협업한-인",
   "locator_url": "https://www.gentlemonster.com/kr/ko/stores",
-  "basis_note": "삼성 보도자료 — 젠틀몬스터 매장 판매 · 체인 매장 찾기(공식 사이트) 목록으로 매장을 만든다"
+  "basis_note": "삼성 보도자료 — 젠틀몬스터 전국 매장에서 체험 · 구매 가능(12-10부터), 매장 목록은 체인 매장 찾기",
+  "status": "trial_confirmed"
 }

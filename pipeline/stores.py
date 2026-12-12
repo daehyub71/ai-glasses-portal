@@ -339,7 +339,8 @@ def make_chain_store(
 ) -> Store | None:
     """공식 매장 찾기 한 줄을 매장 레코드로 바꾼다. 판매 제품이 하나도 없으면 None.
 
-    제품 칸은 모두 checking(취급 확인 중)이고 근거 주소는 체인의 basis_url 이다.
+    제품 칸 상태는 체인 정의의 status 가 있으면 그 값, 없으면 checking(취급 확인 중)이다.
+    근거 주소는 체인의 basis_url 이다.
     매장 주소 칸은 도로명이면 도로명, 지번이면 지번 문자열이다.
 
     Args:
@@ -355,7 +356,7 @@ def make_chain_store(
     """
     address = addr.address_road if isinstance(addr, RoadAddr) else addr.address
     products = tuple(
-        ProductStatus(pid, "checking", source.basis_url, checked_at.isoformat())
+        ProductStatus(pid, source.status or "checking", source.basis_url, checked_at.isoformat())
         for pid in source.products
         if pid in product_ids
     )

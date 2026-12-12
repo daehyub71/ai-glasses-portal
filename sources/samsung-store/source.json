@@ -1,0 +1,10 @@
+{
+ "id": "samsung-store",
+ "name": "삼성스토어",
+ "kind": "official_list",
+ "products": [
+  "samsung-gentle-monster"
+ ],
+ "basis_url": "https://news.samsung.com/kr/삼성전자-구글·젠틀몬스터·워비파커와-협업한-인",
+ "basis_note": "삼성 보도자료 — 삼성 강남 · 삼성스토어 홍대점 등 삼성전자 매장에서 체험"
+}

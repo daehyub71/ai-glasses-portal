@@ -31,6 +31,8 @@ class Source:
         basis_note: 근거 설명.
         raw_file: 원본 파일 이름 접두어(예: lotte-himart_stores). official_chain 만 쓴다.
         locator_url: 체인 매장 찾기 주소(매장의 source_url). official_chain 만 쓴다.
+        status: 체인 전체 판매 상태(선택). 있으면 체인 매장의 제품 칸에 그대로 쓴다
+            (LIST_STATUSES 중 하나). 없으면 checking. official_chain 만 쓴다.
     """
 
     id: str
@@ -41,6 +43,7 @@ class Source:
     basis_note: str
     raw_file: str = ""
     locator_url: str = ""
+    status: str = ""
 
 
 def _parse(folder: str, data: dict[str, object]) -> Source:
@@ -87,6 +90,12 @@ def _parse(folder: str, data: dict[str, object]) -> Source:
     source_id = text("id")
     if source_id != folder:
         raise ValueError(f"{folder}/source.json: id({source_id})가 폴더 이름과 다르다")
+    status = text("status")
+    # schema 는 stores 를 가져오므로(순환), 값 검사는 함수 안에서 가져온다.
+    from pipeline.schema import LIST_STATUSES
+
+    if status and status not in LIST_STATUSES:
+        raise ValueError(f"{folder}/source.json: status {status!r} 는 허용 값 중 하나여야 한다")
     return Source(
         id=source_id,
         name=text("name"),
@@ -96,6 +105,7 @@ def _parse(folder: str, data: dict[str, object]) -> Source:
         basis_note=text("basis_note"),
         raw_file=text("raw_file"),
         locator_url=text("locator_url"),
+        status=status,
     )
 
 
