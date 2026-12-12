@@ -14,8 +14,8 @@
     {
       "binding": "DB",
       "database_name": "ai-glasses-portal-reports",
-      // 배포 때 `wrangler d1 create` 로 얻은 id 를 넣는다(저장소에는 자리표시만).
-      "database_id": "REPLACE_AT_DEPLOY"
+      // 12-12 대시보드에서 만든 D1 id(비밀값 아님 — 계정 API 토큰 없이는 쓸 수 없다).
+      "database_id": "4ef4bb6d-9839-42b6-acb6-d5615e24d7d1"
     }
   ],
   "vars": {
