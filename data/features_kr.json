@@ -1,0 +1,450 @@
+[
+  {
+    "product_id": "rokid-glasses",
+    "feature": "korean_voice_assistant",
+    "status": "checking",
+    "note": "음성 AI 비서 문구만 있고 한국어 지원 여부 미확인",
+    "source_url": null,
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "rokid-glasses",
+    "feature": "live_translation",
+    "status": "works",
+    "note": "실시간 번역·자막 문구(공식몰)",
+    "source_url": "https://kr.rokid.com/shop/?idx=3",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "rokid-glasses",
+    "feature": "navigation",
+    "status": "not",
+    "note": "국내에서는 내비게이션 기능이 작동하지 않음 (구글 지도 제한)",
+    "source_url": "https://kr.rokid.com/rokid-ai-glasses",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "rokid-glasses",
+    "feature": "photo_video",
+    "status": "works",
+    "note": "사진·영상 촬영 문구(공식몰)",
+    "source_url": "https://kr.rokid.com/shop/?idx=3",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "rokid-glasses",
+    "feature": "calls_messages",
+    "status": "works",
+    "note": "블루투스 통화 4시간 (공식 페이지)",
+    "source_url": "https://kr.rokid.com/rokid-ai-glasses",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "rokid-glasses",
+    "feature": "music",
+    "status": "works",
+    "note": "블루투스 음악 6시간 연속 재생 (공식 페이지)",
+    "source_url": "https://kr.rokid.com/rokid-ai-glasses",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "rokid-glasses",
+    "feature": "companion_app_kr",
+    "status": "works",
+    "note": "공식 FAQ: 네, 한국어를 지원합니다",
+    "source_url": "https://kr.rokid.com/rokid-ai-glasses",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "ray-ban-meta",
+    "feature": "korean_voice_assistant",
+    "status": "checking",
+    "note": "Meta AI 음성 대화 문구, 한국어 음성 명령 범위 미확인",
+    "source_url": null,
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "ray-ban-meta",
+    "feature": "live_translation",
+    "status": "works",
+    "note": "한국어 포함 20개 언어 실시간 번역 (메타 뉴스룸 2026-07-06)",
+    "source_url": "https://about.fb.com/ko/news/2026/07/korean-live-translation-comes-to-ray-ban-meta-and-oakley-meta/",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "ray-ban-meta",
+    "feature": "navigation",
+    "status": "checking",
+    "note": "길 안내 문구 미확인",
+    "source_url": null,
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "ray-ban-meta",
+    "feature": "photo_video",
+    "status": "works",
+    "note": "3K UHD 동영상 및 사진 촬영",
+    "source_url": "https://www.meta.com/kr/ai-glasses/ray-ban-meta/",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "ray-ban-meta",
+    "feature": "calls_messages",
+    "status": "works",
+    "note": "문자·음성 메시지 발송, 전화 걸기·받기 문구",
+    "source_url": "https://www.meta.com/kr/ai-glasses/ray-ban-meta/",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "ray-ban-meta",
+    "feature": "music",
+    "status": "works",
+    "note": "Spotify 등 앱 연결 핸즈프리 재생 문구",
+    "source_url": "https://www.meta.com/kr/ai-glasses/ray-ban-meta/",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "ray-ban-meta",
+    "feature": "companion_app_kr",
+    "status": "checking",
+    "note": "Meta AI 앱 필요 문구만, 한국어 지원 문구 없음",
+    "source_url": null,
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "oakley-meta-hstn",
+    "feature": "korean_voice_assistant",
+    "status": "checking",
+    "note": "Meta AI 음성 대화 문구, 한국어 범위 미확인",
+    "source_url": null,
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "oakley-meta-hstn",
+    "feature": "live_translation",
+    "status": "works",
+    "note": "한국어 포함 실시간 번역 (메타 뉴스룸 2026-07-06)",
+    "source_url": "https://about.fb.com/ko/news/2026/07/korean-live-translation-comes-to-ray-ban-meta-and-oakley-meta/",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "oakley-meta-hstn",
+    "feature": "navigation",
+    "status": "checking",
+    "note": "길 안내 문구 미확인",
+    "source_url": null,
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "oakley-meta-hstn",
+    "feature": "photo_video",
+    "status": "works",
+    "note": "12MP 카메라로 3K 영상·사진 촬영 문구",
+    "source_url": "https://www.meta.com/kr/ai-glasses/oakley-meta-hstn/",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "oakley-meta-hstn",
+    "feature": "calls_messages",
+    "status": "works",
+    "note": "메시지 발송 및 안경에서 전화 받기 문구",
+    "source_url": "https://www.meta.com/kr/ai-glasses/oakley-meta-hstn/",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "oakley-meta-hstn",
+    "feature": "music",
+    "status": "works",
+    "note": "오픈 이어 스피커 음악·팟캐스트 재생 문구",
+    "source_url": "https://www.meta.com/kr/ai-glasses/oakley-meta-hstn/",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "oakley-meta-hstn",
+    "feature": "companion_app_kr",
+    "status": "checking",
+    "note": "Meta AI 앱 필요 문구만, 한국어 지원 문구 없음",
+    "source_url": null,
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "even-g2",
+    "feature": "korean_voice_assistant",
+    "status": "checking",
+    "note": "공식 페이지에서 음성 비서 문구 미확인",
+    "source_url": null,
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "even-g2",
+    "feature": "live_translation",
+    "status": "checking",
+    "note": "공식 페이지 문구 미확인 (블로그 기사 미검증)",
+    "source_url": null,
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "even-g2",
+    "feature": "navigation",
+    "status": "checking",
+    "note": "길 안내 문구 미확인",
+    "source_url": null,
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "even-g2",
+    "feature": "photo_video",
+    "status": "checking",
+    "note": "카메라 유무 공식 확인 못함",
+    "source_url": null,
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "even-g2",
+    "feature": "calls_messages",
+    "status": "checking",
+    "note": "통화·메시지 문구 미확인",
+    "source_url": null,
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "even-g2",
+    "feature": "music",
+    "status": "checking",
+    "note": "음악 기능 문구 미확인",
+    "source_url": null,
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "even-g2",
+    "feature": "companion_app_kr",
+    "status": "checking",
+    "note": "전용 앱 한국어 지원 미확인",
+    "source_url": null,
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "samsung-gentle-monster",
+    "feature": "korean_voice_assistant",
+    "status": "checking",
+    "note": "제미나이 탑재 문구, 한국어 음성 지원 범위 미확인",
+    "source_url": null,
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "samsung-gentle-monster",
+    "feature": "live_translation",
+    "status": "checking",
+    "note": "보도자료는 메뉴 번역 예시만, 실시간 번역 명시 없음",
+    "source_url": "https://news.samsung.com/kr/삼성전자-구글·젠틀몬스터·워비파커와-협업한-인",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "samsung-gentle-monster",
+    "feature": "navigation",
+    "status": "checking",
+    "note": "보도자료의 지도 앱 길 안내는 글로벌 공통 문구, 국내 동작 미확인",
+    "source_url": null,
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "samsung-gentle-monster",
+    "feature": "photo_video",
+    "status": "works",
+    "note": "1,200만 화소 사진·HDR 동영상 촬영 (보도자료)",
+    "source_url": "https://news.samsung.com/kr/삼성전자-구글·젠틀몬스터·워비파커와-협업한-인",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "samsung-gentle-monster",
+    "feature": "calls_messages",
+    "status": "works",
+    "note": "통화 · 음성으로 메시지 답장 (보도자료)",
+    "source_url": "https://news.samsung.com/kr/삼성전자-구글·젠틀몬스터·워비파커와-협업한-인",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "samsung-gentle-monster",
+    "feature": "music",
+    "status": "works",
+    "note": "개방형 스피커로 미디어 감상 (보도자료)",
+    "source_url": "https://news.samsung.com/kr/삼성전자-구글·젠틀몬스터·워비파커와-협업한-인",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "samsung-gentle-monster",
+    "feature": "companion_app_kr",
+    "status": "checking",
+    "note": "갤럭시 폰 연동 · 삼성 노트 저장만, 전용 앱 · 한국어 문구 없음",
+    "source_url": null,
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "oakley-meta-vanguard",
+    "feature": "korean_voice_assistant",
+    "status": "checking",
+    "note": "공식 확인 안 됨",
+    "source_url": null,
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "oakley-meta-vanguard",
+    "feature": "navigation",
+    "status": "checking",
+    "note": "공식 확인 안 됨",
+    "source_url": null,
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "oakley-meta-vanguard",
+    "feature": "photo_video",
+    "status": "checking",
+    "note": "공식 확인 안 됨",
+    "source_url": null,
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "oakley-meta-vanguard",
+    "feature": "calls_messages",
+    "status": "checking",
+    "note": "공식 확인 안 됨",
+    "source_url": null,
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "oakley-meta-vanguard",
+    "feature": "music",
+    "status": "checking",
+    "note": "공식 확인 안 됨",
+    "source_url": null,
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "oakley-meta-vanguard",
+    "feature": "companion_app_kr",
+    "status": "checking",
+    "note": "공식 확인 안 됨",
+    "source_url": null,
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "oakley-meta-vanguard",
+    "feature": "live_translation",
+    "status": "works",
+    "note": "한국어 포함 실시간 번역 (메타 뉴스룸 2026-07-06)",
+    "source_url": "https://about.fb.com/ko/news/2026/07/korean-live-translation-comes-to-ray-ban-meta-and-oakley-meta/",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "meta-glasses",
+    "feature": "korean_voice_assistant",
+    "status": "checking",
+    "note": "공식 페이지 사양 확인 안 됨",
+    "source_url": null,
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "meta-glasses",
+    "feature": "live_translation",
+    "status": "checking",
+    "note": "공식 페이지 사양 확인 안 됨",
+    "source_url": null,
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "meta-glasses",
+    "feature": "navigation",
+    "status": "checking",
+    "note": "공식 페이지 사양 확인 안 됨",
+    "source_url": null,
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "meta-glasses",
+    "feature": "photo_video",
+    "status": "checking",
+    "note": "공식 페이지 사양 확인 안 됨",
+    "source_url": null,
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "meta-glasses",
+    "feature": "calls_messages",
+    "status": "checking",
+    "note": "공식 페이지 사양 확인 안 됨",
+    "source_url": null,
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "meta-glasses",
+    "feature": "music",
+    "status": "checking",
+    "note": "공식 페이지 사양 확인 안 됨",
+    "source_url": null,
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "meta-glasses",
+    "feature": "companion_app_kr",
+    "status": "checking",
+    "note": "공식 페이지 사양 확인 안 됨",
+    "source_url": null,
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "rokid-glasses-style",
+    "feature": "korean_voice_assistant",
+    "status": "checking",
+    "note": "음성 비서 문구만, 한국어 지원 미확인",
+    "source_url": null,
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "rokid-glasses-style",
+    "feature": "live_translation",
+    "status": "checking",
+    "note": "공식 페이지에 번역 문구 없음",
+    "source_url": null,
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "rokid-glasses-style",
+    "feature": "navigation",
+    "status": "checking",
+    "note": "공식 페이지에 길 안내 문구 없음",
+    "source_url": null,
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "rokid-glasses-style",
+    "feature": "photo_video",
+    "status": "checking",
+    "note": "1인칭 시점 촬영 문구만, 화소 미확인",
+    "source_url": null,
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "rokid-glasses-style",
+    "feature": "calls_messages",
+    "status": "works",
+    "note": "AI 음성 비서 · 음악 · 통화 문구 (공식몰)",
+    "source_url": "https://kr.rokid.com/shop",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "rokid-glasses-style",
+    "feature": "music",
+    "status": "works",
+    "note": "AI 음성 비서 · 음악 · 통화 문구 (공식몰)",
+    "source_url": "https://kr.rokid.com/shop",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "product_id": "rokid-glasses-style",
+    "feature": "companion_app_kr",
+    "status": "checking",
+    "note": "전용 앱 · 한국어 문구 없음",
+    "source_url": null,
+    "checked_at": "2026-12-11"
+  }
+]

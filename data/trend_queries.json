@@ -1,0 +1,90 @@
+{
+ "anchor": {
+  "id": "_topic",
+  "name": "AI 안경(전체)",
+  "keywords": [
+   "AI 안경",
+   "AI안경",
+   "스마트 안경",
+   "스마트안경",
+   "AI 글래스",
+   "스마트 글래스"
+  ]
+ },
+ "groups": [
+  {
+   "id": "samsung-gentle-monster",
+   "name": "삼성 × 젠틀몬스터",
+   "keywords": [
+    "삼성 AI 안경",
+    "삼성 스마트 안경",
+    "젠틀몬스터 AI 안경",
+    "젠틀몬스터 인텔리전트 아이웨어",
+    "갤럭시 글래스"
+   ]
+  },
+  {
+   "id": "ray-ban-meta",
+   "name": "레이밴 메타",
+   "keywords": [
+    "레이밴 메타",
+    "레이벤 메타",
+    "레이밴 메타 글래스",
+    "레이밴 스마트 안경"
+   ]
+  },
+  {
+   "id": "oakley-meta-hstn",
+   "name": "오클리 메타 HSTN",
+   "keywords": [
+    "오클리 메타",
+    "오클리 메타 HSTN",
+    "오클리 스마트 안경"
+   ]
+  },
+  {
+   "id": "oakley-meta-vanguard",
+   "name": "오클리 메타 뱅가드",
+   "keywords": [
+    "오클리 메타 뱅가드",
+    "오클리 뱅가드"
+   ]
+  },
+  {
+   "id": "meta-glasses",
+   "name": "메타 글래스",
+   "keywords": [
+    "메타 어드밴처러",
+    "메타 글래스 어드밴처러"
+   ]
+  },
+  {
+   "id": "rokid-glasses",
+   "name": "로키드 글래스",
+   "keywords": [
+    "로키드 글래스",
+    "로키드 AI 안경",
+    "Rokid Glasses",
+    "로키드"
+   ]
+  },
+  {
+   "id": "rokid-glasses-style",
+   "name": "로키드 글래스 스타일",
+   "keywords": [
+    "로키드 스타일",
+    "로키드 글래스 스타일"
+   ]
+  },
+  {
+   "id": "even-g2",
+   "name": "이븐 리얼리티스 G2",
+   "keywords": [
+    "이븐 리얼리티스",
+    "이븐 G2",
+    "이븐 리얼리티스 G2",
+    "Even G2"
+   ]
+  }
+ ]
+}

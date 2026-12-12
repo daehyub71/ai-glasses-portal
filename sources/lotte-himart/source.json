@@ -1,0 +1,13 @@
+{
+  "id": "lotte-himart",
+  "name": "롯데하이마트",
+  "kind": "official_chain",
+  "products": [
+    "ray-ban-meta",
+    "oakley-meta-hstn"
+  ],
+  "raw_file": "lotte-himart_stores",
+  "basis_url": "https://www.meta.com/kr/ai-glasses/",
+  "locator_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+  "basis_note": "메타 한국 판매처 안내에 하이마트 표기 · 체인 매장 찾기(e-himart) 목록으로 매장을 만든다"
+}

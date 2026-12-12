@@ -1,0 +1,10 @@
+[
+  {"product_id": "ray-ban-meta", "all": ["레이밴"], "any": ["메타"], "exclude": ["디스플레이", "display"]},
+  {"product_id": "oakley-meta-vanguard", "all": ["뱅가드"], "any": [], "exclude": []},
+  {"product_id": "oakley-meta-hstn", "all": ["메타"], "any": ["하우스틴", "hstn"], "exclude": []},
+  {"product_id": "even-g2", "all": ["g2"], "any": ["이븐", "even"], "exclude": ["r1", "스마트링", "링"]},
+  {"product_id": "rokid-glasses-style", "all": ["스타일", "ai"], "any": ["rokid", "로키드"], "exclude": ["max", "스테이션", "station", "ar글래스"]},
+  {"product_id": "rokid-glasses", "all": ["ai"], "any": ["rokid", "로키드"], "exclude": ["스타일", "max", "스테이션", "station", "ar글래스"]},
+  {"product_id": "meta-glasses", "all": ["메타"], "any": ["어드밴처러", "퓨리", "노바", "카프리"], "exclude": []},
+  {"product_id": "samsung-gentle-monster", "all": ["인텔리전트"], "any": ["젠틀몬스터", "인텔리전트 아이웨어"], "exclude": []}
+]

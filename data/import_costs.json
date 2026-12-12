@@ -1,0 +1,301 @@
+[
+ {
+  "currency": "USD",
+  "estimates": [
+   {
+    "duty": 0,
+    "exempt": false,
+    "label": "관세 0%로 분류될 때",
+    "scenario_id": "zero",
+    "total": 582946,
+    "vat": 52995
+   },
+   {
+    "duty": 42396,
+    "exempt": false,
+    "label": "관세 8%로 분류될 때",
+    "scenario_id": "basic8",
+    "total": 629581,
+    "vat": 57234
+   }
+  ],
+  "fx": {
+   "as_of": "2026-12-11",
+   "krw": 1328.2
+  },
+  "model": "Halo",
+  "price": 399,
+  "product_id": "brilliant-labs-halo",
+  "rule_ids": [
+   "customs_fx",
+   "customs_value",
+   "duty_free_small",
+   "vat_base_import",
+   "vat_rate"
+  ],
+  "shipping_assumed": 0
+ },
+ {
+  "currency": "USD",
+  "estimates": [
+   {
+    "duty": 0,
+    "exempt": false,
+    "label": "관세 0%로 분류될 때",
+    "scenario_id": "zero",
+    "total": 582946,
+    "vat": 52995
+   },
+   {
+    "duty": 42396,
+    "exempt": false,
+    "label": "관세 8%로 분류될 때",
+    "scenario_id": "basic8",
+    "total": 629581,
+    "vat": 57234
+   }
+  ],
+  "fx": {
+   "as_of": "2026-12-11",
+   "krw": 1328.2
+  },
+  "model": "G2 (겨울 할인 표기: 정가 $599 → $399)",
+  "price": 399,
+  "product_id": "halliday-g2",
+  "rule_ids": [
+   "customs_fx",
+   "customs_value",
+   "duty_free_small",
+   "vat_base_import",
+   "vat_rate"
+  ],
+  "shipping_assumed": 0
+ },
+ {
+  "currency": "USD",
+  "estimates": [
+   {
+    "duty": 0,
+    "exempt": false,
+    "label": "관세 0%로 분류될 때",
+    "scenario_id": "zero",
+    "total": 436844,
+    "vat": 39713
+   },
+   {
+    "duty": 31770,
+    "exempt": false,
+    "label": "관세 8%로 분류될 때",
+    "scenario_id": "basic8",
+    "total": 471791,
+    "vat": 42890
+   }
+  ],
+  "fx": {
+   "as_of": "2026-12-11",
+   "krw": 1328.2
+  },
+  "model": "Looktech AI Glasses (사전 주문)",
+  "price": 299,
+  "product_id": "looktech-ai-glasses",
+  "rule_ids": [
+   "customs_fx",
+   "customs_value",
+   "duty_free_small",
+   "vat_base_import",
+   "vat_rate"
+  ],
+  "shipping_assumed": 0
+ },
+ {
+  "currency": "USD",
+  "estimates": [
+   {
+    "duty": 0,
+    "exempt": false,
+    "label": "관세 0%로 분류될 때",
+    "scenario_id": "zero",
+    "total": 363793,
+    "vat": 33072
+   },
+   {
+    "duty": 26457,
+    "exempt": false,
+    "label": "관세 8%로 분류될 때",
+    "scenario_id": "basic8",
+    "total": 392895,
+    "vat": 35717
+   }
+  ],
+  "fx": {
+   "as_of": "2026-12-11",
+   "krw": 1328.2
+  },
+  "model": "Mentra Live 기본",
+  "price": 249,
+  "product_id": "mentra-live",
+  "rule_ids": [
+   "customs_fx",
+   "customs_value",
+   "duty_free_small",
+   "vat_base_import",
+   "vat_rate"
+  ],
+  "shipping_assumed": 0
+ },
+ {
+  "currency": "USD",
+  "estimates": [
+   {
+    "duty": 0,
+    "exempt": false,
+    "label": "관세 0%로 분류될 때",
+    "scenario_id": "zero",
+    "total": 1167354,
+    "vat": 106123
+   },
+   {
+    "duty": 84898,
+    "exempt": false,
+    "label": "관세 8%로 분류될 때",
+    "scenario_id": "basic8",
+    "total": 1260741,
+    "vat": 114612
+   }
+  ],
+  "fx": {
+   "as_of": "2026-12-11",
+   "krw": 1328.2
+  },
+  "model": "안경 + Neural Band (미국)",
+  "price": 799,
+  "product_id": "meta-ray-ban-display",
+  "rule_ids": [
+   "customs_fx",
+   "customs_value",
+   "duty_free_small",
+   "vat_base_import",
+   "vat_rate"
+  ],
+  "shipping_assumed": 0
+ },
+ {
+  "currency": "EUR",
+  "estimates": [],
+  "fx": null,
+  "model": "안경 + Neural Band (프랑스 · 이탈리아 · 독일)",
+  "price": 899,
+  "product_id": "meta-ray-ban-display",
+  "rule_ids": [],
+  "shipping_assumed": 0,
+  "skipped": "환율 없음"
+ },
+ {
+  "currency": "USD",
+  "estimates": [
+   {
+    "duty": 0,
+    "exempt": false,
+    "label": "관세 0%로 분류될 때",
+    "scenario_id": "zero",
+    "total": 1517998,
+    "vat": 137999
+   },
+   {
+    "duty": 110399,
+    "exempt": false,
+    "label": "관세 8%로 분류될 때",
+    "scenario_id": "basic8",
+    "total": 1639437,
+    "vat": 149039
+   }
+  ],
+  "fx": {
+   "as_of": "2026-12-11",
+   "krw": 1328.2
+  },
+  "model": "X3 Pro (정가 $1,299 · 할인가 $1,039)",
+  "price": 1039,
+  "product_id": "rayneo-x3-pro",
+  "rule_ids": [
+   "customs_fx",
+   "customs_value",
+   "duty_free_small",
+   "vat_base_import",
+   "vat_rate"
+  ],
+  "shipping_assumed": 0
+ },
+ {
+  "currency": "USD",
+  "estimates": [
+   {
+    "duty": 0,
+    "exempt": false,
+    "label": "관세 0%로 분류될 때",
+    "scenario_id": "zero",
+    "total": 290742,
+    "vat": 26431
+   },
+   {
+    "duty": 21144,
+    "exempt": false,
+    "label": "관세 8%로 분류될 때",
+    "scenario_id": "basic8",
+    "total": 314000,
+    "vat": 28545
+   }
+  ],
+  "fx": {
+   "as_of": "2026-12-11",
+   "krw": 1328.2
+  },
+  "model": "Xeon 선글라스 (부터)",
+  "price": 199,
+  "product_id": "solos-airgo-3",
+  "rule_ids": [
+   "customs_fx",
+   "customs_value",
+   "duty_free_small",
+   "vat_base_import",
+   "vat_rate"
+  ],
+  "shipping_assumed": 0
+ },
+ {
+  "currency": "USD",
+  "estimates": [
+   {
+    "duty": 0,
+    "exempt": false,
+    "label": "관세 0%로 분류될 때",
+    "scenario_id": "zero",
+    "total": 363793,
+    "vat": 33072
+   },
+   {
+    "duty": 26457,
+    "exempt": false,
+    "label": "관세 8%로 분류될 때",
+    "scenario_id": "basic8",
+    "total": 392895,
+    "vat": 35717
+   }
+  ],
+  "fx": {
+   "as_of": "2026-12-11",
+   "krw": 1328.2
+  },
+  "model": "Argon 안경 (부터)",
+  "price": 249,
+  "product_id": "solos-airgo-3",
+  "rule_ids": [
+   "customs_fx",
+   "customs_value",
+   "duty_free_small",
+   "vat_base_import",
+   "vat_rate"
+  ],
+  "shipping_assumed": 0
+ }
+]

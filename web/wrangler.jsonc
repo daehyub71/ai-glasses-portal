@@ -1,0 +1,26 @@
+{
+  // Cloudflare Workers 한 개: 정적 자산(out/) + /api/* 만 Worker 코드(제보 API).
+  // 배포 전 wrangler 문서와 키 이름을 대조한다(특히 assets · d1_databases · run_worker_first).
+  "name": "ai-glasses-portal",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./out",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "ai-glasses-portal-reports",
+      // 배포 때 `wrangler d1 create` 로 얻은 id 를 넣는다(저장소에는 자리표시만).
+      "database_id": "REPLACE_AT_DEPLOY"
+    }
+  ],
+  "vars": {
+    "PUBLISH_MODE": "immediate"
+  }
+  // 비밀값은 여기 적지 않는다. `wrangler secret put TURNSTILE_SECRET` 과
+  // `wrangler secret put RATE_SALT` 로 넣는다.
+}

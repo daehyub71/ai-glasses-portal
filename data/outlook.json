@@ -1,0 +1,138 @@
+[
+  {
+    "id": "apple-smart-glasses-2027",
+    "title": "애플 첫 스마트 안경",
+    "maker": "Apple",
+    "expected": "WWDC 2027 공개 · 2027년 말까지 소비자 출시 목표",
+    "kr_launch": "unknown",
+    "label": "press",
+    "summary": "블룸버그의 마크 거먼 보도에 따르면 애플은 2027년 WWDC에서 첫 스마트 안경을 공개하고, 소비자 출시는 2027년 말까지로 전해졌다. 카메라가 달리고 디스플레이는 없는 것으로 알려졌으며, 가격은 발표되지 않았다. 애플은 공식 확인하지 않았다.",
+    "sources": [
+      {
+        "url": "https://www.roadtovr.com/apples-smart-glasses-unveil-wwdc-2027-release-date/",
+        "kind": "press",
+        "note": "거먼(블룸버그) 보도 인용 — 본문 열어 확인, 애플 공식 확인 없음"
+      }
+    ],
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "samsung-display-ai-glasses-2027",
+    "title": "삼성 디스플레이형 AI 안경 (2세대)",
+    "maker": "Samsung Electronics",
+    "expected": "2027년 하반기 ~ 2028년 상반기 (보도 기준)",
+    "kr_launch": "unknown",
+    "label": "rumor",
+    "summary": "더 엘렉(The Elec)이 업계 소식통을 인용해 전한 내용으로, 0.2인치 이하 마이크로디스플레이(4비트 계조, 컬러 표시 가능성 언급)를 단 2세대 안경을 2027년 하반기~2028년 상반기 출시 목표로 개발 중이라고 한다. 삼성은 확인하지 않았다.",
+    "sources": [
+      {
+        "url": "https://www.androidauthority.com/samsung-smart-glasses-color-display-ai-glasses-3709358/",
+        "kind": "press",
+        "note": "원보도 The Elec(익명 업계 소식통) 인용 — 본문 열어 확인"
+      }
+    ],
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "meta-phoenix-mixed-reality-glasses",
+    "title": "메타 차세대 혼합현실 안경 'Phoenix'",
+    "maker": "Meta",
+    "expected": "2027년 상반기 (2026년 하반기에서 연기 보도)",
+    "kr_launch": "unknown",
+    "label": "press",
+    "summary": "비즈니스 인사이더는 2025년 12월 메타 내부 메모를 인용해, 차세대 혼합현실 안경 'Phoenix'가 2026년 하반기에서 2027년 상반기로 밀렸다고 보도했다. AI 안경보다는 혼합현실 기기에 가까우며, 메타의 공식 출시일 발표는 확인되지 않았다.",
+    "sources": [
+      {
+        "url": "https://www.androidcentral.com/apps-software/meta/meta-reportedly-pushes-the-release-of-new-mixed-reality-glasses-to-2027",
+        "kind": "press",
+        "note": "BI 2025-12 메모 인용 보도 — 본문 열어 확인"
+      }
+    ],
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "gucci-android-xr-glasses-2027",
+    "title": "구찌 안드로이드 XR 스마트 안경",
+    "maker": "Gucci (Kering) · Google",
+    "expected": "2027년 (아마)",
+    "kr_launch": "unknown",
+    "label": "rumor",
+    "summary": "케링 발언(2026년 4월)을 인용한 vr.org 보도(2026-05-03): 구찌가 2027년 안드로이드 XR 안경을 아마 낼 것이라고 전했다. 구글·케링 1차 자료는 확인하지 못했다.",
+    "sources": [
+      {
+        "url": "https://vr.org/articles/gucci-warby-parker-google-fashion-ar-glasses-race",
+        "kind": "press",
+        "note": "2차 보도 — 본문 열어 확인, 1차 출처 미확인"
+      }
+    ],
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "meta-ray-ban-display-2",
+    "title": "메타 레이밴 디스플레이 2세대 (Hypernova 2, 양안형 후보)",
+    "maker": "Meta",
+    "expected": "2027년 (Kuo 전망) — 2026년 출시 보도도 있어 엇갈림",
+    "kr_launch": "unknown",
+    "label": "press",
+    "summary": "밍치 궈(Ming-Chi Kuo)는 메타가 2027년 1세대 디스플레이 안경을 후속작으로 바꿀 것이라고 전망했다. 한편 디 인포메이션 보도를 인용한 기사는 같은 후속작이 2026년에 나온다고 전했다. 메타의 공식 발표는 확인되지 않았다.",
+    "sources": [
+      {
+        "url": "https://uploadvr.com/could-binocular-meta-ray-ban-display-successor-launch-2026",
+        "kind": "press",
+        "note": "검색 요약 기준 (원문 미열람) — 2026·2027 보도가 엇갈림"
+      }
+    ],
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "rokid-ai-subscription-2027",
+    "title": "로키드 AI 유료 구독 (클라우드 기능)",
+    "maker": "Rokid",
+    "expected": "2027-04-01부터 시작",
+    "kr_launch": "yes",
+    "label": "press",
+    "summary": "연합뉴스(2026-11-29, 로키드 오픈데이 서울): 2027년 4월 1일부터 실시간 번역 등 일부 클라우드 기능에 AI 유료 구독을 도입하며 기본 AI 질의응답은 무료를 유지한다고 전했다.",
+    "sources": [
+      {
+        "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1446585",
+        "kind": "press",
+        "note": "연합뉴스 기사 — 로키드 임원 인용"
+      }
+    ],
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "google-display-android-xr-2027",
+    "title": "구글 디스플레이형 안드로이드 XR 안경",
+    "maker": "Google",
+    "expected": "2027년 (정리 글 기준)",
+    "kr_launch": "unknown",
+    "label": "rumor",
+    "summary": "2026년 오디오 안경의 후속으로 디스플레이형 안경을 2027년 출시 목표라는 정리 글 보도. 1차 출처 없이 채용 공고 · 공급망 분석을 근거로 들었다. 가격 추정은 근거 없음.",
+    "sources": [
+      {
+        "url": "https://www.visiblecompute.com/blog/smart-glasses-release-timeline-2026-2027/",
+        "kind": "blog",
+        "note": "정리 글 — 2027 목표가 1차 출처 없이 인용됨"
+      }
+    ],
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "snap-specs-2027",
+    "title": "스냅 Specs 소비자 배송",
+    "maker": "Snap",
+    "expected": "2027년 초 배송분 (보도 기준)",
+    "kr_launch": "unknown",
+    "label": "press",
+    "summary": "우크라이나 매체 보도: 스냅 Specs 사전 주문 뒤 2027년 초 배송분이 도착한다고 전했다. 스냅 공식 발표 원문은 확인하지 못했다.",
+    "sources": [
+      {
+        "url": "https://ukrmedia.news/en/science-tech/ar-glasses-ai-wearables-snap-specs-xreal-aura-smart-rings/",
+        "kind": "press",
+        "note": "2차 보도 — 스냅 공식 자료 미확인"
+      }
+    ],
+    "checked_at": "2026-12-11"
+  }
+]

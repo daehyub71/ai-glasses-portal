@@ -1,0 +1,23 @@
+venv
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+# 원본 응답·주소 DB·개인 알림 설정은 저장소 밖(~/.cache/ai-glasses-portal/)에 둔다
+raw/
+*.sqlite
+*.db
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.daily.lock
+.verify/
+logs/
+node_modules/
+.next/
+out/
+.wrangler/
+.dev.vars
+.DS_Store
+.weekly.lock

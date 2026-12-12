@@ -1,0 +1,5639 @@
+[
+  {
+    "id": "blink-6f728b63",
+    "name": "블링크 안경 망원점",
+    "chain": "blink",
+    "address_road": "서울특별시 마포구 포은로 93-1",
+    "sido": "서울특별시",
+    "sgg": "마포구",
+    "geo": {
+      "lat": 37.55539972661658,
+      "lng": 126.9048661713648,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "even-g2",
+        "status": "purchase_confirmed",
+        "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "official_list",
+    "source_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "blink-8cf2478e",
+    "name": "블링크 안경 이태원점",
+    "chain": "blink",
+    "address_road": "서울특별시 용산구 이태원로20가길 9-5",
+    "sido": "서울특별시",
+    "sgg": "용산구",
+    "geo": {
+      "lat": 37.5338425775691,
+      "lng": 126.99275450900916,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "even-g2",
+        "status": "purchase_confirmed",
+        "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "official_list",
+    "source_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "blink-8d95e605",
+    "name": "블링크 안경 혜화점",
+    "chain": "blink",
+    "address_road": "서울특별시 종로구 창경궁로 271",
+    "sido": "서울특별시",
+    "sgg": "종로구",
+    "geo": {
+      "lat": 37.58546348902663,
+      "lng": 127.00061634104496,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "even-g2",
+        "status": "purchase_confirmed",
+        "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "official_list",
+    "source_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "electro-mart-3de43f30",
+    "name": "일렉트로마트 스타필드 고양점",
+    "chain": "electro-mart",
+    "address_road": "경기도 고양시 덕양구 고양대로 1955",
+    "sido": "경기도",
+    "sgg": "고양시 덕양구",
+    "geo": {
+      "lat": 37.646977059475965,
+      "lng": 126.89477800778646,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "even-g2",
+        "status": "purchase_confirmed",
+        "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "official_list",
+    "source_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "electro-mart-cabb750d",
+    "name": "일렉트로마트 스타필드 하남점",
+    "chain": "electro-mart",
+    "address_road": "경기도 하남시 미사대로 750",
+    "sido": "경기도",
+    "sgg": "하남시",
+    "geo": {
+      "lat": 37.54543649345036,
+      "lng": 127.22374044259111,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "even-g2",
+        "status": "purchase_confirmed",
+        "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "official_list",
+    "source_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "emart-728459a9",
+    "name": "이마트 광명소하점",
+    "chain": "emart",
+    "address_road": "경기도 광명시 소하로 97",
+    "sido": "경기도",
+    "sgg": "광명시",
+    "geo": {
+      "lat": 37.44663405195021,
+      "lng": 126.88458672495261,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "even-g2",
+        "status": "purchase_confirmed",
+        "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "official_list",
+    "source_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "emart-ee845bb7",
+    "name": "이마트 경기광주점",
+    "chain": "emart",
+    "address_road": "경기도 광주시 광주대로 30",
+    "sido": "경기도",
+    "sgg": "광주시",
+    "geo": {
+      "lat": 37.409636624498255,
+      "lng": 127.26122068550085,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "even-g2",
+        "status": "purchase_confirmed",
+        "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "official_list",
+    "source_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "emart-7ada6b77",
+    "name": "이마트 다산점",
+    "chain": "emart",
+    "address_road": "경기도 남양주시 도농로 24",
+    "sido": "경기도",
+    "sgg": "남양주시",
+    "geo": {
+      "lat": 37.6084824917791,
+      "lng": 127.15834678672596,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "even-g2",
+        "status": "purchase_confirmed",
+        "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "official_list",
+    "source_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "emart-1490ae7e",
+    "name": "이마트 이천점",
+    "chain": "emart",
+    "address_road": "경기도 이천시 이섭대천로 1440-50",
+    "sido": "경기도",
+    "sgg": "이천시",
+    "geo": {
+      "lat": 37.29349442810903,
+      "lng": 127.45887281047976,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "even-g2",
+        "status": "purchase_confirmed",
+        "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "official_list",
+    "source_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "emart-12bb9266",
+    "name": "이마트 자양점",
+    "chain": "emart",
+    "address_road": "서울특별시 광진구 아차산로 272",
+    "sido": "서울특별시",
+    "sgg": "광진구",
+    "geo": {
+      "lat": 37.538558297838776,
+      "lng": 127.07299623216103,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "even-g2",
+        "status": "purchase_confirmed",
+        "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "official_list",
+    "source_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "emart-4dbdafc3",
+    "name": "이마트 월계점",
+    "chain": "emart",
+    "address_road": "서울특별시 노원구 마들로3길 15",
+    "sido": "서울특별시",
+    "sgg": "노원구",
+    "geo": {
+      "lat": 37.626509332396715,
+      "lng": 127.06197973134196,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "even-g2",
+        "status": "purchase_confirmed",
+        "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "official_list",
+    "source_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "emart-9cc7e999",
+    "name": "이마트 창동점",
+    "chain": "emart",
+    "address_road": "서울특별시 도봉구 노해로65길 4",
+    "sido": "서울특별시",
+    "sgg": "도봉구",
+    "geo": {
+      "lat": 37.651636154013296,
+      "lng": 127.0466993267729,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "even-g2",
+        "status": "purchase_confirmed",
+        "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "official_list",
+    "source_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "emart-d27b7343",
+    "name": "이마트 가든5점",
+    "chain": "emart",
+    "address_road": "서울특별시 송파구 충민로 10",
+    "sido": "서울특별시",
+    "sgg": "송파구",
+    "geo": {
+      "lat": 37.47861727889354,
+      "lng": 127.11910668198935,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "even-g2",
+        "status": "purchase_confirmed",
+        "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "official_list",
+    "source_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "emart-f2562048",
+    "name": "이마트 영등포점",
+    "chain": "emart",
+    "address_road": "서울특별시 영등포구 영중로 15",
+    "sido": "서울특별시",
+    "sgg": "영등포구",
+    "geo": {
+      "lat": 37.517233259775466,
+      "lng": 126.90371602422258,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "even-g2",
+        "status": "purchase_confirmed",
+        "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "official_list",
+    "source_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "emart-a64e21cb",
+    "name": "이마트 은평점",
+    "chain": "emart",
+    "address_road": "서울특별시 은평구 은평로 111",
+    "sido": "서울특별시",
+    "sgg": "은평구",
+    "geo": {
+      "lat": 37.60037190164189,
+      "lng": 126.92017929459054,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "even-g2",
+        "status": "purchase_confirmed",
+        "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "official_list",
+    "source_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "emart-6d2d4510",
+    "name": "이마트 연수점",
+    "chain": "emart",
+    "address_road": "인천광역시 연수구 경원대로 184",
+    "sido": "인천광역시",
+    "sgg": "연수구",
+    "geo": {
+      "lat": 37.40421862768328,
+      "lng": 126.68111955879434,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "even-g2",
+        "status": "purchase_confirmed",
+        "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "official_list",
+    "source_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "eyedaq-25b6e420",
+    "name": "명동 아이닥안경",
+    "chain": "eyedaq",
+    "address_road": "서울특별시 중구 명동3길 6",
+    "sido": "서울특별시",
+    "sgg": "중구",
+    "geo": {
+      "lat": 37.563895257135314,
+      "lng": 126.98364136441883,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "rokid-glasses",
+        "status": "trial_confirmed",
+        "evidence_url": "https://kr.rokid.com/official-retailers",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "official_list",
+    "source_url": "https://kr.rokid.com/official-retailers",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "gentle-monster-3df6514b",
+    "name": "젠틀몬스터 현대 판교",
+    "chain": "gentle-monster",
+    "address_road": "경기도 성남시 분당구 판교역로146번길 20",
+    "sido": "경기도",
+    "sgg": "성남시 분당구",
+    "geo": {
+      "lat": 37.39279457723716,
+      "lng": 127.1120874828185,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "samsung-gentle-monster",
+        "status": "checking",
+        "evidence_url": "https://news.samsung.com/kr/삼성전자-구글·젠틀몬스터·워비파커와-협업한-인",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://www.gentlemonster.com/kr/ko/stores",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "gentle-monster-208692d4",
+    "name": "젠틀몬스터 갤러리아 광교",
+    "chain": "gentle-monster",
+    "address_road": "경기도 수원시 영통구 광교중앙로 124",
+    "sido": "경기도",
+    "sgg": "수원시 영통구",
+    "geo": {
+      "lat": 37.28524760779293,
+      "lng": 127.057452302848,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "samsung-gentle-monster",
+        "status": "checking",
+        "evidence_url": "https://news.samsung.com/kr/삼성전자-구글·젠틀몬스터·워비파커와-협업한-인",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://www.gentlemonster.com/kr/ko/stores",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "gentle-monster-168e173f",
+    "name": "젠틀몬스터 신세계 사우스시티",
+    "chain": "gentle-monster",
+    "address_road": "경기도 용인시 수지구 포은대로 536",
+    "sido": "경기도",
+    "sgg": "용인시 수지구",
+    "geo": {
+      "lat": 37.32500294404349,
+      "lng": 127.10810572715128,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "samsung-gentle-monster",
+        "status": "checking",
+        "evidence_url": "https://news.samsung.com/kr/삼성전자-구글·젠틀몬스터·워비파커와-협업한-인",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://www.gentlemonster.com/kr/ko/stores",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "gentle-monster-c9bf554a",
+    "name": "젠틀몬스터 신세계 의정부",
+    "chain": "gentle-monster",
+    "address_road": "경기도 의정부시 평화로 525",
+    "sido": "경기도",
+    "sgg": "의정부시",
+    "geo": {
+      "lat": 37.739979577235424,
+      "lng": 127.04554160303847,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "samsung-gentle-monster",
+        "status": "checking",
+        "evidence_url": "https://news.samsung.com/kr/삼성전자-구글·젠틀몬스터·워비파커와-협업한-인",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://www.gentlemonster.com/kr/ko/stores",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "gentle-monster-cabb750d",
+    "name": "젠틀몬스터 스타필드 하남",
+    "chain": "gentle-monster",
+    "address_road": "경기도 하남시 미사대로 750",
+    "sido": "경기도",
+    "sgg": "하남시",
+    "geo": {
+      "lat": 37.54543649345036,
+      "lng": 127.22374044259111,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "samsung-gentle-monster",
+        "status": "checking",
+        "evidence_url": "https://news.samsung.com/kr/삼성전자-구글·젠틀몬스터·워비파커와-협업한-인",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://www.gentlemonster.com/kr/ko/stores",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "gentle-monster-af0873a5",
+    "name": "젠틀몬스터 롯데 동탄",
+    "chain": "gentle-monster",
+    "address_road": "경기도 화성시 동탄역로 160",
+    "sido": "경기도",
+    "sgg": "화성시",
+    "geo": {
+      "lat": 37.20067609196044,
+      "lng": 127.09800331282104,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "samsung-gentle-monster",
+        "status": "checking",
+        "evidence_url": "https://news.samsung.com/kr/삼성전자-구글·젠틀몬스터·워비파커와-협업한-인",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://www.gentlemonster.com/kr/ko/stores",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "gentle-monster-ad025005",
+    "name": "젠틀몬스터 현대 압구정",
+    "chain": "gentle-monster",
+    "address_road": "서울특별시 강남구 압구정로 165",
+    "sido": "서울특별시",
+    "sgg": "강남구",
+    "geo": {
+      "lat": 37.52736615638631,
+      "lng": 127.02746852042459,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "samsung-gentle-monster",
+        "status": "checking",
+        "evidence_url": "https://news.samsung.com/kr/삼성전자-구글·젠틀몬스터·워비파커와-협업한-인",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://www.gentlemonster.com/kr/ko/stores",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "gentle-monster-eac09c67",
+    "name": "젠틀몬스터 갤러리아 압구정",
+    "chain": "gentle-monster",
+    "address_road": "서울특별시 강남구 압구정로 343",
+    "sido": "서울특별시",
+    "sgg": "강남구",
+    "geo": {
+      "lat": 37.528475484800225,
+      "lng": 127.04005269672784,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "samsung-gentle-monster",
+        "status": "checking",
+        "evidence_url": "https://news.samsung.com/kr/삼성전자-구글·젠틀몬스터·워비파커와-협업한-인",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://www.gentlemonster.com/kr/ko/stores",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "gentle-monster-78a90755",
+    "name": "젠틀몬스터 서울 신사",
+    "chain": "gentle-monster",
+    "address_road": "서울특별시 강남구 압구정로10길 23",
+    "sido": "서울특별시",
+    "sgg": "강남구",
+    "geo": {
+      "lat": 37.52208477905101,
+      "lng": 127.02209571413812,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "samsung-gentle-monster",
+        "status": "checking",
+        "evidence_url": "https://news.samsung.com/kr/삼성전자-구글·젠틀몬스터·워비파커와-협업한-인",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://www.gentlemonster.com/kr/ko/stores",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "gentle-monster-ae1ef2e2",
+    "name": "하우스 노웨어 도산",
+    "chain": "gentle-monster",
+    "address_road": "서울특별시 강남구 압구정로46길 50",
+    "sido": "서울특별시",
+    "sgg": "강남구",
+    "geo": {
+      "lat": 37.52537040026575,
+      "lng": 127.03567948369552,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "samsung-gentle-monster",
+        "status": "trial_confirmed",
+        "evidence_url": "https://www.gentlemonster.com/kr/ko/intelligent-eyewear/book-a-demo",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://www.gentlemonster.com/kr/ko/stores",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "gentle-monster-f492baa0",
+    "name": "젠틀몬스터 현대 무역센터",
+    "chain": "gentle-monster",
+    "address_road": "서울특별시 강남구 테헤란로 517",
+    "sido": "서울특별시",
+    "sgg": "강남구",
+    "geo": {
+      "lat": 37.50861515058389,
+      "lng": 127.05976508195984,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "samsung-gentle-monster",
+        "status": "checking",
+        "evidence_url": "https://news.samsung.com/kr/삼성전자-구글·젠틀몬스터·워비파커와-협업한-인",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://www.gentlemonster.com/kr/ko/stores",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "gentle-monster-22b8510e",
+    "name": "젠틀몬스터 서울 홍대",
+    "chain": "gentle-monster",
+    "address_road": "서울특별시 마포구 독막로7길 54",
+    "sido": "서울특별시",
+    "sgg": "마포구",
+    "geo": {
+      "lat": 37.550057079312246,
+      "lng": 126.92012307403164,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "samsung-gentle-monster",
+        "status": "checking",
+        "evidence_url": "https://news.samsung.com/kr/삼성전자-구글·젠틀몬스터·워비파커와-협업한-인",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://www.gentlemonster.com/kr/ko/stores",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "gentle-monster-9bcda7b9",
+    "name": "젠틀몬스터 신세계 강남",
+    "chain": "gentle-monster",
+    "address_road": "서울특별시 서초구 신반포로 176",
+    "sido": "서울특별시",
+    "sgg": "서초구",
+    "geo": {
+      "lat": 37.50421675432633,
+      "lng": 127.00279630811754,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "samsung-gentle-monster",
+        "status": "trial_confirmed",
+        "evidence_url": "https://www.gentlemonster.com/kr/ko/intelligent-eyewear/book-a-demo",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://www.gentlemonster.com/kr/ko/stores",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "gentle-monster-0c27a4e5",
+    "name": "하우스 노웨어 서울",
+    "chain": "gentle-monster",
+    "address_road": "서울특별시 성동구 뚝섬로 433",
+    "sido": "서울특별시",
+    "sgg": "성동구",
+    "geo": {
+      "lat": 37.538178984115056,
+      "lng": 127.05893669367613,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "samsung-gentle-monster",
+        "status": "trial_confirmed",
+        "evidence_url": "https://www.gentlemonster.com/kr/ko/intelligent-eyewear/book-a-demo",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://www.gentlemonster.com/kr/ko/stores",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "gentle-monster-d92f5349",
+    "name": "젠틀몬스터 롯데 잠실",
+    "chain": "gentle-monster",
+    "address_road": "서울특별시 송파구 올림픽로 240",
+    "sido": "서울특별시",
+    "sgg": "송파구",
+    "geo": {
+      "lat": 37.51130959196241,
+      "lng": 127.0981417365608,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "samsung-gentle-monster",
+        "status": "checking",
+        "evidence_url": "https://news.samsung.com/kr/삼성전자-구글·젠틀몬스터·워비파커와-협업한-인",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://www.gentlemonster.com/kr/ko/stores",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "gentle-monster-bd1dab29",
+    "name": "젠틀몬스터 서울 롯데타워",
+    "chain": "gentle-monster",
+    "address_road": "서울특별시 송파구 올림픽로 300",
+    "sido": "서울특별시",
+    "sgg": "송파구",
+    "geo": {
+      "lat": 37.51250722949583,
+      "lng": 127.10271817637192,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "samsung-gentle-monster",
+        "status": "trial_confirmed",
+        "evidence_url": "https://www.gentlemonster.com/kr/ko/intelligent-eyewear/book-a-demo",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://www.gentlemonster.com/kr/ko/stores",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "gentle-monster-a82fb679",
+    "name": "젠틀몬스터 현대 목동",
+    "chain": "gentle-monster",
+    "address_road": "서울특별시 양천구 목동동로 257",
+    "sido": "서울특별시",
+    "sgg": "양천구",
+    "geo": {
+      "lat": 37.52656172866004,
+      "lng": 126.87518753834188,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "samsung-gentle-monster",
+        "status": "checking",
+        "evidence_url": "https://news.samsung.com/kr/삼성전자-구글·젠틀몬스터·워비파커와-협업한-인",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://www.gentlemonster.com/kr/ko/stores",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "gentle-monster-21fdc5c6",
+    "name": "젠틀몬스터 더현대 서울",
+    "chain": "gentle-monster",
+    "address_road": "서울특별시 영등포구 여의대로 108",
+    "sido": "서울특별시",
+    "sgg": "영등포구",
+    "geo": {
+      "lat": 37.525932048863325,
+      "lng": 126.92842708278745,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "samsung-gentle-monster",
+        "status": "trial_confirmed",
+        "evidence_url": "https://www.gentlemonster.com/kr/ko/intelligent-eyewear/book-a-demo",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://www.gentlemonster.com/kr/ko/stores",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "gentle-monster-480af505",
+    "name": "젠틀몬스터 롯데 명동",
+    "chain": "gentle-monster",
+    "address_road": "서울특별시 중구 남대문로 81",
+    "sido": "서울특별시",
+    "sgg": "중구",
+    "geo": {
+      "lat": 37.56472988958067,
+      "lng": 126.98173046866881,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "samsung-gentle-monster",
+        "status": "checking",
+        "evidence_url": "https://news.samsung.com/kr/삼성전자-구글·젠틀몬스터·워비파커와-협업한-인",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://www.gentlemonster.com/kr/ko/stores",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "gentle-monster-d25427a8",
+    "name": "젠틀몬스터 신라 서울 면세점",
+    "chain": "gentle-monster",
+    "address_road": "서울특별시 중구 동호로 249",
+    "sido": "서울특별시",
+    "sgg": "중구",
+    "geo": {
+      "lat": 37.557590998857336,
+      "lng": 127.00571255715718,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "samsung-gentle-monster",
+        "status": "checking",
+        "evidence_url": "https://news.samsung.com/kr/삼성전자-구글·젠틀몬스터·워비파커와-협업한-인",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://www.gentlemonster.com/kr/ko/stores",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "gentle-monster-10db0c59",
+    "name": "젠틀몬스터 신세계 명동",
+    "chain": "gentle-monster",
+    "address_road": "서울특별시 중구 소공로 63",
+    "sido": "서울특별시",
+    "sgg": "중구",
+    "geo": {
+      "lat": 37.560919011749114,
+      "lng": 126.98097907201526,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "samsung-gentle-monster",
+        "status": "checking",
+        "evidence_url": "https://news.samsung.com/kr/삼성전자-구글·젠틀몬스터·워비파커와-협업한-인",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://www.gentlemonster.com/kr/ko/stores",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "gentle-monster-e84a5544",
+    "name": "젠틀몬스터 신세계 명동 면세점",
+    "chain": "gentle-monster",
+    "address_road": "서울특별시 중구 퇴계로 77",
+    "sido": "서울특별시",
+    "sgg": "중구",
+    "geo": {
+      "lat": 37.56035071388269,
+      "lng": 126.98076918108654,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "samsung-gentle-monster",
+        "status": "checking",
+        "evidence_url": "https://news.samsung.com/kr/삼성전자-구글·젠틀몬스터·워비파커와-협업한-인",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://www.gentlemonster.com/kr/ko/stores",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "gentle-monster-8b8ae167",
+    "name": "젠틀몬스터 롯데 인천",
+    "chain": "gentle-monster",
+    "address_road": "인천광역시 미추홀구 연남로 35",
+    "sido": "인천광역시",
+    "sgg": "미추홀구",
+    "geo": {
+      "lat": 37.44012852195308,
+      "lng": 126.70185236370526,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "samsung-gentle-monster",
+        "status": "checking",
+        "evidence_url": "https://news.samsung.com/kr/삼성전자-구글·젠틀몬스터·워비파커와-협업한-인",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://www.gentlemonster.com/kr/ko/stores",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "gentle-monster-70c2c5c4",
+    "name": "젠틀몬스터 현대 인천국제공항 면세점 T1",
+    "chain": "gentle-monster",
+    "address_road": "인천광역시 중구 공항로 271",
+    "sido": "인천광역시",
+    "sgg": "중구",
+    "geo": {
+      "lat": 37.44761097555765,
+      "lng": 126.45234676868698,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "samsung-gentle-monster",
+        "status": "checking",
+        "evidence_url": "https://news.samsung.com/kr/삼성전자-구글·젠틀몬스터·워비파커와-협업한-인",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://www.gentlemonster.com/kr/ko/stores",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "gentle-monster-cd2b7a70",
+    "name": "젠틀몬스터 신라 인천국제공항 면세점 T2",
+    "chain": "gentle-monster",
+    "address_road": "인천광역시 중구 제2터미널대로 446",
+    "sido": "인천광역시",
+    "sgg": "중구",
+    "geo": {
+      "lat": 37.4692294436243,
+      "lng": 126.43315248399102,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "samsung-gentle-monster",
+        "status": "checking",
+        "evidence_url": "https://news.samsung.com/kr/삼성전자-구글·젠틀몬스터·워비파커와-협업한-인",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://www.gentlemonster.com/kr/ko/stores",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "glasscode3927-955982cc",
+    "name": "글라스코드3927 가산점",
+    "chain": "glasscode3927",
+    "address_road": "서울특별시 금천구 벚꽃로 298",
+    "sido": "서울특별시",
+    "sgg": "금천구",
+    "geo": {
+      "lat": 37.48144020313138,
+      "lng": 126.88387168800979,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "even-g2",
+        "status": "purchase_confirmed",
+        "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "rokid-glasses",
+        "status": "trial_confirmed",
+        "evidence_url": "https://kr.rokid.com/official-retailers",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "official_list",
+    "source_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "istore-0843d18a",
+    "name": "아이스토어 롯데몰 청량리점",
+    "chain": "istore",
+    "address_road": "서울특별시 동대문구 왕산로 200",
+    "sido": "서울특별시",
+    "sgg": "동대문구",
+    "geo": {
+      "lat": 37.57988572747872,
+      "lng": 127.04615850618325,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "even-g2",
+        "status": "purchase_confirmed",
+        "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "official_list",
+    "source_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "jinis-optical-3f7e212c",
+    "name": "동탄 지니스안경",
+    "chain": "jinis-optical",
+    "address_road": "경기도 화성시 동탄구 동탄대로 537",
+    "sido": "경기도",
+    "sgg": "화성시 동탄구",
+    "geo": {
+      "lat": 37.2022220298011,
+      "lng": 127.09792362168777,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "rokid-glasses",
+        "status": "trial_confirmed",
+        "evidence_url": "https://kr.rokid.com/official-retailers",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "official_list",
+    "source_url": "https://kr.rokid.com/official-retailers",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "kyobo-3df6514b",
+    "name": "교보문고 판교점",
+    "chain": "kyobo",
+    "address_road": "경기도 성남시 분당구 판교역로146번길 20",
+    "sido": "경기도",
+    "sgg": "성남시 분당구",
+    "geo": {
+      "lat": 37.39279457723716,
+      "lng": 127.1120874828185,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "even-g2",
+        "status": "purchase_confirmed",
+        "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "official_list",
+    "source_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "kyobo-1eb3390f",
+    "name": "교보문고 강남점",
+    "chain": "kyobo",
+    "address_road": "서울특별시 서초구 강남대로 465",
+    "sido": "서울특별시",
+    "sgg": "서초구",
+    "geo": {
+      "lat": 37.50375606057387,
+      "lng": 127.0241095264122,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "even-g2",
+        "status": "purchase_confirmed",
+        "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "official_list",
+    "source_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "kyobo-73757d6e",
+    "name": "교보문고 잠실점",
+    "chain": "kyobo",
+    "address_road": "서울특별시 송파구 올림픽로 269",
+    "sido": "서울특별시",
+    "sgg": "송파구",
+    "geo": {
+      "lat": 37.51442734398174,
+      "lng": 127.10061144578464,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "even-g2",
+        "status": "purchase_confirmed",
+        "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "official_list",
+    "source_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "kyobo-f2562048",
+    "name": "교보문고 영등포점",
+    "chain": "kyobo",
+    "address_road": "서울특별시 영등포구 영중로 15",
+    "sido": "서울특별시",
+    "sgg": "영등포구",
+    "geo": {
+      "lat": 37.517233259775466,
+      "lng": 126.90371602422258,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "even-g2",
+        "status": "purchase_confirmed",
+        "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "official_list",
+    "source_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "kyobo-93a89a9e",
+    "name": "교보문고 광화문점",
+    "chain": "kyobo",
+    "address_road": "서울특별시 종로구 종로 1",
+    "sido": "서울특별시",
+    "sgg": "종로구",
+    "geo": {
+      "lat": 37.5709578441824,
+      "lng": 126.97792881196051,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "even-g2",
+        "status": "purchase_confirmed",
+        "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "official_list",
+    "source_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-e4a417fc",
+    "name": "행신역하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 고양시 덕양구 행신동 707-5",
+    "sido": "경기도",
+    "sgg": "고양시 덕양구",
+    "geo": {
+      "lat": 37.613035265045944,
+      "lng": 126.83373209957003,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-352579fd",
+    "name": "고양롯데마트하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 고양시 덕양구 행신동 941",
+    "sido": "경기도",
+    "sgg": "고양시 덕양구",
+    "geo": {
+      "lat": 37.625187409727744,
+      "lng": 126.83614401270664,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-d1f492b5",
+    "name": "탄현하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 고양시 일산서구 덕이동 274-25",
+    "sido": "경기도",
+    "sgg": "고양시 일산서구",
+    "geo": {
+      "lat": 37.69408739619932,
+      "lng": 126.75997108278825,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-d8096738",
+    "name": "소하하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 광명시 소하동 1343",
+    "sido": "경기도",
+    "sgg": "광명시",
+    "geo": {
+      "lat": 37.447247314850166,
+      "lng": 126.88163466337971,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-203f3da3",
+    "name": "광명롯데몰하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 광명시 일직동 500",
+    "sido": "경기도",
+    "sgg": "광명시",
+    "geo": {
+      "lat": 37.42431101580357,
+      "lng": 126.88277991810621,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-43859045",
+    "name": "철산역하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 광명시 철산동 381",
+    "sido": "경기도",
+    "sgg": "광명시",
+    "geo": {
+      "lat": 37.47589774865914,
+      "lng": 126.86873807362764,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-12b4403f",
+    "name": "경기광주하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 광주시 탄벌동 11-7",
+    "sido": "경기도",
+    "sgg": "광주시",
+    "geo": {
+      "lat": 37.418603901822244,
+      "lng": 127.24800288444675,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-856f0cce",
+    "name": "구리역하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 구리시 수택동 534",
+    "sido": "경기도",
+    "sgg": "구리시",
+    "geo": {
+      "lat": 37.60220900073567,
+      "lng": 127.14477473099329,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-e794aab4",
+    "name": "구리하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 구리시 인창동 701-4",
+    "sido": "경기도",
+    "sgg": "구리시",
+    "geo": {
+      "lat": 37.61124825143838,
+      "lng": 127.13954205871917,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-c1cdcf79",
+    "name": "피트인산본하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 군포시 산본동 1145-6",
+    "sido": "경기도",
+    "sgg": "군포시",
+    "geo": {
+      "lat": 37.35780533784138,
+      "lng": 126.93066895124478,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-21140b4f",
+    "name": "산본하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 군포시 산본동 71-7",
+    "sido": "경기도",
+    "sgg": "군포시",
+    "geo": {
+      "lat": 37.3728564339396,
+      "lng": 126.93712625593044,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-57f5ea9a",
+    "name": "북변하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 김포시 걸포동 165-6",
+    "sido": "경기도",
+    "sgg": "김포시",
+    "geo": {
+      "lat": 37.632692454348756,
+      "lng": 126.69720620653563,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-815884fe",
+    "name": "풍무하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 김포시 풍무동 248-3",
+    "sido": "경기도",
+    "sgg": "김포시",
+    "geo": null,
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-13bfe859",
+    "name": "덕소롯데마트하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 남양주시 와부읍 덕소리 501-3",
+    "sido": "경기도",
+    "sgg": "남양주시",
+    "geo": {
+      "lat": 37.5846972373995,
+      "lng": 127.2140194991568,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-14b83e36",
+    "name": "진접하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 남양주시 진접읍 연평리 113-1",
+    "sido": "경기도",
+    "sgg": "남양주시",
+    "geo": {
+      "lat": 37.708627004857696,
+      "lng": 127.18720170083357,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-7a07a19d",
+    "name": "평내하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 남양주시 평내동 150-5",
+    "sido": "경기도",
+    "sgg": "남양주시",
+    "geo": {
+      "lat": 37.65233515056616,
+      "lng": 127.24199097936882,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-60945fa6",
+    "name": "마석하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 남양주시 화도읍 창현리 456-33",
+    "sido": "경기도",
+    "sgg": "남양주시",
+    "geo": {
+      "lat": 37.65065424812185,
+      "lng": 127.30821687789087,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-3f6ca5bf",
+    "name": "동두천하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 동두천시 지행동 745-10",
+    "sido": "경기도",
+    "sgg": "동두천시",
+    "geo": {
+      "lat": 37.896008767068224,
+      "lng": 127.05749535843445,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-a505b330",
+    "name": "역곡하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 부천시 소사구 괴안동 169",
+    "sido": "경기도",
+    "sgg": "부천시 소사구",
+    "geo": {
+      "lat": 37.48572166099922,
+      "lng": 126.81436796623387,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-413f20b5",
+    "name": "소사하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 부천시 소사구 소사본동 81-3",
+    "sido": "경기도",
+    "sgg": "부천시 소사구",
+    "geo": {
+      "lat": 37.48021149521889,
+      "lng": 126.79527268533364,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-95595af1",
+    "name": "오정하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 부천시 오정구 여월동 48",
+    "sido": "경기도",
+    "sgg": "부천시 오정구",
+    "geo": {
+      "lat": 37.51601151984836,
+      "lng": 126.80385246234277,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-f835ecf2",
+    "name": "부천중동하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 부천시 원미구 중동 1056-4",
+    "sido": "경기도",
+    "sgg": "부천시 원미구",
+    "geo": {
+      "lat": 37.504225359644835,
+      "lng": 126.77088951077022,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-702403ca",
+    "name": "분당서현하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 성남시 분당구 서현동 97-2",
+    "sido": "경기도",
+    "sgg": "성남시 분당구",
+    "geo": {
+      "lat": 37.38024214098149,
+      "lng": 127.13573950208074,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-b8ac7af3",
+    "name": "NC야탑하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 성남시 분당구 야탑동 357-1",
+    "sido": "경기도",
+    "sgg": "성남시 분당구",
+    "geo": {
+      "lat": 37.41093970690931,
+      "lng": 127.12748601482025,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-34f68004",
+    "name": "정자하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 성남시 분당구 정자동 219-4",
+    "sido": "경기도",
+    "sgg": "성남시 분당구",
+    "geo": {
+      "lat": 37.35927119741271,
+      "lng": 127.12273726552631,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-b26bec38",
+    "name": "수진하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 성남시 수정구 신흥동 4239",
+    "sido": "경기도",
+    "sgg": "성남시 수정구",
+    "geo": {
+      "lat": 37.439250458241425,
+      "lng": 127.14298635890553,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-6dfe4a9a",
+    "name": "모란하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 성남시 중원구 성남동 4127",
+    "sido": "경기도",
+    "sgg": "성남시 중원구",
+    "geo": {
+      "lat": 37.429831787228686,
+      "lng": 127.13013735677036,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-df7e815c",
+    "name": "서수원하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 수원시 권선구 구운동 316-1",
+    "sido": "경기도",
+    "sgg": "수원시 권선구",
+    "geo": {
+      "lat": 37.2748082623625,
+      "lng": 126.96946283994518,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-95700f3b",
+    "name": "수원하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 수원시 권선구 권선동 1009-3",
+    "sido": "경기도",
+    "sgg": "수원시 권선구",
+    "geo": {
+      "lat": 37.260744798804424,
+      "lng": 127.0246706376205,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-211836fb",
+    "name": "홈씨씨수원하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 수원시 권선구 서둔동 세화로134번길 31",
+    "sido": "경기도",
+    "sgg": "수원시 권선구",
+    "geo": {
+      "lat": 37.265848494925095,
+      "lng": 126.99782818651002,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-29df526b",
+    "name": "한샘광교하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 수원시 영통구 매탄동 1-5",
+    "sido": "경기도",
+    "sgg": "수원시 영통구",
+    "geo": {
+      "lat": 37.271020462962895,
+      "lng": 127.0578054903361,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-4deba447",
+    "name": "광교롯데몰하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 수원시 영통구 이의동 1338",
+    "sido": "경기도",
+    "sgg": "수원시 영통구",
+    "geo": {
+      "lat": 37.2866141995444,
+      "lng": 127.05594809618096,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-e082da60",
+    "name": "정자사거리하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 수원시 장안구 영화동 393-1",
+    "sido": "경기도",
+    "sgg": "수원시 장안구",
+    "geo": {
+      "lat": 37.29050182116579,
+      "lng": 127.00368068452647,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-98cca63f",
+    "name": "시흥롯데마트하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 시흥시 대야동 542",
+    "sido": "경기도",
+    "sgg": "시흥시",
+    "geo": {
+      "lat": 37.443038470866846,
+      "lng": 126.7919603443889,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-bb1539e1",
+    "name": "시흥배곧롯데마트하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 시흥시 배곧동 202",
+    "sido": "경기도",
+    "sgg": "시흥시",
+    "geo": {
+      "lat": 37.36889516772085,
+      "lng": 126.73133971998044,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-ff8e5b2a",
+    "name": "신천하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 시흥시 신천동 83-81",
+    "sido": "경기도",
+    "sgg": "시흥시",
+    "geo": {
+      "lat": 37.43834321776289,
+      "lng": 126.79212951398905,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-d11d7112",
+    "name": "정왕역하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 시흥시 정왕동 1841",
+    "sido": "경기도",
+    "sgg": "시흥시",
+    "geo": {
+      "lat": 37.35046716763282,
+      "lng": 126.73934986966047,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-f472ae9f",
+    "name": "안산롯데백화점하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 안산시 단원구 고잔동 537-9",
+    "sido": "경기도",
+    "sgg": "안산시 단원구",
+    "geo": {
+      "lat": 37.31744452571492,
+      "lng": 126.83378604684128,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-2712f069",
+    "name": "신도시고잔하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 안산시 단원구 고잔동 725",
+    "sido": "경기도",
+    "sgg": "안산시 단원구",
+    "geo": {
+      "lat": 37.314152244669344,
+      "lng": 126.83107159718897,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-e60c2095",
+    "name": "안산선부하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 안산시 단원구 선부동 1076-14",
+    "sido": "경기도",
+    "sgg": "안산시 단원구",
+    "geo": {
+      "lat": 37.33553491465107,
+      "lng": 126.81158978492589,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-c9d45b30",
+    "name": "상록수하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 안산시 상록구 본오동 877-10",
+    "sido": "경기도",
+    "sgg": "안산시 상록구",
+    "geo": {
+      "lat": 37.30202742442436,
+      "lng": 126.86193092992022,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-4567194e",
+    "name": "안산터미널하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 안산시 상록구 성포동 590",
+    "sido": "경기도",
+    "sgg": "안산시 상록구",
+    "geo": {
+      "lat": 37.31680331465899,
+      "lng": 126.84869701974937,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-c3d7e4e1",
+    "name": "안성하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 안성시 석정동 142-4",
+    "sido": "경기도",
+    "sgg": "안성시",
+    "geo": {
+      "lat": 37.01276171900043,
+      "lng": 127.25838750221524,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-83a5973a",
+    "name": "비산하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 안양시 동안구 비산동 1052-5",
+    "sido": "경기도",
+    "sgg": "안양시 동안구",
+    "geo": {
+      "lat": 37.402843191462416,
+      "lng": 126.95315594949567,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-161b6eb7",
+    "name": "평촌하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 안양시 동안구 평촌동 125-1",
+    "sido": "경기도",
+    "sgg": "안양시 동안구",
+    "geo": {
+      "lat": 37.393228288606565,
+      "lng": 126.97446341266817,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-3fb8827d",
+    "name": "안양하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 안양시 만안구 안양동 622-220",
+    "sido": "경기도",
+    "sgg": "안양시 만안구",
+    "geo": {
+      "lat": 37.394962461325505,
+      "lng": 126.92503343081654,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-26dfc965",
+    "name": "엔터식스안양역하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 안양시 만안구 안양동 88-1",
+    "sido": "경기도",
+    "sgg": "안양시 만안구",
+    "geo": {
+      "lat": 37.401132358701794,
+      "lng": 126.92252461556117,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-7da4769f",
+    "name": "옥정하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 양주시 고읍동 108",
+    "sido": "경기도",
+    "sgg": "양주시",
+    "geo": {
+      "lat": 37.803660440492386,
+      "lng": 127.07977627810311,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-797a60ac",
+    "name": "양주LF스퀘어하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 양주시 회정동 453-19",
+    "sido": "경기도",
+    "sgg": "양주시",
+    "geo": {
+      "lat": 37.83139230810521,
+      "lng": 127.05229192251282,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-070b41fb",
+    "name": "양평하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 양평군 양평읍 공흥리 441-6",
+    "sido": "경기도",
+    "sgg": "양평군",
+    "geo": {
+      "lat": 37.489005954775266,
+      "lng": 127.50174617573849,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-11e71427",
+    "name": "여주하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 여주시 홍문동 247-4",
+    "sido": "경기도",
+    "sgg": "여주시",
+    "geo": {
+      "lat": 37.288249128088296,
+      "lng": 127.63474275888319,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-4cc1759c",
+    "name": "오산하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 오산시 원동 767-2",
+    "sido": "경기도",
+    "sgg": "오산시",
+    "geo": {
+      "lat": 37.144691426603,
+      "lng": 127.07386943360527,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-ae65e4f2",
+    "name": "용인구성하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 용인시 기흥구 보정동 700-7",
+    "sido": "경기도",
+    "sgg": "용인시 기흥구",
+    "geo": {
+      "lat": 37.304136193638975,
+      "lng": 127.10619867940217,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-31a4b014",
+    "name": "수지롯데몰하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 용인시 수지구 성복동 61-7",
+    "sido": "경기도",
+    "sgg": "용인시 수지구",
+    "geo": null,
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-f8a97909",
+    "name": "용인하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 용인시 처인구 역북동 423-14",
+    "sido": "경기도",
+    "sgg": "용인시 처인구",
+    "geo": {
+      "lat": 37.23665015120882,
+      "lng": 127.18794479661909,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-92cbf720",
+    "name": "의왕롯데마트하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 의왕시 내손동 743",
+    "sido": "경기도",
+    "sgg": "의왕시",
+    "geo": {
+      "lat": 37.38054322023766,
+      "lng": 126.97287112555122,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-6fcc2c84",
+    "name": "금오하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 의정부시 금오동 445-4",
+    "sido": "경기도",
+    "sgg": "의정부시",
+    "geo": {
+      "lat": 37.753368505093455,
+      "lng": 127.06825403014166,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-a9ba2729",
+    "name": "의정부하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 의정부시 의정부동 492-6",
+    "sido": "경기도",
+    "sgg": "의정부시",
+    "geo": {
+      "lat": 37.73797845920981,
+      "lng": 127.04111609672705,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-7f8c5405",
+    "name": "이천하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 이천시 진리동 9-3",
+    "sido": "경기도",
+    "sgg": "이천시",
+    "geo": {
+      "lat": 37.27361321184777,
+      "lng": 127.45104217527957,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-3ff1f560",
+    "name": "금촌하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 파주시 금촌동 796-5",
+    "sido": "경기도",
+    "sgg": "파주시",
+    "geo": {
+      "lat": 37.75533920008535,
+      "lng": 126.78140974067134,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-d002dfca",
+    "name": "운정하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 파주시 동패동 106-2",
+    "sido": "경기도",
+    "sgg": "파주시",
+    "geo": {
+      "lat": 37.70579160059232,
+      "lng": 126.74568862724385,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-88a962ce",
+    "name": "평택세교하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 평택시 세교동 436-12",
+    "sido": "경기도",
+    "sgg": "평택시",
+    "geo": {
+      "lat": 37.009342157375286,
+      "lng": 127.07471392813135,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-fe7af4a5",
+    "name": "안중하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 평택시 안중읍 안중리 148-12",
+    "sido": "경기도",
+    "sgg": "평택시",
+    "geo": {
+      "lat": 36.99048119413498,
+      "lng": 126.9403115829809,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-8d975ea8",
+    "name": "평택하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 평택시 용이동 468-5",
+    "sido": "경기도",
+    "sgg": "평택시",
+    "geo": {
+      "lat": 36.99457542702927,
+      "lng": 127.13887964270283,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-b3e97801",
+    "name": "평택고덕하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 평택시 이충동 435-1",
+    "sido": "경기도",
+    "sgg": "평택시",
+    "geo": null,
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-2d331660",
+    "name": "송우하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 포천시 소흘읍 송우리 450-2",
+    "sido": "경기도",
+    "sgg": "포천시",
+    "geo": {
+      "lat": 37.82470338777908,
+      "lng": 127.1432854765398,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-92d2a64a",
+    "name": "포천하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 포천시 어룡동 393-3",
+    "sido": "경기도",
+    "sgg": "포천시",
+    "geo": {
+      "lat": 37.88457577993498,
+      "lng": 127.19065886689519,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-12539d25",
+    "name": "하남미사하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 하남시 망월동 1159",
+    "sido": "경기도",
+    "sgg": "하남시",
+    "geo": {
+      "lat": 37.561574990256226,
+      "lng": 127.20160128254837,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-0c10c5ea",
+    "name": "남양하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 화성시 남양읍 남양리 508-1",
+    "sido": "경기도",
+    "sgg": "화성시",
+    "geo": {
+      "lat": 37.20720816532177,
+      "lng": 126.81136025482887,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-7b72782c",
+    "name": "봉담하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 화성시 봉담읍 와우리 125",
+    "sido": "경기도",
+    "sgg": "화성시",
+    "geo": {
+      "lat": 37.22098068810991,
+      "lng": 126.97474672905427,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-c859a4fc",
+    "name": "동탄호수공원하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 화성시 산척동 717-4",
+    "sido": "경기도",
+    "sgg": "화성시",
+    "geo": {
+      "lat": 37.17111223756412,
+      "lng": 127.10725435515296,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-019583fd",
+    "name": "병점하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 화성시 진안동 508",
+    "sido": "경기도",
+    "sgg": "화성시",
+    "geo": {
+      "lat": 37.21196959737225,
+      "lng": 127.03615428120101,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-31efc22f",
+    "name": "발안하이마트",
+    "chain": "lotte-himart",
+    "address_road": "경기도 화성시 향남읍 장짐리 268-1",
+    "sido": "경기도",
+    "sgg": "화성시",
+    "geo": {
+      "lat": 37.136873286023814,
+      "lng": 126.9118087555893,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-3e880bcb",
+    "name": "대치하이마트",
+    "chain": "lotte-himart",
+    "address_road": "서울특별시 강남구 대치동 509",
+    "sido": "서울특별시",
+    "sgg": "강남구",
+    "geo": {
+      "lat": 37.49423741938283,
+      "lng": 127.06383048904391,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-6bde9d90",
+    "name": "압구정하이마트",
+    "chain": "lotte-himart",
+    "address_road": "서울특별시 강남구 신사동 563-33",
+    "sido": "서울특별시",
+    "sgg": "강남구",
+    "geo": {
+      "lat": 37.519931315819726,
+      "lng": 127.02749797387543,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-26331def",
+    "name": "고덕하이마트",
+    "chain": "lotte-himart",
+    "address_road": "서울특별시 강동구 고덕동 353-23",
+    "sido": "서울특별시",
+    "sgg": "강동구",
+    "geo": {
+      "lat": 37.56666036467711,
+      "lng": 127.15732880257745,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-84d1d17c",
+    "name": "미아사거리하이마트",
+    "chain": "lotte-himart",
+    "address_road": "서울특별시 강북구 미아동 42-56",
+    "sido": "서울특별시",
+    "sgg": "강북구",
+    "geo": {
+      "lat": 37.60992984282844,
+      "lng": 127.0307134925555,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-08079fe8",
+    "name": "마곡발산하이마트",
+    "chain": "lotte-himart",
+    "address_road": "서울특별시 강서구 등촌동 672-1",
+    "sido": "서울특별시",
+    "sgg": "강서구",
+    "geo": {
+      "lat": 37.55859505193294,
+      "lng": 126.84075586149281,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-58057358",
+    "name": "김포공항롯데마트하이마트",
+    "chain": "lotte-himart",
+    "address_road": "서울특별시 강서구 방화동 886",
+    "sido": "서울특별시",
+    "sgg": "강서구",
+    "geo": {
+      "lat": 37.571369846683695,
+      "lng": 126.80296043127596,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-3672c280",
+    "name": "봉천하이마트",
+    "chain": "lotte-himart",
+    "address_road": "서울특별시 관악구 봉천동 883-12",
+    "sido": "서울특별시",
+    "sgg": "관악구",
+    "geo": {
+      "lat": 37.481462601784344,
+      "lng": 126.94788896766863,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-0f19a362",
+    "name": "건대입구하이마트",
+    "chain": "lotte-himart",
+    "address_road": "서울특별시 광진구 자양동 227-3",
+    "sido": "서울특별시",
+    "sgg": "광진구",
+    "geo": {
+      "lat": 37.53787525269246,
+      "lng": 127.07604597144632,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-71c31323",
+    "name": "개봉하이마트",
+    "chain": "lotte-himart",
+    "address_road": "서울특별시 구로구 개봉동 161-4",
+    "sido": "서울특별시",
+    "sgg": "구로구",
+    "geo": {
+      "lat": 37.497091487698775,
+      "lng": 126.85723371198678,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-1dacdd07",
+    "name": "구로하이마트",
+    "chain": "lotte-himart",
+    "address_road": "서울특별시 구로구 구로동 104-11",
+    "sido": "서울특별시",
+    "sgg": "구로구",
+    "geo": {
+      "lat": 37.49658274798179,
+      "lng": 126.8907654260169,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-4b49a724",
+    "name": "마리오아울렛하이마트",
+    "chain": "lotte-himart",
+    "address_road": "서울특별시 금천구 가산동 60-20",
+    "sido": "서울특별시",
+    "sgg": "금천구",
+    "geo": {
+      "lat": 37.478445724698396,
+      "lng": 126.88508088995556,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-bfdd8403",
+    "name": "금천하이마트",
+    "chain": "lotte-himart",
+    "address_road": "서울특별시 금천구 독산동 1055-21",
+    "sido": "서울특별시",
+    "sgg": "금천구",
+    "geo": {
+      "lat": 37.46231980792495,
+      "lng": 126.89808544202133,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-4455f644",
+    "name": "공릉하이마트",
+    "chain": "lotte-himart",
+    "address_road": "서울특별시 노원구 공릉동 375-16",
+    "sido": "서울특별시",
+    "sgg": "노원구",
+    "geo": {
+      "lat": 37.627259674813345,
+      "lng": 127.07262408211045,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-00158ff0",
+    "name": "상계하이마트",
+    "chain": "lotte-himart",
+    "address_road": "서울특별시 노원구 상계동 1049-4",
+    "sido": "서울특별시",
+    "sgg": "노원구",
+    "geo": {
+      "lat": 37.67492667933462,
+      "lng": 127.05490517885119,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-b5eb6cd5",
+    "name": "중계롯데마트하이마트",
+    "chain": "lotte-himart",
+    "address_road": "서울특별시 노원구 중계동 361",
+    "sido": "서울특별시",
+    "sgg": "노원구",
+    "geo": {
+      "lat": 37.64680217617899,
+      "lng": 127.0702739484358,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-2d432f60",
+    "name": "쌍문하이마트",
+    "chain": "lotte-himart",
+    "address_road": "서울특별시 도봉구 쌍문동 701-1",
+    "sido": "서울특별시",
+    "sgg": "도봉구",
+    "geo": {
+      "lat": 37.65338819667924,
+      "lng": 127.03709282148986,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-472d9f3a",
+    "name": "창동하이마트",
+    "chain": "lotte-himart",
+    "address_road": "서울특별시 도봉구 창동 16-3",
+    "sido": "서울특별시",
+    "sgg": "도봉구",
+    "geo": {
+      "lat": 37.65292119568118,
+      "lng": 127.0521200698788,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-c562c102",
+    "name": "롯데하이마트 청량리롯데마트점",
+    "chain": "lotte-himart",
+    "address_road": "서울특별시 동대문구 왕산로 214",
+    "sido": "서울특별시",
+    "sgg": "동대문구",
+    "geo": {
+      "lat": 37.57883381091617,
+      "lng": 127.0481307620061,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "even-g2",
+        "status": "purchase_confirmed",
+        "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "official_list",
+    "source_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-eb8a075a",
+    "name": "용두하이마트",
+    "chain": "lotte-himart",
+    "address_road": "서울특별시 동대문구 용두동 27-3",
+    "sido": "서울특별시",
+    "sgg": "동대문구",
+    "geo": {
+      "lat": 37.57646456595759,
+      "lng": 127.038622900979,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-f08ca740",
+    "name": "청량리롯데마트하이마트",
+    "chain": "lotte-himart",
+    "address_road": "서울특별시 동대문구 전농동 591-53",
+    "sido": "서울특별시",
+    "sgg": "동대문구",
+    "geo": {
+      "lat": 37.584196095987345,
+      "lng": 127.05114713003168,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-b8b3ef39",
+    "name": "상도하이마트",
+    "chain": "lotte-himart",
+    "address_road": "서울특별시 동작구 상도동 22-42",
+    "sido": "서울특별시",
+    "sgg": "동작구",
+    "geo": {
+      "lat": 37.50544730908199,
+      "lng": 126.94529436493599,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-64934834",
+    "name": "삼선교하이마트",
+    "chain": "lotte-himart",
+    "address_road": "서울특별시 성북구 동소문동3가 76",
+    "sido": "서울특별시",
+    "sgg": "성북구",
+    "geo": {
+      "lat": 37.59120792163363,
+      "lng": 127.01255482281562,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-9521b00d",
+    "name": "석관하이마트",
+    "chain": "lotte-himart",
+    "address_road": "서울특별시 성북구 석관동 183-1",
+    "sido": "서울특별시",
+    "sgg": "성북구",
+    "geo": {
+      "lat": 37.61073177806236,
+      "lng": 127.06249958794729,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-285dc64c",
+    "name": "가락하이마트",
+    "chain": "lotte-himart",
+    "address_road": "서울특별시 송파구 가락동 160-5",
+    "sido": "서울특별시",
+    "sgg": "송파구",
+    "geo": {
+      "lat": 37.50143966606174,
+      "lng": 127.12805838849499,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-a97e3cef",
+    "name": "송파롯데마트하이마트",
+    "chain": "lotte-himart",
+    "address_road": "서울특별시 송파구 문정동 150-2",
+    "sido": "서울특별시",
+    "sgg": "송파구",
+    "geo": {
+      "lat": 37.49176200979052,
+      "lng": 127.11784281421474,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-0c0a0145",
+    "name": "월드타워하이마트",
+    "chain": "lotte-himart",
+    "address_road": "서울특별시 송파구 신천동 29",
+    "sido": "서울특별시",
+    "sgg": "송파구",
+    "geo": {
+      "lat": 37.51375196656998,
+      "lng": 127.10444690427771,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-bd1dab29",
+    "name": "롯데하이마트 월드타워점",
+    "chain": "lotte-himart",
+    "address_road": "서울특별시 송파구 올림픽로 300",
+    "sido": "서울특별시",
+    "sgg": "송파구",
+    "geo": {
+      "lat": 37.51250722949583,
+      "lng": 127.10271817637192,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "even-g2",
+        "status": "purchase_confirmed",
+        "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "official_list",
+    "source_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-208b6e39",
+    "name": "잠실하이마트",
+    "chain": "lotte-himart",
+    "address_road": "서울특별시 송파구 잠실동 40-1",
+    "sido": "서울특별시",
+    "sgg": "송파구",
+    "geo": {
+      "lat": 37.51130959196241,
+      "lng": 127.0981417365608,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-126a82eb",
+    "name": "천호역하이마트",
+    "chain": "lotte-himart",
+    "address_road": "서울특별시 송파구 풍납동 474-2",
+    "sido": "서울특별시",
+    "sgg": "송파구",
+    "geo": {
+      "lat": 37.537230354041235,
+      "lng": 127.1225566756727,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-a3a739f8",
+    "name": "화곡하이마트",
+    "chain": "lotte-himart",
+    "address_road": "서울특별시 양천구 신월동 23-5",
+    "sido": "서울특별시",
+    "sgg": "양천구",
+    "geo": {
+      "lat": 37.53990332807753,
+      "lng": 126.8328930581537,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-be6a31d1",
+    "name": "신길하이마트",
+    "chain": "lotte-himart",
+    "address_road": "서울특별시 영등포구 신길동 252-6",
+    "sido": "서울특별시",
+    "sgg": "영등포구",
+    "geo": {
+      "lat": 37.505013918763375,
+      "lng": 126.91028488689815,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-a500c436",
+    "name": "영등포롯데마트맥스하이마트",
+    "chain": "lotte-himart",
+    "address_road": "서울특별시 영등포구 영등포동8가 62-1",
+    "sido": "서울특별시",
+    "sgg": "영등포구",
+    "geo": {
+      "lat": 37.52781673505495,
+      "lng": 126.90468343281266,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-646466b7",
+    "name": "롯데하이마트 용산아이파크몰점",
+    "chain": "lotte-himart",
+    "address_road": "서울특별시 용산구 한강대로23길 55",
+    "sido": "서울특별시",
+    "sgg": "용산구",
+    "geo": {
+      "lat": 37.529746192746614,
+      "lng": 126.9646926893041,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "even-g2",
+        "status": "purchase_confirmed",
+        "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "official_list",
+    "source_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-7e328ad6",
+    "name": "용산아이파크몰하이마트",
+    "chain": "lotte-himart",
+    "address_road": "서울특별시 용산구 한강로3가 40-999",
+    "sido": "서울특별시",
+    "sgg": "용산구",
+    "geo": {
+      "lat": 37.529746192746614,
+      "lng": 126.9646926893041,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-9c06f285",
+    "name": "은평하이마트",
+    "chain": "lotte-himart",
+    "address_road": "서울특별시 은평구 응암동 98-36",
+    "sido": "서울특별시",
+    "sgg": "은평구",
+    "geo": {
+      "lat": 37.600632860424476,
+      "lng": 126.92409260578566,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-3bf74000",
+    "name": "은평롯데몰하이마트",
+    "chain": "lotte-himart",
+    "address_road": "서울특별시 은평구 진관동 63",
+    "sido": "서울특별시",
+    "sgg": "은평구",
+    "geo": {
+      "lat": 37.63753663814331,
+      "lng": 126.91790031163977,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-a2f11ef9",
+    "name": "서울역롯데마트하이마트",
+    "chain": "lotte-himart",
+    "address_road": "서울특별시 중구 봉래동2가 122-11",
+    "sido": "서울특별시",
+    "sgg": "중구",
+    "geo": {
+      "lat": 37.55754291932839,
+      "lng": 126.97655502785541,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-1b72dd99",
+    "name": "청구하이마트",
+    "chain": "lotte-himart",
+    "address_road": "서울특별시 중구 신당동 292-61",
+    "sido": "서울특별시",
+    "sgg": "중구",
+    "geo": {
+      "lat": 37.561703887063274,
+      "lng": 127.01516443778142,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-c5087954",
+    "name": "롯데하이마트 더나노스퀘어동대문점",
+    "chain": "lotte-himart",
+    "address_road": "서울특별시 중구 을지로 264",
+    "sido": "서울특별시",
+    "sgg": "중구",
+    "geo": {
+      "lat": 37.5657434883688,
+      "lng": 127.00706435628142,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "even-g2",
+        "status": "purchase_confirmed",
+        "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "official_list",
+    "source_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-e88c682b",
+    "name": "동대문하이마트",
+    "chain": "lotte-himart",
+    "address_road": "서울특별시 중구 을지로6가 21-31",
+    "sido": "서울특별시",
+    "sgg": "중구",
+    "geo": {
+      "lat": 37.5657434883688,
+      "lng": 127.00706435628142,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-9ff1dbdc",
+    "name": "롯데하이마트 서울역롯데마트점",
+    "chain": "lotte-himart",
+    "address_road": "서울특별시 중구 한강대로 405",
+    "sido": "서울특별시",
+    "sgg": "중구",
+    "geo": {
+      "lat": 37.554708902937335,
+      "lng": 126.97067108873775,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "even-g2",
+        "status": "purchase_confirmed",
+        "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "official_list",
+    "source_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-f07cdc7c",
+    "name": "상봉하이마트",
+    "chain": "lotte-himart",
+    "address_road": "서울특별시 중랑구 망우동 489-26",
+    "sido": "서울특별시",
+    "sgg": "중랑구",
+    "geo": {
+      "lat": 37.59930042604204,
+      "lng": 127.0965454257215,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-55e9c9e4",
+    "name": "검단하이마트",
+    "chain": "lotte-himart",
+    "address_road": "인천광역시 검단구 당하동 1115-5",
+    "sido": "인천광역시",
+    "sgg": "검단구",
+    "geo": {
+      "lat": 37.587136263420184,
+      "lng": 126.6756944380617,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-66f2ec6b",
+    "name": "계양롯데마트하이마트",
+    "chain": "lotte-himart",
+    "address_road": "인천광역시 계양구 계산동 1059-1",
+    "sido": "인천광역시",
+    "sgg": "계양구",
+    "geo": {
+      "lat": 37.54084927714017,
+      "lng": 126.73600345352962,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-08d6bd14",
+    "name": "계산하이마트",
+    "chain": "lotte-himart",
+    "address_road": "인천광역시 계양구 계산동 1066-3",
+    "sido": "인천광역시",
+    "sgg": "계양구",
+    "geo": {
+      "lat": 37.53862768653776,
+      "lng": 126.73413166955508,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-99772979",
+    "name": "작전하이마트",
+    "chain": "lotte-himart",
+    "address_road": "인천광역시 계양구 작전동 472-1",
+    "sido": "인천광역시",
+    "sgg": "계양구",
+    "geo": {
+      "lat": 37.524984907551215,
+      "lng": 126.72167622339688,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-ce1f0b1b",
+    "name": "논현신도시하이마트",
+    "chain": "lotte-himart",
+    "address_road": "인천광역시 남동구 고잔동 257-2",
+    "sido": "인천광역시",
+    "sgg": "남동구",
+    "geo": {
+      "lat": 37.398730347620926,
+      "lng": 126.71272799646282,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-f0f5ac9a",
+    "name": "만수하이마트",
+    "chain": "lotte-himart",
+    "address_road": "인천광역시 남동구 만수동 874",
+    "sido": "인천광역시",
+    "sgg": "남동구",
+    "geo": {
+      "lat": 37.45901052731346,
+      "lng": 126.7277550149093,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-26f42c59",
+    "name": "주안하이마트",
+    "chain": "lotte-himart",
+    "address_road": "인천광역시 미추홀구 주안동 1531-2",
+    "sido": "인천광역시",
+    "sgg": "미추홀구",
+    "geo": {
+      "lat": 37.45038516048539,
+      "lng": 126.68939916966646,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-834d5314",
+    "name": "부평역롯데마트하이마트",
+    "chain": "lotte-himart",
+    "address_road": "인천광역시 부평구 부평동 738-21",
+    "sido": "인천광역시",
+    "sgg": "부평구",
+    "geo": {
+      "lat": 37.489567627353004,
+      "lng": 126.72335066095604,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-09bad7da",
+    "name": "부평롯데마트하이마트",
+    "chain": "lotte-himart",
+    "address_road": "인천광역시 부평구 산곡동 159-52",
+    "sido": "인천광역시",
+    "sgg": "부평구",
+    "geo": {
+      "lat": 37.505011815795015,
+      "lng": 126.70407481775327,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-9f3d42fc",
+    "name": "삼산롯데마트하이마트",
+    "chain": "lotte-himart",
+    "address_road": "인천광역시 부평구 삼산동 465-1",
+    "sido": "인천광역시",
+    "sgg": "부평구",
+    "geo": {
+      "lat": 37.50787437602259,
+      "lng": 126.73201444869757,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-661552a9",
+    "name": "간석하이마트",
+    "chain": "lotte-himart",
+    "address_road": "인천광역시 부평구 십정동 334-2",
+    "sido": "인천광역시",
+    "sgg": "부평구",
+    "geo": {
+      "lat": 37.47383740813561,
+      "lng": 126.69136525251541,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-38f64659",
+    "name": "부평구청하이마트",
+    "chain": "lotte-himart",
+    "address_road": "인천광역시 부평구 청천동 302",
+    "sido": "인천광역시",
+    "sgg": "부평구",
+    "geo": {
+      "lat": 37.507286151019535,
+      "lng": 126.71895376496065,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-f18e6a98",
+    "name": "석남하이마트",
+    "chain": "lotte-himart",
+    "address_road": "인천광역시 서해구 석남동 480-5",
+    "sido": "인천광역시",
+    "sgg": "서해구",
+    "geo": {
+      "lat": 37.510123902284754,
+      "lng": 126.67277816586613,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-b5f0d4e4",
+    "name": "홈씨씨인천하이마트",
+    "chain": "lotte-himart",
+    "address_road": "인천광역시 서해구 원창동 379-1",
+    "sido": "인천광역시",
+    "sgg": "서해구",
+    "geo": {
+      "lat": 37.51549384075553,
+      "lng": 126.64681767932994,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-75c2980f",
+    "name": "연수하이마트",
+    "chain": "lotte-himart",
+    "address_road": "인천광역시 연수구 동춘동 1113-1",
+    "sido": "인천광역시",
+    "sgg": "연수구",
+    "geo": {
+      "lat": 37.41591815019943,
+      "lng": 126.67299023117383,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-17abf210",
+    "name": "송도롯데마트하이마트",
+    "chain": "lotte-himart",
+    "address_road": "인천광역시 연수구 송도동 6-11",
+    "sido": "인천광역시",
+    "sgg": "연수구",
+    "geo": {
+      "lat": 37.38831436410483,
+      "lng": 126.64332416074978,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-8b7bd448",
+    "name": "영종도롯데마트하이마트",
+    "chain": "lotte-himart",
+    "address_road": "인천광역시 영종구 운서동 2803-2",
+    "sido": "인천광역시",
+    "sgg": "영종구",
+    "geo": {
+      "lat": 37.49267414657144,
+      "lng": 126.49121404678819,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "lotte-himart-99b89556",
+    "name": "동인천하이마트",
+    "chain": "lotte-himart",
+    "address_road": "인천광역시 제물포구 신생동 38-9",
+    "sido": "인천광역시",
+    "sgg": "제물포구",
+    "geo": {
+      "lat": 37.46574705068719,
+      "lng": 126.62879527873832,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "ray-ban-meta",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "product_id": "oakley-meta-hstn",
+        "status": "checking",
+        "evidence_url": "https://www.meta.com/kr/ai-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "chain_list",
+    "source_url": "https://secure.e-himart.co.kr/app/common/offLineShopSearchTab2",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "papyrus-2236feb9",
+    "name": "파피루스 분당점",
+    "chain": "papyrus",
+    "address_road": "경기도 성남시 분당구 분당로 55",
+    "sido": "경기도",
+    "sgg": "성남시 분당구",
+    "geo": {
+      "lat": 37.38302824764759,
+      "lng": 127.12148350555451,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "even-g2",
+        "status": "purchase_confirmed",
+        "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "official_list",
+    "source_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "papyrus-208692d4",
+    "name": "파피루스 갤러리아 광교점",
+    "chain": "papyrus",
+    "address_road": "경기도 수원시 영통구 광교중앙로 124",
+    "sido": "경기도",
+    "sgg": "수원시 영통구",
+    "geo": {
+      "lat": 37.28524760779293,
+      "lng": 127.057452302848,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "even-g2",
+        "status": "purchase_confirmed",
+        "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "official_list",
+    "source_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "papyrus-eac09c67",
+    "name": "파피루스 갤러리아 압구정점",
+    "chain": "papyrus",
+    "address_road": "서울특별시 강남구 압구정로 343",
+    "sido": "서울특별시",
+    "sgg": "강남구",
+    "geo": {
+      "lat": 37.528475484800225,
+      "lng": 127.04005269672784,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "even-g2",
+        "status": "purchase_confirmed",
+        "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "official_list",
+    "source_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "papyrus-070cda5f",
+    "name": "파피루스 코엑스점",
+    "chain": "papyrus",
+    "address_road": "서울특별시 강남구 영동대로 513",
+    "sido": "서울특별시",
+    "sgg": "강남구",
+    "geo": {
+      "lat": 37.51182392766045,
+      "lng": 127.05915906651836,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "even-g2",
+        "status": "purchase_confirmed",
+        "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "official_list",
+    "source_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "papyrus-d1aff402",
+    "name": "파피루스 나인원 한남점",
+    "chain": "papyrus",
+    "address_road": "서울특별시 용산구 한남대로 91",
+    "sido": "서울특별시",
+    "sgg": "용산구",
+    "geo": {
+      "lat": 37.53646936446517,
+      "lng": 127.00402949959066,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "even-g2",
+        "status": "purchase_confirmed",
+        "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "official_list",
+    "source_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "papyrus-480af505",
+    "name": "파피루스 롯데백화점 본점",
+    "chain": "papyrus",
+    "address_road": "서울특별시 중구 남대문로 81",
+    "sido": "서울특별시",
+    "sgg": "중구",
+    "geo": {
+      "lat": 37.56472988958067,
+      "lng": 126.98173046866881,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "even-g2",
+        "status": "purchase_confirmed",
+        "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "official_list",
+    "source_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "papyrus-94c84d62",
+    "name": "파피루스 광화문점",
+    "chain": "papyrus",
+    "address_road": "서울특별시 중구 세종대로 136",
+    "sido": "서울특별시",
+    "sgg": "중구",
+    "geo": {
+      "lat": 37.5684231777424,
+      "lng": 126.97825658029387,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "even-g2",
+        "status": "purchase_confirmed",
+        "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "official_list",
+    "source_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "shinsegae-dutyfree-fba78be3",
+    "name": "신세계면세점 인천공항 T2점",
+    "chain": "shinsegae-dutyfree",
+    "address_road": "인천광역시 영종구 제2터미널대로 446",
+    "sido": "인천광역시",
+    "sgg": "영종구",
+    "geo": {
+      "lat": 37.4692294436243,
+      "lng": 126.43315248399102,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "even-g2",
+        "status": "purchase_confirmed",
+        "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "official_list",
+    "source_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "sight-optical-652d04b8",
+    "name": "사이트안경 구로점",
+    "chain": "sight-optical",
+    "address_road": "서울특별시 구로구 디지털로 300",
+    "sido": "서울특별시",
+    "sgg": "구로구",
+    "geo": {
+      "lat": 37.48492708453708,
+      "lng": 126.89653808065762,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "even-g2",
+        "status": "purchase_confirmed",
+        "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "official_list",
+    "source_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "smartglass-visionlab-796175da",
+    "name": "강남 스마트글래스비전랩",
+    "chain": "smartglass-visionlab",
+    "address_road": "서울특별시 서초구 서초대로74길 3",
+    "sido": "서울특별시",
+    "sgg": "서초구",
+    "geo": {
+      "lat": 37.497224666073905,
+      "lng": 127.02620099369403,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "rokid-glasses",
+        "status": "trial_confirmed",
+        "evidence_url": "https://kr.rokid.com/official-retailers",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "official_list",
+    "source_url": "https://kr.rokid.com/official-retailers",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "viewhouse-optical-29f05923",
+    "name": "성수 뷰하우스안경",
+    "chain": "viewhouse-optical",
+    "address_road": "서울특별시 성동구 뚝섬로 440",
+    "sido": "서울특별시",
+    "sgg": "성동구",
+    "geo": {
+      "lat": 37.53751647178359,
+      "lng": 127.05929136222595,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "rokid-glasses",
+        "status": "trial_confirmed",
+        "evidence_url": "https://kr.rokid.com/official-retailers",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "official_list",
+    "source_url": "https://kr.rokid.com/official-retailers",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "ypbooks-f4f83a49",
+    "name": "영풍문고 여의도IFC몰점",
+    "chain": "ypbooks",
+    "address_road": "서울특별시 영등포구 국제금융로 10",
+    "sido": "서울특별시",
+    "sgg": "영등포구",
+    "geo": {
+      "lat": 37.52505031998971,
+      "lng": 126.92593174228743,
+      "level": "building"
+    },
+    "products": [
+      {
+        "product_id": "even-g2",
+        "status": "purchase_confirmed",
+        "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "hours": null,
+    "origin": "official_list",
+    "source_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+    "checked_at": "2026-12-11"
+  }
+]

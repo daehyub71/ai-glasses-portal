@@ -1,0 +1,10 @@
+{
+ "id": "smartglass-visionlab",
+ "name": "스마트글래스비전랩",
+ "kind": "official_list",
+ "products": [
+  "rokid-glasses"
+ ],
+ "basis_url": "https://kr.rokid.com/official-retailers",
+ "basis_note": "로키드 코리아 공식 판매처 안내의 전문 안경원 목록(착용 · 체험)"
+}

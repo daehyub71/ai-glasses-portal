@@ -1,0 +1,389 @@
+[
+ {
+  "chain": "papyrus",
+  "name": "파피루스 갤러리아 압구정점",
+  "address": "서울특별시 강남구 압구정로 343 갤러리아 WEST 5층",
+  "product_id": "even-g2",
+  "status": "purchase_confirmed",
+  "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+  "checked_at": "2026-12-11"
+ },
+ {
+  "chain": "papyrus",
+  "name": "파피루스 나인원 한남점",
+  "address": "서울특별시 용산구 한남대로 91 나인원한남 107동 G층 113호",
+  "product_id": "even-g2",
+  "status": "purchase_confirmed",
+  "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+  "checked_at": "2026-12-11"
+ },
+ {
+  "chain": "papyrus",
+  "name": "파피루스 코엑스점",
+  "address": "서울특별시 강남구 영동대로 513 코엑스 B1F E101",
+  "product_id": "even-g2",
+  "status": "purchase_confirmed",
+  "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+  "checked_at": "2026-12-11"
+ },
+ {
+  "chain": "papyrus",
+  "name": "파피루스 광화문점",
+  "address": "서울특별시 중구 세종대로 136 서울파이낸스센터 지하1층 120호",
+  "product_id": "even-g2",
+  "status": "purchase_confirmed",
+  "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+  "checked_at": "2026-12-11"
+ },
+ {
+  "chain": "papyrus",
+  "name": "파피루스 롯데백화점 본점",
+  "address": "서울특별시 중구 남대문로 81 롯데백화점 본점 5층",
+  "product_id": "even-g2",
+  "status": "purchase_confirmed",
+  "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+  "checked_at": "2026-12-11"
+ },
+ {
+  "chain": "papyrus",
+  "name": "파피루스 분당점",
+  "address": "경기도 성남시 분당구 분당로 55 퍼스트타워 1층",
+  "product_id": "even-g2",
+  "status": "purchase_confirmed",
+  "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+  "checked_at": "2026-12-11"
+ },
+ {
+  "chain": "papyrus",
+  "name": "파피루스 갤러리아 광교점",
+  "address": "경기도 수원시 영통구 광교중앙로 124 갤러리아백화점 8층",
+  "product_id": "even-g2",
+  "status": "purchase_confirmed",
+  "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+  "checked_at": "2026-12-11"
+ },
+ {
+  "chain": "blink",
+  "name": "블링크 안경 이태원점",
+  "address": "서울특별시 용산구 이태원로20가길 9-5 지하1층-2층",
+  "product_id": "even-g2",
+  "status": "purchase_confirmed",
+  "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+  "checked_at": "2026-12-11"
+ },
+ {
+  "chain": "blink",
+  "name": "블링크 안경 망원점",
+  "address": "서울특별시 마포구 포은로 93-1 지하1층~2층",
+  "product_id": "even-g2",
+  "status": "purchase_confirmed",
+  "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+  "checked_at": "2026-12-11"
+ },
+ {
+  "chain": "blink",
+  "name": "블링크 안경 혜화점",
+  "address": "서울특별시 종로구 창경궁로 271 1~2층",
+  "product_id": "even-g2",
+  "status": "purchase_confirmed",
+  "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+  "checked_at": "2026-12-11"
+ },
+ {
+  "chain": "sight-optical",
+  "name": "사이트안경 구로점",
+  "address": "서울특별시 구로구 디지털로 300 지밸리몰 1층 10호",
+  "product_id": "even-g2",
+  "status": "purchase_confirmed",
+  "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+  "checked_at": "2026-12-11"
+ },
+ {
+  "chain": "glasscode3927",
+  "name": "글라스코드3927 가산점",
+  "address": "서울특별시 금천구 벚꽃로 298 대륭포스트타워6차 1층 105호",
+  "product_id": "even-g2",
+  "status": "purchase_confirmed",
+  "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+  "checked_at": "2026-12-11"
+ },
+ {
+  "chain": "ypbooks",
+  "name": "영풍문고 여의도IFC몰점",
+  "address": "서울특별시 영등포구 국제금융로 10 IFC몰 지하2층",
+  "product_id": "even-g2",
+  "status": "purchase_confirmed",
+  "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+  "checked_at": "2026-12-11"
+ },
+ {
+  "chain": "lotte-himart",
+  "name": "롯데하이마트 용산아이파크몰점",
+  "address": "서울특별시 용산구 한강대로23길 55 아이파크몰 리빙파크 4층",
+  "product_id": "even-g2",
+  "status": "purchase_confirmed",
+  "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+  "checked_at": "2026-12-11"
+ },
+ {
+  "chain": "lotte-himart",
+  "name": "롯데하이마트 청량리롯데마트점",
+  "address": "서울특별시 동대문구 왕산로 214 롯데마트 청량리점 6층",
+  "product_id": "even-g2",
+  "status": "purchase_confirmed",
+  "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+  "checked_at": "2026-12-11"
+ },
+ {
+  "chain": "lotte-himart",
+  "name": "롯데하이마트 서울역롯데마트점",
+  "address": "서울특별시 중구 한강대로 405 3층",
+  "product_id": "even-g2",
+  "status": "purchase_confirmed",
+  "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+  "checked_at": "2026-12-11"
+ },
+ {
+  "chain": "lotte-himart",
+  "name": "롯데하이마트 월드타워점",
+  "address": "서울특별시 송파구 올림픽로 300 롯데월드몰 3층",
+  "product_id": "even-g2",
+  "status": "purchase_confirmed",
+  "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+  "checked_at": "2026-12-11"
+ },
+ {
+  "chain": "lotte-himart",
+  "name": "롯데하이마트 더나노스퀘어동대문점",
+  "address": "서울특별시 중구 을지로 264 던던동대문 지하1~2층",
+  "product_id": "even-g2",
+  "status": "purchase_confirmed",
+  "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+  "checked_at": "2026-12-11"
+ },
+ {
+  "chain": "kyobo",
+  "name": "교보문고 광화문점",
+  "address": "서울특별시 종로구 종로 1 교보생명빌딩 B1",
+  "product_id": "even-g2",
+  "status": "purchase_confirmed",
+  "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+  "checked_at": "2026-12-11"
+ },
+ {
+  "chain": "kyobo",
+  "name": "교보문고 잠실점",
+  "address": "서울특별시 송파구 올림픽로 269 롯데캐슬플라자 지하1층",
+  "product_id": "even-g2",
+  "status": "purchase_confirmed",
+  "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+  "checked_at": "2026-12-11"
+ },
+ {
+  "chain": "kyobo",
+  "name": "교보문고 영등포점",
+  "address": "서울특별시 영등포구 영중로 15 타임스퀘어 2층",
+  "product_id": "even-g2",
+  "status": "purchase_confirmed",
+  "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+  "checked_at": "2026-12-11"
+ },
+ {
+  "chain": "kyobo",
+  "name": "교보문고 강남점",
+  "address": "서울특별시 서초구 강남대로 465 교보타워 B2",
+  "product_id": "even-g2",
+  "status": "purchase_confirmed",
+  "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+  "checked_at": "2026-12-11"
+ },
+ {
+  "chain": "kyobo",
+  "name": "교보문고 판교점",
+  "address": "경기도 성남시 분당구 판교역로146번길 20 현대백화점 판교점 B2",
+  "product_id": "even-g2",
+  "status": "purchase_confirmed",
+  "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+  "checked_at": "2026-12-11"
+ },
+ {
+  "chain": "shinsegae-dutyfree",
+  "name": "신세계면세점 인천공항 T2점",
+  "address": "인천광역시 영종구 제2터미널대로 446 인천국제공항 제2여객터미널 3층 면세구역",
+  "product_id": "even-g2",
+  "status": "purchase_confirmed",
+  "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+  "checked_at": "2026-12-11"
+ },
+ {
+  "chain": "emart",
+  "name": "이마트 다산점",
+  "address": "경기도 남양주시 도농로 24",
+  "product_id": "even-g2",
+  "status": "purchase_confirmed",
+  "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+  "checked_at": "2026-12-11"
+ },
+ {
+  "chain": "emart",
+  "name": "이마트 영등포점",
+  "address": "서울특별시 영등포구 영중로 15 타임스퀘어 B1",
+  "product_id": "even-g2",
+  "status": "purchase_confirmed",
+  "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+  "checked_at": "2026-12-11"
+ },
+ {
+  "chain": "emart",
+  "name": "이마트 연수점",
+  "address": "인천광역시 연수구 경원대로 184",
+  "product_id": "even-g2",
+  "status": "purchase_confirmed",
+  "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+  "checked_at": "2026-12-11"
+ },
+ {
+  "chain": "electro-mart",
+  "name": "일렉트로마트 스타필드 하남점",
+  "address": "경기도 하남시 미사대로 750 스타필드 하남",
+  "product_id": "even-g2",
+  "status": "purchase_confirmed",
+  "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+  "checked_at": "2026-12-11"
+ },
+ {
+  "chain": "emart",
+  "name": "이마트 이천점",
+  "address": "경기도 이천시 이섭대천로 1440-50",
+  "product_id": "even-g2",
+  "status": "purchase_confirmed",
+  "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+  "checked_at": "2026-12-11"
+ },
+ {
+  "chain": "emart",
+  "name": "이마트 자양점",
+  "address": "서울특별시 광진구 아차산로 272",
+  "product_id": "even-g2",
+  "status": "purchase_confirmed",
+  "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+  "checked_at": "2026-12-11"
+ },
+ {
+  "chain": "emart",
+  "name": "이마트 월계점",
+  "address": "서울특별시 노원구 마들로3길 15",
+  "product_id": "even-g2",
+  "status": "purchase_confirmed",
+  "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+  "checked_at": "2026-12-11"
+ },
+ {
+  "chain": "emart",
+  "name": "이마트 가든5점",
+  "address": "서울특별시 송파구 충민로 10 가든파이브툴 지하1층",
+  "product_id": "even-g2",
+  "status": "purchase_confirmed",
+  "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+  "checked_at": "2026-12-11"
+ },
+ {
+  "chain": "emart",
+  "name": "이마트 경기광주점",
+  "address": "경기도 광주시 광주대로 30 광주터미널 이프라자",
+  "product_id": "even-g2",
+  "status": "purchase_confirmed",
+  "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+  "checked_at": "2026-12-11"
+ },
+ {
+  "chain": "emart",
+  "name": "이마트 은평점",
+  "address": "서울특별시 은평구 은평로 111",
+  "product_id": "even-g2",
+  "status": "purchase_confirmed",
+  "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+  "checked_at": "2026-12-11"
+ },
+ {
+  "chain": "emart",
+  "name": "이마트 창동점",
+  "address": "서울특별시 도봉구 노해로65길 4",
+  "product_id": "even-g2",
+  "status": "purchase_confirmed",
+  "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+  "checked_at": "2026-12-11"
+ },
+ {
+  "chain": "electro-mart",
+  "name": "일렉트로마트 스타필드 고양점",
+  "address": "경기도 고양시 덕양구 고양대로 1955 스타필드 고양 2층",
+  "product_id": "even-g2",
+  "status": "purchase_confirmed",
+  "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+  "checked_at": "2026-12-11"
+ },
+ {
+  "chain": "emart",
+  "name": "이마트 광명소하점",
+  "address": "경기도 광명시 소하로 97",
+  "product_id": "even-g2",
+  "status": "purchase_confirmed",
+  "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+  "checked_at": "2026-12-11"
+ },
+ {
+  "chain": "istore",
+  "name": "아이스토어 롯데몰 청량리점",
+  "address": "서울특별시 동대문구 왕산로 200 롯데몰 청량리(롯데백화점 청량리점 신관)",
+  "product_id": "even-g2",
+  "status": "purchase_confirmed",
+  "evidence_url": "https://evenrealities.co.kr/store-locator/store-locator.html",
+  "checked_at": "2026-12-11"
+ },
+ {
+  "chain": "eyedaq",
+  "name": "명동 아이닥안경",
+  "address": "서울특별시 중구 명동3길 6 개양빌딩 11층",
+  "product_id": "rokid-glasses",
+  "status": "trial_confirmed",
+  "evidence_url": "https://kr.rokid.com/official-retailers",
+  "checked_at": "2026-12-11"
+ },
+ {
+  "chain": "jinis-optical",
+  "name": "동탄 지니스안경",
+  "address": "경기도 화성시 동탄구 동탄대로 537 라스플로레스 A동",
+  "product_id": "rokid-glasses",
+  "status": "trial_confirmed",
+  "evidence_url": "https://kr.rokid.com/official-retailers",
+  "checked_at": "2026-12-11"
+ },
+ {
+  "chain": "viewhouse-optical",
+  "name": "성수 뷰하우스안경",
+  "address": "서울특별시 성동구 뚝섬로 440 1층",
+  "product_id": "rokid-glasses",
+  "status": "trial_confirmed",
+  "evidence_url": "https://kr.rokid.com/official-retailers",
+  "checked_at": "2026-12-11"
+ },
+ {
+  "chain": "smartglass-visionlab",
+  "name": "강남 스마트글래스비전랩",
+  "address": "서울특별시 서초구 서초대로74길 3 글로리서울빌딩 1층",
+  "product_id": "rokid-glasses",
+  "status": "trial_confirmed",
+  "evidence_url": "https://kr.rokid.com/official-retailers",
+  "checked_at": "2026-12-11"
+ },
+ {
+  "chain": "glasscode3927",
+  "name": "글라스코드3927 가산점",
+  "address": "서울특별시 금천구 벚꽃로 298 대륭포스트타워6차 1층",
+  "product_id": "rokid-glasses",
+  "status": "trial_confirmed",
+  "evidence_url": "https://kr.rokid.com/official-retailers",
+  "checked_at": "2026-12-11"
+ }
+]

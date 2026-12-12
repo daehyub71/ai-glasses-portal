@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+/* 색 · 글꼴 — 홈 D 시안(스카이 블루 + 바이올렛, 합의 12-11) */
+@theme {
+  --color-bg: #e3f1ff;
+  --color-ink: #0b1b33;
+  --color-accent: #6a3df0;
+  --color-sub: #ff4fa3;
+  --color-surface: #ffffff;
+  --color-line: #b4cbe4;
+  --color-photo-accent: #ffb3d9;
+  /* 시안에서 쓴 보조 색: 흐린 글자 · 사진 자리 바탕 */
+  --color-muted: #4a5a73;
+  --color-band: #d6e8fb;
+
+  --font-sans: var(--font-noto-sans-kr), system-ui, sans-serif;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-ink);
+}
+
+/* OSM 바탕을 쓸 때 회색조로 (CARTO 키가 없을 때) */
+.tiles-gray {
+  filter: grayscale(1) brightness(1.06) contrast(0.9);
+}

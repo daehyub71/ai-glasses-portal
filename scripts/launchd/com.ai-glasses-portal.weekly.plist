@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- 토요일 11:00 (KST, 맥 로컬 시각) 자동 갱신. __ROOT__ 는 저장소 절대 경로로 바뀐다. 설치: scripts/install_launchd.sh -->
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.ai-glasses-portal.weekly</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/bin/bash</string>
+        <string>__ROOT__/scripts/weekly_update.sh</string>
+    </array>
+    <key>WorkingDirectory</key>
+    <string>__ROOT__</string>
+    <key>StartCalendarInterval</key>
+    <dict>
+        <key>Weekday</key><integer>6</integer>
+        <key>Hour</key><integer>11</integer>
+        <key>Minute</key><integer>0</integer>
+    </dict>
+    <key>RunAtLoad</key>
+    <false/>
+    <key>StandardOutPath</key>
+    <string>__ROOT__/logs/launchd-weekly.log</string>
+    <key>StandardErrorPath</key>
+    <string>__ROOT__/logs/launchd-weekly.log</string>
+</dict>
+</plist>

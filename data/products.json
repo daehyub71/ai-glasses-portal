@@ -1,0 +1,1200 @@
+[
+  {
+    "id": "rokid-glasses",
+    "name_ko": "로키드 글래스",
+    "name_en": "Rokid Glasses",
+    "maker": "Rokid",
+    "category": "display",
+    "status": "kr_released",
+    "released_kr": null,
+    "summary": "실시간 번역 자막과 음성 AI 비서를 제공하는 AI 안경 (한국 공식몰 판매)",
+    "official_url": "https://kr.rokid.com/shop/?idx=3",
+    "specs": {
+      "weight_g": {
+        "value": 49,
+        "source_url": "https://kr.rokid.com/rokid-ai-glasses",
+        "checked_at": "2026-12-11"
+      },
+      "battery": {
+        "value": "210mAh 내장 배터리 · 통화 4시간 · 음악 6시간 연속 재생",
+        "source_url": "https://kr.rokid.com/rokid-ai-glasses",
+        "checked_at": "2026-12-11"
+      },
+      "camera": {
+        "value": "사진·영상 촬영, 1200만 화소 (Sony IMX681)",
+        "source_url": "https://kr.rokid.com/rokid-ai-glasses",
+        "checked_at": "2026-12-11"
+      },
+      "display": {
+        "value": "양안 Micro-LED 디스플레이 (0.15cc 엔진, 최대 1500니트)",
+        "source_url": "https://kr.rokid.com/rokid-ai-glasses",
+        "checked_at": "2026-12-11"
+      },
+      "assistant": {
+        "value": "ChatGPT · Gemini 선택, 호출어 「하이 로키드」",
+        "source_url": "https://kr.rokid.com/rokid-ai-glasses",
+        "checked_at": "2026-12-11"
+      },
+      "korean_support": {
+        "value": "앱 한국어 지원 · 실시간 번역 한국어 포함 (89개 이상 언어)",
+        "source_url": "https://kr.rokid.com/rokid-ai-glasses",
+        "checked_at": "2026-12-11"
+      },
+      "prescription": {
+        "value": "가능 (도수·난시 렌즈 클립온 장착)",
+        "source_url": "https://kr.rokid.com/rokid-ai-glasses",
+        "checked_at": "2026-12-11"
+      },
+      "companion": {
+        "value": "전용 앱 (대화 기록 · 양국어 자막)",
+        "source_url": "https://kr.rokid.com/rokid-ai-glasses",
+        "checked_at": "2026-12-11"
+      }
+    },
+    "sellers": [
+      {
+        "name": "로키드 한국 공식몰",
+        "url": "https://kr.rokid.com/shop/?idx=3"
+      }
+    ],
+    "prices": [
+      {
+        "model": "기본",
+        "list_price": 999000,
+        "sale_price": null,
+        "currency": "KRW",
+        "source_url": "https://kr.rokid.com/shop/?idx=3",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "image": {
+      "url": "https://cdn-optimized.imweb.me/upload/S202606222b041e98cde9a/9f3e2dc083ec4.png?w=750",
+      "source_url": "https://kr.rokid.com/shop/?idx=3",
+      "checked_at": "2026-12-11"
+    },
+    "overseas": null,
+    "sources": [
+      {
+        "url": "https://kr.rokid.com/shop/?idx=3",
+        "kind": "official",
+        "note": "가격 999,000원, 실시간 번역·자막·음성 비서·사진 영상 촬영 문구"
+      },
+      {
+        "url": "https://kr.rokid.com/rokid-ai-glasses",
+        "kind": "official",
+        "note": "1200만 화소 · 49g · 한국어 앱 지원 · 국내 내비 미작동 · 통화 4시간 · 음악 6시간"
+      },
+      {
+        "url": "https://kr.rokid.com/rokid-news/?idx=172234401&bmode=view",
+        "kind": "official",
+        "note": "2026-07-06 예약판매 공지. 국내 출시일은 공식 확인 못 해 null (10-22 발표회 날짜는 블로그 근거뿐)"
+      }
+    ],
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "ray-ban-meta",
+    "name_ko": "레이밴 메타",
+    "name_en": "Ray-Ban Meta",
+    "maker": "Meta (EssilorLuxottica)",
+    "category": "voice_camera",
+    "status": "kr_released",
+    "released_kr": "2026-05-25",
+    "summary": "Meta AI 음성 비서와 3K 카메라를 갖춘 AI 안경 (Gen 2는 2026-05-25 국내 출시)",
+    "official_url": "https://www.meta.com/kr/ai-glasses/ray-ban-meta/",
+    "specs": {
+      "weight_g": {
+        "value": 51.5,
+        "source_url": "https://engadget.com/2268392/ray-ban-meta-gen-3-vs-gen-2-ai-glasses-comparison",
+        "checked_at": "2026-12-11"
+      },
+      "battery": {
+        "value": "1회 충전 최대 9시간 (Gen 3)",
+        "source_url": "https://www.meta.com/kr/ai-glasses/ray-ban-meta/",
+        "checked_at": "2026-12-11"
+      },
+      "camera": {
+        "value": "3K UHD 동영상 (초당 30프레임)",
+        "source_url": "https://www.meta.com/kr/ai-glasses/ray-ban-meta/",
+        "checked_at": "2026-12-11"
+      },
+      "display": null,
+      "assistant": {
+        "value": "Meta AI",
+        "source_url": "https://www.meta.com/kr/ai-glasses/ray-ban-meta/",
+        "checked_at": "2026-12-11"
+      },
+      "korean_support": {
+        "value": "실시간 번역 한국어 포함 (번역 가능 언어 20개)",
+        "source_url": "https://about.fb.com/ko/news/2026/07/korean-live-translation-comes-to-ray-ban-meta-and-oakley-meta/",
+        "checked_at": "2026-12-11"
+      },
+      "prescription": null,
+      "companion": {
+        "value": "Meta AI 앱",
+        "source_url": "https://www.meta.com/kr/ai-glasses/ray-ban-meta/",
+        "checked_at": "2026-12-11"
+      }
+    },
+    "sellers": [
+      {
+        "name": "Meta 스토어 (한국)",
+        "url": "https://www.meta.com/kr/ai-glasses/ray-ban-meta/"
+      }
+    ],
+    "prices": [
+      {
+        "model": "Ray-Ban Meta (Gen 3)",
+        "list_price": 740000,
+        "sale_price": null,
+        "currency": "KRW",
+        "source_url": "https://www.meta.com/kr/ai-glasses/ray-ban-meta/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "model": "Ray-Ban Meta (Gen 2)",
+        "list_price": 690000,
+        "sale_price": 517500,
+        "currency": "KRW",
+        "source_url": "https://www.meta.com/kr/ai-glasses/ray-ban-meta/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "image": {
+      "url": "https://about.fb.com/ko/wp-content/uploads/sites/16/2026/05/01_Our-First-Prescription-Optimized-AI-Glasses_Carousel-01.jpg?w=1024",
+      "source_url": "https://about.fb.com/ko/news/2026/05/meta-wearables-launch-in-korea/",
+      "checked_at": "2026-12-11"
+    },
+    "overseas": null,
+    "sources": [
+      {
+        "url": "https://www.meta.com/kr/ai-glasses/ray-ban-meta/",
+        "kind": "official",
+        "note": "Gen 3 가격 740,000원, Gen 2 690,000원 → 517,500원, 배터리 9시간, 3K 영상, Meta AI"
+      },
+      {
+        "url": "https://engadget.com/2268392/ray-ban-meta-gen-3-vs-gen-2-ai-glasses-comparison",
+        "kind": "press",
+        "note": "Gen 3 Wayfarer 무게 51.5g (글로벌 보도)"
+      },
+      {
+        "url": "https://about.fb.com/ko/news/2026/05/meta-wearables-launch-in-korea/",
+        "kind": "official",
+        "note": "2026-05-25 국내 출시 — 이 날짜는 Gen 2 기준. Gen 3 는 아님"
+      },
+      {
+        "url": "https://www.wikitree.co.kr/articles/1165505",
+        "kind": "press",
+        "note": "Gen 3 국내 공식 출시 2026-10-12 (언론 1건)"
+      },
+      {
+        "url": "https://about.fb.com/ko/news/2026/07/korean-live-translation-comes-to-ray-ban-meta-and-oakley-meta/",
+        "kind": "official",
+        "note": "2026-07-06 메타 뉴스룸: 한국어 포함 20개 언어 실시간 번역"
+      }
+    ],
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "oakley-meta-hstn",
+    "name_ko": "오클리 메타 HSTN",
+    "name_en": "Oakley Meta HSTN",
+    "maker": "Meta (Oakley)",
+    "category": "voice_camera",
+    "status": "kr_released",
+    "released_kr": "2026-05-25",
+    "summary": "스포츠용 디자인의 Meta AI 안경, 12MP 카메라와 오픈 이어 스피커 탑재",
+    "official_url": "https://www.meta.com/kr/ai-glasses/oakley-meta-hstn/",
+    "specs": {
+      "weight_g": null,
+      "battery": null,
+      "camera": {
+        "value": "12MP 카메라, 3K 영상",
+        "source_url": "https://www.meta.com/kr/ai-glasses/oakley-meta-hstn/",
+        "checked_at": "2026-12-11"
+      },
+      "display": null,
+      "assistant": {
+        "value": "Meta AI",
+        "source_url": "https://www.meta.com/kr/ai-glasses/oakley-meta-hstn/",
+        "checked_at": "2026-12-11"
+      },
+      "korean_support": {
+        "value": "실시간 번역 한국어 포함 (Oakley Meta 라인)",
+        "source_url": "https://about.fb.com/ko/news/2026/07/korean-live-translation-comes-to-ray-ban-meta-and-oakley-meta/",
+        "checked_at": "2026-12-11"
+      },
+      "prescription": null,
+      "companion": {
+        "value": "Meta AI 앱",
+        "source_url": "https://www.meta.com/kr/ai-glasses/oakley-meta-hstn/",
+        "checked_at": "2026-12-11"
+      }
+    },
+    "sellers": [
+      {
+        "name": "Meta 스토어 (한국)",
+        "url": "https://www.meta.com/kr/ai-glasses/oakley-meta-hstn/"
+      }
+    ],
+    "prices": [
+      {
+        "model": "Oakley Meta HSTN",
+        "list_price": 720000,
+        "sale_price": 540000,
+        "currency": "KRW",
+        "source_url": "https://www.meta.com/kr/ai-glasses/oakley-meta-hstn/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "image": {
+      "url": "https://lookaside.fbsbx.com/elementpath/media/?media_id=1975560469645369&version=1794339582&transcode_extension=webp",
+      "source_url": "https://www.meta.com/kr/ai-glasses/oakley-meta-hstn/",
+      "checked_at": "2026-12-11"
+    },
+    "overseas": null,
+    "sources": [
+      {
+        "url": "https://www.meta.com/kr/ai-glasses/oakley-meta-hstn/",
+        "kind": "official",
+        "note": "정가 720,000원, 할인가 540,000원(25%), 12MP 카메라, Meta AI"
+      },
+      {
+        "url": "https://about.fb.com/ko/news/2026/05/meta-wearables-launch-in-korea/",
+        "kind": "official",
+        "note": "2026-05-25 국내 출시 (HSTN · VANGUARD)"
+      },
+      {
+        "url": "https://about.fb.com/ko/news/2026/07/korean-live-translation-comes-to-ray-ban-meta-and-oakley-meta/",
+        "kind": "official",
+        "note": "2026-07-06 메타 뉴스룸: 실시간 번역 (Oakley Meta 포함)"
+      }
+    ],
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "even-g2",
+    "name_ko": "이븐 리얼리티스 G2",
+    "name_en": "Even Realities G2",
+    "maker": "Even Realities",
+    "category": "display",
+    "status": "kr_released",
+    "released_kr": null,
+    "summary": "안경 렌즈에 정보를 띄우는 디스플레이 AI 안경, 한국 공식 사이트에서 구매처로 연결",
+    "official_url": "https://evenrealities.co.kr/product/even-g2/11/",
+    "specs": {
+      "weight_g": {
+        "value": 36,
+        "source_url": "https://evenrealities.com/smart-glasses",
+        "checked_at": "2026-12-11"
+      },
+      "battery": {
+        "value": "단일 충전 최대 2일 (충전 케이스로 7회 충전)",
+        "source_url": "https://evenrealities.com/smart-glasses",
+        "checked_at": "2026-12-11"
+      },
+      "camera": {
+        "value": "없음 (마이크로로 음성 입력)",
+        "source_url": "https://evenrealities.com/smart-glasses",
+        "checked_at": "2026-12-11"
+      },
+      "display": {
+        "value": "렌즈 디스플레이 (헤드업, 약 2m 앞에 투사)",
+        "source_url": "https://evenrealities.com/smart-glasses",
+        "checked_at": "2026-12-11"
+      },
+      "assistant": {
+        "value": "Even AI (자체 EvenLLM)",
+        "source_url": "https://evenrealities.com/smart-glasses",
+        "checked_at": "2026-12-11"
+      },
+      "korean_support": {
+        "value": "한국어 앱 · 한국어 자막 · 번역 공식 지원",
+        "source_url": "https://evenrealities.co.kr/product/even-g2/11/",
+        "checked_at": "2026-12-11"
+      },
+      "prescription": {
+        "value": "가능 (-12.00 ~ +12.00) · 국내는 단초점 · 누진 모두 공식 파트너 안경원에서만, 온라인 주문 불가",
+        "source_url": "https://evenrealities.co.kr/product/even-g2/11/",
+        "checked_at": "2026-12-11"
+      },
+      "companion": {
+        "value": "Even 앱 (iOS · Android)",
+        "source_url": "https://evenrealities.com/smart-glasses",
+        "checked_at": "2026-12-11"
+      }
+    },
+    "sellers": [
+      {
+        "name": "이븐 리얼리티스 한국 사이트 구매처 링크 (네이버 브랜드스토어 표기는 블로그 기준)",
+        "url": "https://evenrealities.co.kr/product/even-g2/11/"
+      }
+    ],
+    "prices": [
+      {
+        "model": "G2 (본체 + 충전 케이스)",
+        "list_price": 1099000,
+        "sale_price": null,
+        "currency": "KRW",
+        "source_url": "https://m.etnews.com/20260803000415",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "image": {
+      "url": "https://ecimg.cafe24img.com/pg3198b31504525091/evenrealities/web/product/big/20260825/14b71592bf5efba7d277945744f1abf4.png",
+      "source_url": "https://evenrealities.co.kr/product/even-g2/11/",
+      "checked_at": "2026-12-11"
+    },
+    "overseas": null,
+    "sources": [
+      {
+        "url": "https://evenrealities.co.kr/product/even-g2/11/",
+        "kind": "official",
+        "note": "제품 페이지 (가격 표기 없음, 구매처로 이동하기)"
+      },
+      {
+        "url": "https://foxcg.com/even-realities-g2-price-store-experience/",
+        "kind": "blog",
+        "note": "국내 정가 1,099,000원(충전 케이스 포함), 네이버 공식 브랜드스토어 판매 표기"
+      },
+      {
+        "url": "https://m.etnews.com/20260803000415",
+        "kind": "press",
+        "note": "2026-08 국내 정식 출시 보도 (일자 미확인, released_kr null), 가격 109만 9,000원"
+      }
+    ],
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "samsung-gentle-monster",
+    "name_ko": "삼성 × 젠틀몬스터 인텔리전트 아이웨어",
+    "name_en": "Samsung x Gentle Monster Intelligent Eyewear",
+    "maker": "Samsung Electronics (with Google, Gentle Monster)",
+    "category": "voice_camera",
+    "status": "kr_released",
+    "released_kr": "2026-12-10",
+    "summary": "구글 제미나이를 탑재한 AI 안경, 젠틀몬스터 컬렉션 16종을 국내 젠틀몬스터 매장에서 판매",
+    "official_url": "https://news.samsung.com/kr/삼성전자-구글·젠틀몬스터·워비파커와-협업한-인",
+    "specs": {
+      "weight_g": {
+        "value": 41,
+        "source_url": "https://www.samsung.com/sec/intelligent-eyewear/",
+        "checked_at": "2026-12-11"
+      },
+      "battery": {
+        "value": "1회 충전 최대 9시간 (충전 케이스 사용 시 최대 72시간)",
+        "source_url": "https://news.samsung.com/kr/삼성전자-구글·젠틀몬스터·워비파커와-협업한-인",
+        "checked_at": "2026-12-11"
+      },
+      "camera": {
+        "value": "1,200만 화소 HDR 카메라 (프레임 왼쪽)",
+        "source_url": "https://news.samsung.com/kr/삼성전자-구글·젠틀몬스터·워비파커와-협업한-인",
+        "checked_at": "2026-12-11"
+      },
+      "display": null,
+      "assistant": {
+        "value": "구글 제미나이",
+        "source_url": "https://news.samsung.com/kr/삼성전자-구글·젠틀몬스터·워비파커와-협업한-인",
+        "checked_at": "2026-12-11"
+      },
+      "korean_support": null,
+      "prescription": {
+        "value": "가능 (도수 렌즈 호환 · 젠틀몬스터 도수 서비스 없음, 안경점 상담)",
+        "source_url": "https://www.samsung.com/sec/intelligent-eyewear/",
+        "checked_at": "2026-12-11"
+      },
+      "companion": {
+        "value": "갤럭시 폰 연동 (스플릿 컴퓨팅)",
+        "source_url": "https://news.samsung.com/kr/삼성전자-구글·젠틀몬스터·워비파커와-협업한-인",
+        "checked_at": "2026-12-11"
+      }
+    },
+    "sellers": [
+      {
+        "name": "젠틀몬스터 전국 매장 (온라인은 사전판매 문구 기준)",
+        "url": "https://news.samsung.com/kr/삼성전자-구글·젠틀몬스터·워비파커와-협업한-인"
+      }
+    ],
+    "prices": [
+      {
+        "model": "젠틀몬스터 컬렉션 (가격 하한, 모델별 상이)",
+        "list_price": 650000,
+        "sale_price": null,
+        "currency": "KRW",
+        "source_url": "https://news.samsung.com/kr/삼성전자-구글·젠틀몬스터·워비파커와-협업한-인",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "model": "젠틀몬스터 컬렉션 (가격 상한, 모델별 상이)",
+        "list_price": 700000,
+        "sale_price": null,
+        "currency": "KRW",
+        "source_url": "https://news.samsung.com/kr/삼성전자-구글·젠틀몬스터·워비파커와-협업한-인",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "image": {
+      "url": "https://img.kr.news.samsung.com/kr/wp-content/uploads/2026/11/12135412/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-%EA%B5%AC%EA%B8%80-%EC%A0%A0%ED%8B%80%EB%AA%AC%EC%8A%A4%ED%84%B0-%EC%9D%B8%ED%85%94%EB%A6%AC%EC%A0%84%ED%8A%B8-%EC%95%84%EC%9D%B4%EC%9B%A8%EC%96%B4-1.jpg",
+      "source_url": "https://news.samsung.com/kr/삼성전자-구글·젠틀몬스터·워비파커와-협업한-인",
+      "checked_at": "2026-12-11"
+    },
+    "overseas": null,
+    "sources": [
+      {
+        "url": "https://news.samsung.com/kr/삼성전자-구글·젠틀몬스터·워비파커와-협업한-인",
+        "kind": "official",
+        "note": "삼성전자 뉴스룸 보도자료: 가격 65만~70만원(VAT 포함), 12월 10일 출시, 무게 약 41g(프레임), 9시간·72시간, 1,200만 화소"
+      }
+    ],
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "meta-ray-ban-display",
+    "name_ko": "메타 레이밴 디스플레이",
+    "name_en": "Meta Ray-Ban Display",
+    "maker": "Meta",
+    "category": "display",
+    "status": "overseas_only",
+    "released_kr": null,
+    "summary": "오른쪽 렌즈 안쪽에 작은 디스플레이를 넣고, 손목 밴드(Neural Band)로 조작하는 AI 안경",
+    "official_url": "https://www.meta.com/gb/ai-glasses/meta-ray-ban-display/",
+    "specs": {
+      "weight_g": null,
+      "battery": {
+        "value": "최대 6시간 (영국 스토어 기준)",
+        "source_url": "https://mixed-news.com/en/meta-ray-ban-display-uk-749-germany-899-five-markets/",
+        "checked_at": "2026-12-11"
+      },
+      "camera": null,
+      "display": {
+        "value": "렌즈 안 개인 디스플레이",
+        "source_url": "https://www.meta.com/gb/ai-glasses/meta-ray-ban-display/",
+        "checked_at": "2026-12-11"
+      },
+      "assistant": null,
+      "korean_support": null,
+      "prescription": {
+        "value": "처방 렌즈 주문 가능 (미국·캐나다는 meta.com)",
+        "source_url": "https://mixed-news.com/en/meta-ray-ban-display-uk-749-germany-899-five-markets/",
+        "checked_at": "2026-12-11"
+      },
+      "companion": {
+        "value": "Meta Neural Band (손목 컨트롤러)",
+        "source_url": "https://www.meta.com/gb/ai-glasses/meta-ray-ban-display/",
+        "checked_at": "2026-12-11"
+      }
+    },
+    "sellers": [
+      {
+        "name": "Meta 공식 스토어 (영국 페이지)",
+        "url": "https://www.meta.com/gb/ai-glasses/meta-ray-ban-display/"
+      }
+    ],
+    "prices": [
+      {
+        "model": "안경 + Neural Band (미국)",
+        "list_price": 799,
+        "sale_price": null,
+        "currency": "USD",
+        "source_url": "https://mixed-news.com/en/meta-ray-ban-display-uk-749-germany-899-five-markets/",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "model": "안경 + Neural Band (프랑스 · 이탈리아 · 독일)",
+        "list_price": 899,
+        "sale_price": null,
+        "currency": "EUR",
+        "source_url": "https://mixed-news.com/en/meta-ray-ban-display-uk-749-germany-899-five-markets/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "image": {
+      "url": "https://lookaside.fbsbx.com/elementpath/media/?media_id=2061368471315981&version=1794964461&transcode_extension=webp",
+      "source_url": "https://www.meta.com/gb/ai-glasses/meta-ray-ban-display/",
+      "checked_at": "2026-12-11"
+    },
+    "overseas": {
+      "countries": [
+        "미국",
+        "캐나다",
+        "영국",
+        "프랑스",
+        "이탈리아",
+        "독일"
+      ],
+      "note": "영국·캐나다 2026-09-23 판매 시작(영국 £749, 캐나다 CA$1,149 — 스키마 통화 밖이라 prices에서 뺌). 프랑스·이탈리아·독일은 9-23 예약, 10-13 본판매(€899). 처방 렌즈는 프랑스·이탈리아 10-13부터 광학 매장, 독일은 연내 예정. 메타 한국 페이지 'Not sold in your region'은 사용자 확인 사항. 언론 기사에 한국어 지원 정보 없음(캘린더 제어는 미국에서 영어)."
+    },
+    "sources": [
+      {
+        "url": "https://mixed-news.com/en/meta-ray-ban-display-uk-749-germany-899-five-markets/",
+        "kind": "press",
+        "note": "국가별 가격·판매 시작일 (본문 열어 확인)"
+      },
+      {
+        "url": "https://www.roadtovr.com/meta-ray-ban-display-int-launch-connect-2026/",
+        "kind": "press",
+        "note": "해외 확대 발표 (본문 열어 확인, 한국 언급 없음)"
+      },
+      {
+        "url": "https://www.meta.com/gb/ai-glasses/meta-ray-ban-display/",
+        "kind": "official",
+        "note": "제품 페이지 — 본문은 열리지 않아 제목만 확인"
+      }
+    ],
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "oakley-meta-vanguard",
+    "name_ko": "오클리 메타 밴가드",
+    "name_en": "Oakley Meta Vanguard",
+    "maker": "Meta (Oakley)",
+    "category": "voice_camera",
+    "status": "kr_released",
+    "released_kr": "2026-05-25",
+    "summary": "운동용 카메라와 음성 AI를 갖춘 오클리 스포츠 안경, 디스플레이 없음 (2026-05-25 국내 출시)",
+    "official_url": "https://www.meta.com/kr/ai-glasses/oakley-meta-vanguard/",
+    "specs": {
+      "weight_g": null,
+      "battery": {
+        "value": "최대 9시간",
+        "source_url": "https://www.meta.com/kr/ai-glasses/oakley-meta-vanguard/",
+        "checked_at": "2026-12-11"
+      },
+      "camera": {
+        "value": "12MP 카메라 · 3K 영상 (화각 122°)",
+        "source_url": "https://www.meta.com/kr/ai-glasses/oakley-meta-vanguard/",
+        "checked_at": "2026-12-11"
+      },
+      "display": null,
+      "assistant": {
+        "value": "Meta AI",
+        "source_url": "https://about.fb.com/ko/news/2026/07/korean-live-translation-comes-to-ray-ban-meta-and-oakley-meta/",
+        "checked_at": "2026-12-11"
+      },
+      "korean_support": {
+        "value": "실시간 번역 한국어 포함 (Oakley Meta 라인)",
+        "source_url": "https://about.fb.com/ko/news/2026/07/korean-live-translation-comes-to-ray-ban-meta-and-oakley-meta/",
+        "checked_at": "2026-12-11"
+      },
+      "prescription": null,
+      "companion": {
+        "value": "Meta AI 앱",
+        "source_url": "https://about.fb.com/ko/news/2026/07/korean-live-translation-comes-to-ray-ban-meta-and-oakley-meta/",
+        "checked_at": "2026-12-11"
+      }
+    },
+    "sellers": [
+      {
+        "name": "Meta 스토어 (한국)",
+        "url": "https://www.meta.com/kr/ai-glasses/oakley-meta-vanguard/"
+      }
+    ],
+    "prices": [
+      {
+        "model": "Oakley Meta Vanguard",
+        "list_price": 900000,
+        "sale_price": 765000,
+        "currency": "KRW",
+        "source_url": "https://www.meta.com/kr/ai-glasses/oakley-meta-vanguard/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "image": {
+      "url": "https://lookaside.fbsbx.com/elementpath/media/?media_id=1089054509994580&version=1794339576&transcode_extension=webp",
+      "source_url": "https://www.meta.com/kr/ai-glasses/oakley-meta-vanguard/",
+      "checked_at": "2026-12-11"
+    },
+    "overseas": null,
+    "sources": [
+      {
+        "url": "https://www.meta.com/kr/ai-glasses/oakley-meta-vanguard/",
+        "kind": "official",
+        "note": "정가 900,000원 · 할인가 765,000원(15%, 12-27까지) · 12MP · 122° · 3K · 최대 9시간"
+      },
+      {
+        "url": "https://about.fb.com/ko/news/2026/05/meta-wearables-launch-in-korea/",
+        "kind": "official",
+        "note": "2026-05-25 국내 출시 (VANGUARD 포함)"
+      }
+    ],
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "solos-airgo-3",
+    "name_ko": "솔로스 AirGo 3",
+    "name_en": "Solos AirGo 3",
+    "maker": "Solos",
+    "category": "voice_camera",
+    "status": "overseas_only",
+    "released_kr": null,
+    "summary": "카메라 없이 음성으로 ChatGPT를 쓰는 AI 안경, 10시간 이상 배터리(리뷰 기준)",
+    "official_url": "https://solosglasses.com/",
+    "specs": {
+      "weight_g": null,
+      "battery": {
+        "value": "10시간 이상 (리뷰 기재)",
+        "source_url": "https://www.laptopmag.com/reviews/solos-airgo-3-smart-glasses",
+        "checked_at": "2026-12-11"
+      },
+      "camera": null,
+      "display": {
+        "value": "없음 (리뷰 기준)",
+        "source_url": "https://www.laptopmag.com/reviews/solos-airgo-3-smart-glasses",
+        "checked_at": "2026-12-11"
+      },
+      "assistant": {
+        "value": "ChatGPT (SolosChat)",
+        "source_url": "https://www.laptopmag.com/reviews/solos-airgo-3-smart-glasses",
+        "checked_at": "2026-12-11"
+      },
+      "korean_support": null,
+      "prescription": {
+        "value": "처방 렌즈 주문 가능 (Solos 스마트글래스 전 제품 공통 안내)",
+        "source_url": "https://solosglasses.com/pages/prescription-lenses",
+        "checked_at": "2026-12-11"
+      },
+      "companion": {
+        "value": "Solos AirGo 앱",
+        "source_url": "https://solosglasses.com/pages/solos-airgo-app-entry",
+        "checked_at": "2026-12-11"
+      }
+    },
+    "sellers": [
+      {
+        "name": "Solos 공식 스토어",
+        "url": "https://solosglasses.com/"
+      }
+    ],
+    "prices": [
+      {
+        "model": "Xeon 선글라스 (부터)",
+        "list_price": 199,
+        "sale_price": null,
+        "currency": "USD",
+        "source_url": "https://www.laptopmag.com/reviews/solos-airgo-3-smart-glasses",
+        "checked_at": "2026-12-11"
+      },
+      {
+        "model": "Argon 안경 (부터)",
+        "list_price": 249,
+        "sale_price": null,
+        "currency": "USD",
+        "source_url": "https://www.laptopmag.com/reviews/solos-airgo-3-smart-glasses",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "image": null,
+    "overseas": {
+      "countries": [
+        "판매국 미확인"
+      ],
+      "note": "판매국은 리뷰 · 공식 페이지에서 확인 못 함. 가격은 2024-01-22 리뷰 기준(현재 가격 미확인). 실시간 번역 13개 언어 — 한국어 포함 여부는 기사에 없음. 국내 정식 판매 확인 안 됨."
+    },
+    "sources": [
+      {
+        "url": "https://www.laptopmag.com/reviews/solos-airgo-3-smart-glasses",
+        "kind": "press",
+        "note": "리뷰 (2024-01-22 게시) — 가격·배터리·ChatGPT·디스플레이 없음 문구"
+      }
+    ],
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "rayneo-x3-pro",
+    "name_ko": "레이네오 X3 Pro",
+    "name_en": "RayNeo X3 Pro",
+    "maker": "RayNeo (TCL)",
+    "category": "display",
+    "status": "overseas_only",
+    "released_kr": null,
+    "summary": "디스플레이를 얹은 AR 안경으로 Google Gemini를 탑재, 2025년 12월 글로벌 출시 발표",
+    "official_url": "https://www.rayneo.com/products/rayneo-x3-pro",
+    "specs": {
+      "weight_g": null,
+      "battery": null,
+      "camera": null,
+      "display": null,
+      "assistant": {
+        "value": "Google Gemini",
+        "source_url": "https://www.rayneo.com/blogs/news/introducing-the-rayneo-x3-pro-your-next-generation-ar-smart-glasses",
+        "checked_at": "2026-12-11"
+      },
+      "korean_support": null,
+      "prescription": null,
+      "companion": null
+    },
+    "sellers": [
+      {
+        "name": "RayNeo 공식 사이트",
+        "url": "https://www.rayneo.com/products/rayneo-x3-pro"
+      }
+    ],
+    "prices": [
+      {
+        "model": "X3 Pro (정가 $1,299 · 할인가 $1,039)",
+        "list_price": 1299,
+        "sale_price": 1039,
+        "currency": "USD",
+        "source_url": "https://www.rayneo.com/blogs/news/introducing-the-rayneo-x3-pro-your-next-generation-ar-smart-glasses",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0688/8642/9983/files/X3_Pro_45e9580b-2f3c-4862-9034-0a6ebae8e728.png?v=1792571647",
+      "source_url": "https://www.rayneo.com/blogs/news/introducing-the-rayneo-x3-pro-your-next-generation-ar-smart-glasses",
+      "checked_at": "2026-12-11"
+    },
+    "overseas": {
+      "countries": [
+        "미국",
+        "영국",
+        "프랑스",
+        "이탈리아",
+        "독일"
+      ],
+      "note": "제조사 블로그(2025-10-28 게시)는 미국 · 영국 · 프랑스 · 이탈리아 · 독일 출시와 '등'을 적음. 현재 재고·판매 상태는 확인 못 함(상품 페이지 429). 가격 충돌: 상품 페이지 $1,169(검색 요약), 정가 $1,299. 한국 판매 여부 미확인. 언어 지원 정보 없음."
+    },
+    "sources": [
+      {
+        "url": "https://www.rayneo.com/blogs/news/introducing-the-rayneo-x3-pro-your-next-generation-ar-smart-glasses",
+        "kind": "official",
+        "note": "출시 국가·Gemini·할인가 $1,039 (본문 일부만 열림)"
+      },
+      {
+        "url": "https://technode.global/prnasia/award-winning-ar-rayneo-x3-pro-selected-as-time-best-invention-of-2025-launches-globally-dec-17/",
+        "kind": "press",
+        "note": "2025-12-17 글로벌 출시 보도자료 — 검색 요약 기준 (원문 미열람)"
+      }
+    ],
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mentra-live",
+    "name_ko": "멘트라 라이브",
+    "name_en": "Mentra Live",
+    "maker": "Mentra",
+    "category": "voice_camera",
+    "status": "overseas_only",
+    "released_kr": null,
+    "summary": "카메라·마이크·스피커를 갖추고 디스플레이는 없는 AI 안경, 번역·자막 앱과 공개 앱 생태계",
+    "official_url": "https://mentraglass.myshopify.com/pages/live",
+    "specs": {
+      "weight_g": {
+        "value": 44,
+        "source_url": "https://mentraglass.myshopify.com/pages/live",
+        "checked_at": "2026-12-11"
+      },
+      "battery": {
+        "value": "안경 260mAh (용량 표기, 사용 시간 미기재)",
+        "source_url": "https://mentraglass.myshopify.com/pages/live",
+        "checked_at": "2026-12-11"
+      },
+      "camera": {
+        "value": "12MP · 화각 118°",
+        "source_url": "https://mentraglass.myshopify.com/pages/live",
+        "checked_at": "2026-12-11"
+      },
+      "display": {
+        "value": "없음 (공식 FAQ: 카메라 + 화면을 함께 갖춘 제품은 아직 없음)",
+        "source_url": "https://mentraglass.myshopify.com/pages/live",
+        "checked_at": "2026-12-11"
+      },
+      "assistant": null,
+      "korean_support": null,
+      "prescription": null,
+      "companion": null
+    },
+    "sellers": [
+      {
+        "name": "Mentra 공식 스토어",
+        "url": "https://mentraglass.myshopify.com/pages/live"
+      }
+    ],
+    "prices": [
+      {
+        "model": "Mentra Live 기본",
+        "list_price": 249,
+        "sale_price": null,
+        "currency": "USD",
+        "source_url": "https://mentraglass.myshopify.com/pages/live",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "image": null,
+    "overseas": {
+      "countries": [
+        "판매국 미확인"
+      ],
+      "note": "공식 몰은 USD 표시, 배송 국가 미기재. 페이지는 사전 주문 · Q4 2025 배송 표기(판매 중 여부 미확인). 국내 판매 확인 안 됨, 한국어 지원 언급 없음. 가격 충돌: idevice 가이드 $449(케이스·케이블 포함, 원문 미열람)."
+    },
+    "sources": [
+      {
+        "url": "https://mentraglass.myshopify.com/pages/live",
+        "kind": "official",
+        "note": "가격·무게·카메라·배터리 (본문 열어 확인, 리다이렉트 경유)"
+      },
+      {
+        "url": "https://idevice.com/guide-text/mentra-live.md",
+        "kind": "blog",
+        "note": "가격 $449 기재 가이드 — 검색 요약 기준 (원문 미열람, 충돌 출처)"
+      }
+    ],
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "meta-glasses",
+    "name_ko": "Meta 글래스",
+    "name_en": "Meta Glasses",
+    "maker": "Meta",
+    "category": "voice_camera",
+    "status": "kr_released",
+    "released_kr": null,
+    "summary": "Nova · Capri · Fury · Adventurer 등 스타일의 Meta AI 안경 (2026-09-24 한국 출시, 10-23 정식 판매)",
+    "official_url": "https://www.meta.com/kr/ai-glasses/meta-glasses/",
+    "specs": {
+      "weight_g": null,
+      "battery": null,
+      "camera": null,
+      "display": null,
+      "assistant": {
+        "value": "Meta AI",
+        "source_url": "https://www.meta.com/kr/ai-glasses/meta-glasses/",
+        "checked_at": "2026-12-11"
+      },
+      "korean_support": null,
+      "prescription": null,
+      "companion": null
+    },
+    "sellers": [
+      {
+        "name": "Meta 스토어 (한국)",
+        "url": "https://www.meta.com/kr/ai-glasses/meta-glasses/"
+      }
+    ],
+    "prices": [
+      {
+        "model": "최저 가격(공식 스토어 표기)",
+        "list_price": 400000,
+        "sale_price": null,
+        "currency": "KRW",
+        "source_url": "https://www.meta.com/kr/ai-glasses/meta-glasses/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "image": {
+      "url": "https://lookaside.fbsbx.com/elementpath/media/?media_id=27884608904458818&version=1794339571&transcode_extension=webp",
+      "source_url": "https://www.meta.com/kr/ai-glasses/meta-glasses/",
+      "checked_at": "2026-12-11"
+    },
+    "overseas": null,
+    "sources": [
+      {
+        "url": "https://www.meta.com/kr/ai-glasses/meta-glasses/",
+        "kind": "official",
+        "note": "한국 스토어 정가 480,000원 · 할인가 408,000원 (전체 화면 읽기 기준; WebFetch 는 잘려 최저가 ₩400,000 표기만 보임 — 재확인 필요)"
+      },
+      {
+        "url": "https://about.fb.com/ko/news/2026/09/introducing-ray-ban-meta-audio-and-more-ai-glasses-styles/",
+        "kind": "official",
+        "note": "2026-09-24 글: 「오늘부터 한국 … 출시」, 정식 판매 10-23"
+      }
+    ],
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "rokid-glasses-style",
+    "name_ko": "로키드 글래스 스타일",
+    "name_en": "Rokid Glasses Style",
+    "maker": "Rokid",
+    "category": "voice_camera",
+    "status": "kr_released",
+    "released_kr": null,
+    "summary": "음성 AI 비서 · 음악 · 통화를 갖춘 로키드 스타일 모델 (38.5g, 한국 공식몰 599,000원)",
+    "official_url": "https://kr.rokid.com/shop",
+    "specs": {
+      "weight_g": {
+        "value": 38.5,
+        "source_url": "https://kr.rokid.com/shop",
+        "checked_at": "2026-12-11"
+      },
+      "battery": null,
+      "camera": null,
+      "display": null,
+      "assistant": {
+        "value": "AI 음성 비서",
+        "source_url": "https://kr.rokid.com/shop",
+        "checked_at": "2026-12-11"
+      },
+      "korean_support": null,
+      "prescription": null,
+      "companion": null
+    },
+    "sellers": [
+      {
+        "name": "로키드 한국 공식몰",
+        "url": "https://kr.rokid.com/shop"
+      }
+    ],
+    "prices": [
+      {
+        "model": "Rokid Glasses Style",
+        "list_price": 599000,
+        "sale_price": null,
+        "currency": "KRW",
+        "source_url": "https://kr.rokid.com/shop",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "image": {
+      "url": "https://cdn.imweb.me/thumbnail/20260918/7ca54ca393f243a3.jpg",
+      "source_url": "https://kr.rokid.com/shop_view?idx=9",
+      "checked_at": "2026-12-11"
+    },
+    "overseas": null,
+    "sources": [
+      {
+        "url": "https://kr.rokid.com/shop",
+        "kind": "official",
+        "note": "가격 599,000원 · 38.5g · AI 음성 비서 · 음악·통화 문구 (화면 유무는 페이지에 없음)"
+      }
+    ],
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "halliday-g2",
+    "name_ko": "할리데이 G2",
+    "name_en": "Halliday G2",
+    "maker": "Halliday",
+    "category": "display",
+    "status": "overseas_only",
+    "released_kr": null,
+    "summary": "양안 웨이브가이드 화면에 번역 · 알림을 띄우는 AI 안경, 카메라 없음. 국내 정식 판매 확인 안 됨",
+    "official_url": "https://www.hallidayglobal.com/",
+    "specs": {
+      "weight_g": {
+        "value": 49,
+        "source_url": "https://www.hallidayglobal.com/",
+        "checked_at": "2026-12-11"
+      },
+      "battery": {
+        "value": "최대 12시간",
+        "source_url": "https://www.hallidayglobal.com/",
+        "checked_at": "2026-12-11"
+      },
+      "camera": {
+        "value": "없음",
+        "source_url": "https://www.hallidayglobal.com/",
+        "checked_at": "2026-12-11"
+      },
+      "display": {
+        "value": "양안 웨이브가이드 디스플레이",
+        "source_url": "https://www.hallidayglobal.com/",
+        "checked_at": "2026-12-11"
+      },
+      "assistant": null,
+      "korean_support": {
+        "value": "앱·시스템 영어만 지원 (공식 FAQ). 번역·회의 기능은 한국어 포함 45개 이상 언어",
+        "source_url": "https://www.hallidayglobal.com/",
+        "checked_at": "2026-12-11"
+      },
+      "prescription": {
+        "value": "가능 (단초점 도수 렌즈: SPH -10.00 ~ +2.00, CYL -4.00 ~ +4.00)",
+        "source_url": "https://www.hallidayglobal.com/",
+        "checked_at": "2026-12-11"
+      },
+      "companion": {
+        "value": "Halliday 앱",
+        "source_url": "https://www.hallidayglobal.com/",
+        "checked_at": "2026-12-11"
+      }
+    },
+    "sellers": [
+      {
+        "name": "Halliday 공식 스토어",
+        "url": "https://www.hallidayglobal.com/"
+      }
+    ],
+    "prices": [
+      {
+        "model": "G2 (겨울 할인 표기: 정가 $599 → $399)",
+        "list_price": 599,
+        "sale_price": 399,
+        "currency": "USD",
+        "source_url": "https://www.hallidayglobal.com/",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0885/7557/4317/files/og.jpg?v=1784615431",
+      "source_url": "https://www.hallidayglobal.com/",
+      "checked_at": "2026-12-11"
+    },
+    "overseas": {
+      "countries": [
+        "판매국 미확인"
+      ],
+      "note": "판매국은 공식 페이지에서 확인 못 함. 가격은 2026-12-11 공식 페이지 표기(달러). 한국어 지원 여부 미확인. 국내 정식 판매 확인 안 됨."
+    },
+    "sources": [
+      {
+        "url": "https://www.hallidayglobal.com/",
+        "kind": "official",
+        "note": "공식 첫 화면을 ego lite로 읽음(12-11, 독립 검증 포함). 49g · 최대 12시간 · 카메라 없음 · 양안 웨이브가이드, 가격은 정가 $599 · 할인가 $399. 판매국은 못 찾음"
+      }
+    ],
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "looktech-ai-glasses",
+    "name_ko": "룩텍 AI 글래스",
+    "name_en": "Looktech AI Glasses",
+    "maker": "Looktech",
+    "category": "voice_camera",
+    "status": "overseas_only",
+    "released_kr": null,
+    "summary": "34g 프레임에 1,300만 화소 카메라와 Gemini를 넣은 AI 안경(화면 없음, 사전 주문). 국내 정식 판매 확인 안 됨",
+    "official_url": "https://www.looktech.ai/",
+    "specs": {
+      "weight_g": {
+        "value": 34,
+        "source_url": "https://www.looktech.ai/",
+        "checked_at": "2026-12-11"
+      },
+      "battery": {
+        "value": "160mAh, 최대 14시간",
+        "source_url": "https://www.looktech.ai/products/ai-glasses-v2",
+        "checked_at": "2026-12-11"
+      },
+      "camera": {
+        "value": "1,300만 화소",
+        "source_url": "https://www.looktech.ai/",
+        "checked_at": "2026-12-11"
+      },
+      "display": {
+        "value": "없음 (공식 FAQ: HUD · 자막 기능 없음)",
+        "source_url": "https://www.looktech.ai/products/ai-glasses-v2",
+        "checked_at": "2026-12-11"
+      },
+      "assistant": {
+        "value": "Gemini",
+        "source_url": "https://www.looktech.ai/",
+        "checked_at": "2026-12-11"
+      },
+      "korean_support": null,
+      "prescription": {
+        "value": "가능 (단초점 · 누진, 1.74 고굴절 렌즈)",
+        "source_url": "https://www.looktech.ai/",
+        "checked_at": "2026-12-11"
+      },
+      "companion": null
+    },
+    "sellers": [
+      {
+        "name": "Looktech 공식 스토어",
+        "url": "https://www.looktech.ai/"
+      }
+    ],
+    "prices": [
+      {
+        "model": "Looktech AI Glasses (사전 주문)",
+        "list_price": 299,
+        "sale_price": null,
+        "currency": "USD",
+        "source_url": "https://www.looktech.ai/products/ai-glasses-v2",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "image": {
+      "url": "https://www.looktech.ai/cdn/shop/files/Looktech_AI_Glasses.png?v=1751868242",
+      "source_url": "https://www.looktech.ai/",
+      "checked_at": "2026-12-11"
+    },
+    "overseas": {
+      "countries": [
+        "판매국 미확인"
+      ],
+      "note": "판매국은 공식 페이지에서 확인 못 함. 가격은 2026-12-11 공식 페이지 표기(달러). 한국어 지원 여부 미확인. 국내 정식 판매 확인 안 됨."
+    },
+    "sources": [
+      {
+        "url": "https://www.looktech.ai/",
+        "kind": "official",
+        "note": "첫 화면(12-11): 34g · 13MP · Powered by Gemini. 첫 화면의 $165는 렌즈 상품 값이라 쓰지 않는다"
+      },
+      {
+        "url": "https://www.looktech.ai/products/ai-glasses-v2",
+        "kind": "official",
+        "note": "제품 쪽(12-11, 독립 검증): $299 사전 주문 · 화면 없음 · 160mAh 최대 14시간"
+      }
+    ],
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "brilliant-labs-halo",
+    "name_ko": "브릴리언트 랩스 헤일로",
+    "name_en": "Brilliant Labs Halo",
+    "maker": "Brilliant Labs",
+    "category": "display",
+    "status": "overseas_only",
+    "released_kr": null,
+    "summary": "컬러 화면과 광학 센서를 넣은 40g AI 안경, 배터리 14시간. 국내 정식 판매 확인 안 됨",
+    "official_url": "https://brilliant.xyz/products/halo",
+    "specs": {
+      "weight_g": {
+        "value": 40,
+        "source_url": "https://brilliant.xyz/products/halo",
+        "checked_at": "2026-12-11"
+      },
+      "battery": {
+        "value": "14시간",
+        "source_url": "https://brilliant.xyz/products/halo",
+        "checked_at": "2026-12-11"
+      },
+      "camera": {
+        "value": "AI 추론용 저전력 광학 센서 (공식 FAQ 표현)",
+        "source_url": "https://brilliant.xyz/products/halo",
+        "checked_at": "2026-12-11"
+      },
+      "display": {
+        "value": "컬러 디스플레이 (공식 FAQ)",
+        "source_url": "https://brilliant.xyz/products/halo",
+        "checked_at": "2026-12-11"
+      },
+      "assistant": null,
+      "korean_support": null,
+      "prescription": null,
+      "companion": null
+    },
+    "sellers": [
+      {
+        "name": "Brilliant Labs 공식 스토어",
+        "url": "https://brilliant.xyz/products/halo"
+      }
+    ],
+    "prices": [
+      {
+        "model": "Halo",
+        "list_price": 399,
+        "sale_price": null,
+        "currency": "USD",
+        "source_url": "https://brilliant.xyz/products/halo",
+        "checked_at": "2026-12-11"
+      }
+    ],
+    "image": null,
+    "overseas": {
+      "countries": [
+        "판매국 미확인"
+      ],
+      "note": "판매국은 공식 페이지에서 확인 못 함. 가격은 2026-12-11 공식 페이지 표기(달러). 한국어 지원 여부 미확인. 국내 정식 판매 확인 안 됨."
+    },
+    "sources": [
+      {
+        "url": "https://brilliant.xyz/products/halo",
+        "kind": "official",
+        "note": "공식 제품 페이지 · FAQ를 ego lite로 읽음(12-11, 독립 검증 포함). $399 · 40g · 14시간 · 컬러 디스플레이 · 광학 센서. 판매국은 못 찾음"
+      }
+    ],
+    "checked_at": "2026-12-11"
+  }
+]

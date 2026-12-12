@@ -1,0 +1,7 @@
+[
+  {"id": "sample-2027", "title": "샘플 2027 신제품", "maker": "Sample Maker",
+   "expected": "2027 상반기", "kr_launch": "unknown", "label": "press",
+   "summary": "2027년 상반기 출시가 보도됐다. 한국 출시는 미정이다.",
+   "sources": [{"url": "https://example.com/news/outlook", "kind": "press", "note": "보도"}],
+   "checked_at": "2026-12-11"}
+]

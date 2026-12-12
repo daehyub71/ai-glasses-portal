@@ -1,0 +1,8 @@
+[
+  {"product_id": "sample-glasses-a", "feature": "live_translation", "status": "works",
+   "note": "한국어 포함 실시간 번역 자막", "source_url": "https://example.com/shop/a", "checked_at": "2026-12-11"},
+  {"product_id": "sample-glasses-a", "feature": "navigation", "status": "not",
+   "note": "한국어 길안내 미지원", "source_url": "https://example.com/shop/a", "checked_at": "2026-12-11"},
+  {"product_id": "sample-glasses-b", "feature": "music", "status": "checking",
+   "note": "확인 중", "source_url": null, "checked_at": "2026-12-11"}
+]

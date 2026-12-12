@@ -1,0 +1,12 @@
+[
+  {"id": "etnews-it", "outlet": "전자신문 IT", "feed_url": "https://rss.etnews.com/03.xml", "summary_allowed": true, "terms_note": null, "guide_url": "http://rss.etnews.com/"},
+  {"id": "etnews-sw", "outlet": "전자신문 SW", "feed_url": "https://rss.etnews.com/04.xml", "summary_allowed": true, "terms_note": null, "guide_url": "http://rss.etnews.com/"},
+  {"id": "dt-ict", "outlet": "디지털타임스 ICT", "feed_url": "https://www.dt.co.kr/rss/google/ict", "summary_allowed": true, "terms_note": "피드에 설명(description) 없음 — 요약은 제목만으로 만든다", "guide_url": "https://www.dt.co.kr/feed"},
+  {"id": "herald-it", "outlet": "헤럴드경제 IT", "feed_url": "https://biz.heraldcorp.com/rss/google/it", "summary_allowed": true, "terms_note": null, "guide_url": "https://biz.heraldcorp.com/rss"},
+  {"id": "bloter", "outlet": "블로터", "feed_url": "https://cdn.bloter.net/rss/gns_allArticle.xml", "summary_allowed": true, "terms_note": "약관 문구 없음. 사이트 하단 「저작권보호정책」: 무단전재·복사·배포 금지", "guide_url": "https://www.bloter.net/rssIndex.html"},
+  {"id": "edaily", "outlet": "이데일리", "feed_url": "http://rss.edaily.co.kr/edaily_news.xml", "summary_allowed": true, "terms_note": null, "guide_url": "https://www.edaily.co.kr/"},
+  {"id": "itchosun", "outlet": "IT조선", "feed_url": "https://cdn.it.chosun.com/rss/gn_rss_allArticle.xml", "summary_allowed": true, "terms_note": null, "guide_url": "https://it.chosun.com/"},
+  {"id": "thelec", "outlet": "디일렉", "feed_url": "https://cdn.thelec.kr/rss/gn_rss_allArticle.xml", "summary_allowed": true, "terms_note": null, "guide_url": "https://www.thelec.kr/"},
+  {"id": "zdnet-kr", "outlet": "ZDNet Korea", "feed_url": "https://feeds.feedburner.com/zdkorea", "summary_allowed": true, "terms_note": null, "guide_url": "https://zdnet.co.kr/"},
+  {"id": "hankyung-it", "outlet": "한국경제 IT", "feed_url": "https://www.hankyung.com/feed/it", "summary_allowed": true, "terms_note": "사이트 RSS 안내 확인 못함. 피드에 설명(description) 없음 — 요약은 제목만으로 만든다", "guide_url": "https://www.hankyung.com/"}
+]

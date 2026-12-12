@@ -1,0 +1,65 @@
+[
+  {
+    "id": "sample-glasses-a",
+    "name_ko": "샘플 글래스 A",
+    "name_en": "Sample Glasses A",
+    "maker": "Sample Maker",
+    "category": "display",
+    "status": "kr_released",
+    "released_kr": "2026-10-22",
+    "summary": "렌즈 화면에 번역 자막을 띄우는 샘플 안경",
+    "official_url": "https://example.com/shop/a",
+    "specs": {
+      "weight_g": {"value": 49, "source_url": "https://example.com/shop/a", "checked_at": "2026-12-11"},
+      "battery": {"value": "약 4시간", "source_url": "https://example.com/shop/a", "checked_at": "2026-12-11"},
+      "camera": null,
+      "display": null,
+      "assistant": null,
+      "korean_support": null,
+      "prescription": null,
+      "companion": null
+    },
+    "sellers": [{"name": "샘플 공식몰", "url": "https://example.com/shop/a"}],
+    "prices": [
+      {"model": "기본", "list_price": 999000, "sale_price": null, "currency": "KRW",
+       "source_url": "https://example.com/shop/a", "checked_at": "2026-12-11"}
+    ],
+    "image": null,
+    "overseas": null,
+    "sources": [{"url": "https://example.com/shop/a", "kind": "official", "note": "가격"}],
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "sample-glasses-b",
+    "name_ko": "샘플 글래스 B",
+    "name_en": "Sample Glasses B",
+    "maker": "Sample Maker",
+    "category": "voice_camera",
+    "status": "overseas_only",
+    "released_kr": null,
+    "summary": "음성 비서와 카메라를 갖춘 샘플 안경",
+    "official_url": "https://example.com/shop/b",
+    "specs": {
+      "weight_g": null,
+      "battery": null,
+      "camera": null,
+      "display": null,
+      "assistant": null,
+      "korean_support": null,
+      "prescription": null,
+      "companion": null
+    },
+    "sellers": [],
+    "prices": [
+      {"model": "기본", "list_price": 299, "sale_price": null, "currency": "USD",
+       "source_url": "https://example.com/news/b", "checked_at": "2026-12-11"}
+    ],
+    "image": null,
+    "overseas": {"countries": ["미국"], "note": "해외 출시"},
+    "sources": [
+      {"url": "https://example.com/news/b", "kind": "press", "note": "출시 보도"},
+      {"url": "https://example.com/shop/b", "kind": "official", "note": "공식 페이지"}
+    ],
+    "checked_at": "2026-12-11"
+  }
+]
