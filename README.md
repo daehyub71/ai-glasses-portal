@@ -4,14 +4,14 @@
 
 A free public portal that gathers AI glasses information in one place. The site is in Korean. It covers products sold in Korea, upcoming launches, overseas-only products, a map of stores where you can buy or try the glasses (Seoul metropolitan area first), official prices with links to price comparison sites, and more.
 
-**Live:** (배포 뒤 추가)
-**GitHub:** (배포 뒤 추가)
+**Live:** https://ai-glasses-portal.50vibelog.workers.dev
+**GitHub:** https://github.com/daehyub71/ai-glasses-portal
 
 ![Home](docs/images/screen-home.png)
 
 ## Features
 
-- **Store map (main page)** — Where to buy or try AI glasses. Seoul metropolitan area first. Coordinates come only from the public address database of the Ministry of the Interior and Safety.
+- **Store map (main page)** — Where to buy or try AI glasses. Seoul metropolitan area first. Stores come from official sources only: chain store locators, manufacturers' store lists, and press releases (for example, Samsung Newsroom names Gentle Monster stores and Samsung stores for trying the Samsung × Gentle Monster glasses). Each store shows its status per product (try confirmed · buy confirmed · being checked) with a source link. Coordinates come only from the public address database of the Ministry of the Interior and Safety.
 - **Domestic products** — Products sold in Korea, with a spec table of the main five specs plus links to the source.
 - **Upcoming launches** — Launch plans and news on products not yet on sale, each marked as an official announcement, press report, or rumor.
 - **Overseas-only products** — Products sold abroad only, with an estimate of direct-purchase cost (duty shown as 0% or 8% cases, marked as estimates).
