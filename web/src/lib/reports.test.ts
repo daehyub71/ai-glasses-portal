@@ -61,7 +61,7 @@ describe("parseReports", () => {
           row({ id: 4, pin: { lat: 35.0, lng: 127.0 } }),
           row({ id: 5, status: "pending" }),
           row({ id: 6, store_id: "BAD ID" }),
-          row({ id: 7, memo: "x".repeat(201) }),
+          row({ id: 7, memo: "x".repeat(1001) }),
           row({ id: 8, product_ids: ["no-such-product"] }),
           row({ id: 9, store_name: "가".repeat(41) }),
           "not an object",
@@ -127,8 +127,9 @@ describe("validateDraft", () => {
     expect(validateDraft(draft({ visited_on: "2026/12/10" }), opts).visited_on).toBeTruthy();
   });
 
-  it("한마디 200자 이하, 제어 문자 금지", () => {
-    expect(validateDraft(draft({ memo: "a".repeat(201) }), opts).memo).toBeTruthy();
+  it("한마디 1000자 이하, 제어 문자 금지", () => {
+    expect(validateDraft(draft({ memo: "a".repeat(1001) }), opts).memo).toBeTruthy();
+    expect(validateDraft(draft({ memo: "가".repeat(1000) }), opts).memo).toBeUndefined();
     expect(validateDraft(draft({ memo: "가\u0007나" }), opts).memo).toBeTruthy();
     expect(validateDraft(draft({ memo: "줄\n바꿈" }), opts).memo).toBeUndefined();
     expect(validateDraft(draft({ memo: "" }), opts).memo).toBeUndefined();

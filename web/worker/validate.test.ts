@@ -73,8 +73,9 @@ describe("validateReport 형식 · 길이 · 날짜 · pin · 제품", () => {
     expect(fieldOf(base({ address: "abc" }))).toBe("address");
   });
 
-  it("validate_report_rejects_memo_over_200", () => {
-    expect(fieldOf(base({ memo: "가".repeat(201) }))).toBe("memo");
+  it("validate_report_rejects_memo_over_1000", () => {
+    expect(fieldOf(base({ memo: "가".repeat(1001) }))).toBe("memo");
+    expect(validateReport(base({ memo: "가".repeat(1000) }), CTX).ok).toBe(true);
   });
 
   it("validate_report_turns_line_breaks_into_spaces", () => {

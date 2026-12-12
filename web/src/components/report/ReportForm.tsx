@@ -36,7 +36,7 @@ const TURNSTILE_SRC = "https://challenges.cloudflare.com/turnstile/v0/api.js?ren
 const TURNSTILE_WAIT_MS = 10_000;
 const TURNSTILE_FAILED_TEXT = "자동 입력 방지 확인을 불러오지 못했습니다. 광고 차단을 끄거나 잠시 뒤 다시 시도해 주세요.";
 const PRODUCT_MAX = 3;
-const MEMO_MAX = 200;
+const MEMO_MAX = 1000;
 const FIELD_NAMES: readonly string[] = [
   "store_name",
   "address",
@@ -366,10 +366,10 @@ export function ReportForm({ products, stores }: ReportFormProps) {
 
       <Field label="한마디 (선택)" error={errors.memo} hint={`${charLength(memo)} / ${MEMO_MAX}`}>
         <textarea
-          rows={3}
+          rows={6}
           value={memo}
           onChange={(e) => setMemo(e.target.value)}
-          placeholder="200자 이내. 링크 · 전화번호 · 이메일은 넣을 수 없습니다."
+          placeholder="1,000자 이내. 링크 · 전화번호 · 이메일은 넣을 수 없습니다."
           aria-label="한마디 (선택)"
           className={INPUT_CLASS}
         />

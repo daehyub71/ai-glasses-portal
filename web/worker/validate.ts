@@ -97,7 +97,7 @@ export function validateReport(input: unknown, ctx: ValidateContext): Validation
   if (!storeName.ok) return storeName;
   const address = readText(body.address, "address", 4, 80, false);
   if (!address.ok) return address;
-  const memo = readText(body.memo, "memo", 0, 200, true);
+  const memo = readText(body.memo, "memo", 0, 1000, true);
   if (!memo.ok) return memo;
 
   const productIds = validateProductIds(body.product_ids, ctx.productIds);

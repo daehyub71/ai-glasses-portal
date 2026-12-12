@@ -19,7 +19,7 @@ const NAME_MIN = 2;
 const NAME_MAX = 40;
 const ADDRESS_MIN = 4;
 const ADDRESS_MAX = 80;
-const MEMO_MAX = 200;
+const MEMO_MAX = 1000;
 /** 다녀온 날은 최근 180일 안만. */
 const VISIT_WINDOW_DAYS = 180;
 const PRODUCT_MAX = 3;
