@@ -1,5 +1,17 @@
 [
  {
+  "id": "news-c94f4404a3",
+  "title": "아마존, 내년 모바일 AI 기기 시장 진출…AI 안경 내놓을까",
+  "publisher": "ZDNet Korea",
+  "published_at": "2026-12-13",
+  "url": "https://zdnet.co.kr/view/?no=20261212073632",
+  "product_ids": [],
+  "origin": "rss",
+  "summary": "아마존이 내년부터 알렉사 플러스를 중심으로 모바일 인공지능(AI) 기기 시장에 진출하며 스마트 안경 등 다양한 기기 출시를 검토하고 있다.",
+  "summary_source": "gemini",
+  "checked_at": "2026-12-13"
+ },
+ {
   "id": "news-fa90d2b95c",
   "title": "사전예약 완판 이어 오픈런…삼성·구글·젠틀몬스터 'AI 안경' 韓·美 출격",
   "publisher": "전자신문 IT",
@@ -11,7 +23,7 @@
   "origin": "rss",
   "summary": "삼성전자·구글·젠틀몬스터가 협력한 AI 안경이 한국과 미국에서 정식 출시되었고, 국내 일부 매장에서는 첫날부터 오픈런이 나타났다.",
   "summary_source": "haiku",
-  "checked_at": "2026-12-11"
+  "checked_at": "2026-12-13"
  },
  {
   "id": "news-c042883d05",
@@ -25,6 +37,6 @@
   "origin": "rss",
   "summary": "삼성·젠틀몬스터·구글의 AI 스마트 안경을 직접 써본 체험기로, 외국인 통역과 미술 작품 해설 등 일상 활용 가능성을 다룬다.",
   "summary_source": "haiku",
-  "checked_at": "2026-12-11"
+  "checked_at": "2026-12-13"
  }
 ]
