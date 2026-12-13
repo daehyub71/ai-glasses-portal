@@ -287,6 +287,23 @@ export function StoreExplorer({ stores, products, chainNames }: StoreExplorerPro
           aria-label="매장 목록"
           className={`${view === "map" ? "hidden" : "flex"} w-full flex-col gap-3 md:flex md:h-[720px] md:w-[420px] md:shrink-0 md:overflow-y-auto md:pr-1`}
         >
+          {/* 제보는 매장 카드보다 위에 — 위치가 없는 제보도 바로 보이게(12-13 사용자). */}
+          {visibleReports.length > 0 && (
+            <section aria-label="제보 목록" className="flex flex-col gap-3 border-b border-line pb-4">
+              <h3 className="pt-2 text-sm font-bold text-muted">
+                제보 · 미확인 {visibleReports.length}건 (방문자 제보, 직접 확인 전)
+              </h3>
+              {visibleReports.map((report) => {
+                const placed = reportMarkers.some((m) => m.report.id === report.id);
+                return (
+                  <div key={report.id} className="flex flex-col gap-1">
+                    <ReportCard report={report} products={products} />
+                    {!placed && <span className="px-1 text-sm text-muted">위치 확인 중</span>}
+                  </div>
+                );
+              })}
+            </section>
+          )}
           {total === 0 && (
             <p className="rounded-[22px] bg-surface p-6 text-muted">조건에 맞는 매장이 없습니다. 조건을 넓혀 보세요.</p>
           )}
@@ -316,22 +333,6 @@ export function StoreExplorer({ stores, products, chainNames }: StoreExplorerPro
                 />
               ))}
             </>
-          )}
-          {visibleReports.length > 0 && (
-            <section aria-label="제보 목록" className="flex flex-col gap-3">
-              <h3 className="pt-2 text-sm font-bold text-muted">
-                제보 · 미확인 {visibleReports.length}건 (방문자 제보, 직접 확인 전)
-              </h3>
-              {visibleReports.map((report) => {
-                const placed = reportMarkers.some((m) => m.report.id === report.id);
-                return (
-                  <div key={report.id} className="flex flex-col gap-1">
-                    <ReportCard report={report} products={products} />
-                    {!placed && <span className="px-1 text-sm text-muted">위치 확인 중</span>}
-                  </div>
-                );
-              })}
-            </section>
           )}
           {hasMore && (
             <button

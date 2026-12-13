@@ -1,4 +1,4 @@
-import { render, screen, waitFor } from "@testing-library/react";
+import { render, screen, within, waitFor } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
 import { makeProduct } from "@/components/products/fixtures";
@@ -87,5 +87,18 @@ describe("StoreExplorer 제보 층 (N6)", () => {
     expect(screen.getByText(`A&B "가" 'x'`)).toBeInTheDocument();
     expect(screen.queryByText(/onerror/)).toBeNull();
     expect(container.querySelector("img")).toBeNull();
+  });
+  it("제보 묶음은 매장 카드보다 위에 놓인다", async () => {
+    vi.mocked(fetch).mockResolvedValue(
+      new Response(JSON.stringify({ reports: [REPORT_ROW] }), {
+        status: 200,
+        headers: { "Content-Type": "application/json" },
+      }),
+    );
+    render(<StoreExplorer stores={[STORE]} products={PRODUCTS} chainNames={{}} />);
+    const region = await screen.findByRole("region", { name: "제보 목록" });
+    const list = screen.getByRole("region", { name: "매장 목록" });
+    const firstStore = within(list).getByText(STORE.name);
+    expect(region.compareDocumentPosition(firstStore) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
   });
 });
