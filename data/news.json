@@ -1,5 +1,67 @@
 [
  {
+  "id": "news-0a492db41d",
+  "title": "안경에 들어간 카톡·티맵…'AI 글라스' 합종연횡 본격화",
+  "publisher": "한국경제 IT",
+  "published_at": "2026-12-14",
+  "url": "https://www.hankyung.com/article/2026121492091",
+  "product_ids": [],
+  "origin": "rss",
+  "summary": "AI 글라스에 카톡과 티맵이 탑재되며 관련 기업들의 합종연횡이 본격화하고 있다.",
+  "summary_source": "gemini",
+  "checked_at": "2026-12-15"
+ },
+ {
+  "id": "news-20eaada2dd",
+  "title": "삼성전자, 스마트글래스 사내 반입 기준 강화",
+  "publisher": "IT조선",
+  "published_at": "2026-12-14",
+  "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003280",
+  "product_ids": [
+   "samsung-gentle-monster"
+  ],
+  "origin": "rss",
+  "summary": "삼성전자가 정보 유출을 막기 위해 스마트글래스의 사내 반입 및 사용 보안 기준을 강화하고 있다.",
+  "summary_source": "gemini",
+  "checked_at": "2026-12-15"
+ },
+ {
+  "id": "news-5228fa3e0e",
+  "title": "AI 안경 쓰고 카톡 음성 답장·영상통화까지… 카카오, 구글 협업 성과 공개",
+  "publisher": "IT조선",
+  "published_at": "2026-12-14",
+  "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003273",
+  "product_ids": [],
+  "origin": "rss",
+  "summary": "카카오가 구글과 협력해 AI 안경 인텔리전트 아이웨어에서 카카오톡 음성 답장과 통화 기능을 제공한다.",
+  "summary_source": "gemini",
+  "checked_at": "2026-12-15"
+ },
+ {
+  "id": "news-5f68eae3a0",
+  "title": "레티널, CES 2027서 AI 글라스용 양안 풀컬러 광학 모듈 공개",
+  "publisher": "디일렉",
+  "published_at": "2026-12-14",
+  "url": "https://www.thelec.kr/news/articleView.html?idxno=66766",
+  "product_ids": [],
+  "origin": "rss",
+  "summary": null,
+  "summary_source": "none",
+  "checked_at": "2026-12-15"
+ },
+ {
+  "id": "news-b5d2332dd1",
+  "title": "폰 안 꺼내고 카톡 답장… AI 안경에 카카오톡·티맵 탑재된다",
+  "publisher": "디지털타임스 ICT",
+  "published_at": "2026-12-14",
+  "url": "https://www.dt.co.kr/article/12100510",
+  "product_ids": [],
+  "origin": "rss",
+  "summary": "AI 안경 인텔리전트 아이웨어에 카카오톡과 티맵이 탑재되어 음성 답장과 길 안내가 가능해진다.",
+  "summary_source": "gemini",
+  "checked_at": "2026-12-15"
+ },
+ {
   "id": "news-c94f4404a3",
   "title": "아마존, 내년 모바일 AI 기기 시장 진출…AI 안경 내놓을까",
   "publisher": "ZDNet Korea",
@@ -23,7 +85,7 @@
   "origin": "rss",
   "summary": "삼성전자·구글·젠틀몬스터가 협력한 AI 안경이 한국과 미국에서 정식 출시되었고, 국내 일부 매장에서는 첫날부터 오픈런이 나타났다.",
   "summary_source": "haiku",
-  "checked_at": "2026-12-14"
+  "checked_at": "2026-12-15"
  },
  {
   "id": "news-c042883d05",
@@ -37,6 +99,6 @@
   "origin": "rss",
   "summary": "삼성·젠틀몬스터·구글의 AI 스마트 안경을 직접 써본 체험기로, 외국인 통역과 미술 작품 해설 등 일상 활용 가능성을 다룬다.",
   "summary_source": "haiku",
-  "checked_at": "2026-12-14"
+  "checked_at": "2026-12-15"
  }
 ]
