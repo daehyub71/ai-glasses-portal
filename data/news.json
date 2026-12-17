@@ -1,5 +1,29 @@
 [
  {
+  "id": "news-17c03c1222",
+  "title": "스마트글라스 시대(上), 기술의 진화와 새로운 권리 [기고]",
+  "publisher": "IT조선",
+  "published_at": "2026-12-17",
+  "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003287",
+  "product_ids": [],
+  "origin": "rss",
+  "summary": "스마트글라스 기술이 진화하면서 시각장애인의 길 안내 필요성과 주변인의 사생활 보호 요구가 충돌하는 새로운 권리 문제가 대두됐다.",
+  "summary_source": "gemini",
+  "checked_at": "2026-12-18"
+ },
+ {
+  "id": "news-eb657c83a0",
+  "title": "스마트글라스 시대(下), 이동의 자유와 지도 주권 [기고]",
+  "publisher": "IT조선",
+  "published_at": "2026-12-17",
+  "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003288",
+  "product_ids": [],
+  "origin": "rss",
+  "summary": "스마트글라스와 GPS의 한계를 보완해 휠체어 이용자가 턱이나 승강기 고장을 피해 이동하려면 고정밀 공간정보를 담은 지도가 필요하다.",
+  "summary_source": "gemini",
+  "checked_at": "2026-12-18"
+ },
+ {
   "id": "news-b80ce3da42",
   "title": "'지금 주문해도 내년 5월'…삼성·젠틀몬스터 'AI 안경' 초기 흥행",
   "publisher": "전자신문 IT",
@@ -11,7 +35,7 @@
   "origin": "rss",
   "summary": "삼성전자·구글·젠틀몬스터의 AI 스마트안경 인텔리전트 아이웨어가 출시 일주일 만에 16종 중 4종이 품절되며 추가 발주가 진행 중이다.",
   "summary_source": "gemini",
-  "checked_at": "2026-12-17"
+  "checked_at": "2026-12-18"
  },
  {
   "id": "news-0a492db41d",
@@ -73,7 +97,7 @@
   "origin": "rss",
   "summary": "AI 안경 인텔리전트 아이웨어에 카카오톡과 티맵이 탑재되어 음성 답장과 길 안내가 가능해진다.",
   "summary_source": "gemini",
-  "checked_at": "2026-12-17"
+  "checked_at": "2026-12-18"
  },
  {
   "id": "news-c94f4404a3",
@@ -113,6 +137,6 @@
   "origin": "rss",
   "summary": "삼성·젠틀몬스터·구글의 AI 스마트 안경을 직접 써본 체험기로, 외국인 통역과 미술 작품 해설 등 일상 활용 가능성을 다룬다.",
   "summary_source": "haiku",
-  "checked_at": "2026-12-17"
+  "checked_at": "2026-12-18"
  }
 ]
