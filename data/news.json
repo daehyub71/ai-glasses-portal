@@ -11,7 +11,7 @@
   "origin": "rss",
   "summary": "개인정보보호위원회가 구글·메타·삼성전자 등과 간담회를 열고 AI 안경의 촬영·녹음 표시 기능 탑재와 무력화 방지를 권고하는 안내서를 공개했다.",
   "summary_source": "gemini",
-  "checked_at": "2026-12-20"
+  "checked_at": "2026-12-21"
  },
  {
   "id": "news-17c03c1222",
@@ -111,7 +111,7 @@
   "origin": "rss",
   "summary": "AI 안경 인텔리전트 아이웨어에 카카오톡과 티맵이 탑재되어 음성 답장과 길 안내가 가능해진다.",
   "summary_source": "gemini",
-  "checked_at": "2026-12-20"
+  "checked_at": "2026-12-21"
  },
  {
   "id": "news-c94f4404a3",
@@ -151,6 +151,6 @@
   "origin": "rss",
   "summary": "삼성·젠틀몬스터·구글의 AI 스마트 안경을 직접 써본 체험기로, 외국인 통역과 미술 작품 해설 등 일상 활용 가능성을 다룬다.",
   "summary_source": "haiku",
-  "checked_at": "2026-12-20"
+  "checked_at": "2026-12-21"
  }
 ]
