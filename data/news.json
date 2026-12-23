@@ -1,5 +1,17 @@
 [
  {
+  "id": "news-2618ebc105",
+  "title": "글로벌테크놀로지, 車 스마트글래스용 초소형 패키지 개발",
+  "publisher": "디일렉",
+  "published_at": "2026-12-23",
+  "url": "https://www.thelec.kr/news/articleView.html?idxno=67293",
+  "product_ids": [],
+  "origin": "rss",
+  "summary": "글로벌테크놀로지가 광원과 구동 집적회로를 결합해 투명도 약 70%를 확보한 차량 스마트글래스용 초소형 패키지 0504 개발 완료 단계에 들어갔다.",
+  "summary_source": "gemini",
+  "checked_at": "2026-12-24"
+ },
+ {
   "id": "news-258a53765f",
   "title": "카카오·티맵, 안경 속으로…K테크 'AI 글라스 생태계' 넓힌다",
   "publisher": "한국경제 IT",
@@ -137,7 +149,7 @@
   "origin": "rss",
   "summary": "AI 안경 인텔리전트 아이웨어에 카카오톡과 티맵이 탑재되어 음성 답장과 길 안내가 가능해진다.",
   "summary_source": "gemini",
-  "checked_at": "2026-12-23"
+  "checked_at": "2026-12-24"
  },
  {
   "id": "news-c94f4404a3",
