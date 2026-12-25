@@ -1,5 +1,29 @@
 [
  {
+  "id": "news-6a4486441b",
+  "title": "네덜란드 법원 “메타 스마트안경 팔지 마라”…사생활 침해 판단",
+  "publisher": "전자신문 IT",
+  "published_at": "2026-12-25",
+  "url": "https://www.etnews.com/20261225000028",
+  "product_ids": [],
+  "origin": "rss",
+  "summary": "네덜란드 법원은 사생활 침해 우려를 이유로 메타 스마트안경의 즉각 판매 중단과 촬영 영상의 AI 훈련 사용을 금지했다.",
+  "summary_source": "gemini",
+  "checked_at": "2026-12-26"
+ },
+ {
+  "id": "news-bc1b4df2fb",
+  "title": "눈 맞췄을 뿐인데 AI가 분석중…메타 AI 안경에 제동 건 법원",
+  "publisher": "이데일리",
+  "published_at": "2026-12-25",
+  "url": "https://www.edaily.co.kr/News/Read?newsId=01659686645682128",
+  "product_ids": [],
+  "origin": "rss",
+  "summary": "일반 안경과 구별이 어려워 일상에서 얼굴과 목소리가 분석될 수 있는 메타 AI 안경이 개인정보 침해 논란으로 법원의 제동을 받았다.",
+  "summary_source": "gemini",
+  "checked_at": "2026-12-26"
+ },
+ {
   "id": "news-2618ebc105",
   "title": "글로벌테크놀로지, 車 스마트글래스용 초소형 패키지 개발",
   "publisher": "디일렉",
@@ -9,7 +33,7 @@
   "origin": "rss",
   "summary": "글로벌테크놀로지가 광원과 구동 집적회로를 결합해 투명도 약 70%를 확보한 차량 스마트글래스용 초소형 패키지 0504 개발 완료 단계에 들어갔다.",
   "summary_source": "gemini",
-  "checked_at": "2026-12-25"
+  "checked_at": "2026-12-26"
  },
  {
   "id": "news-258a53765f",
@@ -149,7 +173,7 @@
   "origin": "rss",
   "summary": "AI 안경 인텔리전트 아이웨어에 카카오톡과 티맵이 탑재되어 음성 답장과 길 안내가 가능해진다.",
   "summary_source": "gemini",
-  "checked_at": "2026-12-25"
+  "checked_at": "2026-12-26"
  },
  {
   "id": "news-c94f4404a3",
