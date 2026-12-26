@@ -1,11 +1,11 @@
 {
  "source": "네이버 검색어 트렌드 (NAVER API HUB)",
  "source_url": "https://datalab.naver.com/keyword/trendSearch.naver",
- "checked": "2026-12-20",
+ "checked": "2026-12-26",
  "unit": "week",
  "start": "2025-12-22",
- "end": "2026-12-20",
- "last_period_partial": false,
+ "end": "2026-12-26",
+ "last_period_partial": true,
  "note": "기간 안 최댓값을 100으로 둔 상대 지수. 실제 검색 횟수가 아니다.",
  "series": [
   {
@@ -226,7 +226,11 @@
     },
     {
      "period": "2026-12-14",
-     "ratio": 9.8422
+     "ratio": 11.5132
+    },
+    {
+     "period": "2026-12-21",
+     "ratio": 6.6402
     }
    ],
    "sparse": false
@@ -448,7 +452,11 @@
     },
     {
      "period": "2026-12-14",
-     "ratio": 11.9385
+     "ratio": 13.7547
+    },
+    {
+     "period": "2026-12-21",
+     "ratio": 5.979
     }
    ],
    "sparse": false
@@ -669,7 +677,11 @@
     },
     {
      "period": "2026-12-14",
-     "ratio": 0.3648
+     "ratio": 0.4376
+    },
+    {
+     "period": "2026-12-21",
+     "ratio": 0.2852
     }
    ],
    "sparse": false
@@ -889,7 +901,11 @@
     },
     {
      "period": "2026-12-14",
-     "ratio": 0.0741
+     "ratio": 0.0822
+    },
+    {
+     "period": "2026-12-21",
+     "ratio": 0.05
     }
    ],
    "sparse": false
@@ -1108,7 +1124,11 @@
     },
     {
      "period": "2026-12-14",
-     "ratio": 0.0652
+     "ratio": 0.0733
+    },
+    {
+     "period": "2026-12-21",
+     "ratio": 0.0348
     }
    ],
    "sparse": false
@@ -1131,7 +1151,7 @@
     },
     {
      "period": "2026-12-14",
-     "ratio": 0.001
+     "ratio": 0.0021
     }
    ],
    "sparse": true
@@ -1352,7 +1372,11 @@
     },
     {
      "period": "2026-12-14",
-     "ratio": 0.5756
+     "ratio": 0.6781
+    },
+    {
+     "period": "2026-12-21",
+     "ratio": 0.458
     }
    ],
    "sparse": false
@@ -1391,6 +1415,10 @@
     },
     {
      "period": "2026-12-14",
+     "ratio": 0.0031
+    },
+    {
+     "period": "2026-12-21",
      "ratio": 0.0019
     }
    ],
@@ -1612,7 +1640,11 @@
     },
     {
      "period": "2026-12-14",
-     "ratio": 0.6296
+     "ratio": 0.7426
+    },
+    {
+     "period": "2026-12-21",
+     "ratio": 0.7849
     }
    ],
    "sparse": false
