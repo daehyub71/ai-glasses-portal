@@ -1,5 +1,29 @@
 [
  {
+  "id": "news-96eec67814",
+  "title": "\"옆 사람이 AI 안경 쓰면 불편\"…영국인 60% \"거부감\"[모닝폰]",
+  "publisher": "이데일리",
+  "published_at": "2026-12-28",
+  "url": "https://www.edaily.co.kr/News/Read?newsId=01797446645683112",
+  "product_ids": [],
+  "origin": "rss",
+  "summary": "영국 성인 60%는 몰래 촬영될 우려 등으로 주변 사람의 AI 스마트 안경 사용을 불편하게 여기는 것으로 나타났다.",
+  "summary_source": "gemini",
+  "checked_at": "2026-12-28"
+ },
+ {
+  "id": "news-1478ebb358",
+  "title": "메타 AI 안경 만드는 에실로룩소티카, 북미 안경업체 인수",
+  "publisher": "ZDNet Korea",
+  "published_at": "2026-12-27",
+  "url": "https://zdnet.co.kr/view/?no=20261225112121",
+  "product_ids": [],
+  "origin": "rss",
+  "summary": "메타 AI 안경 제조사인 에실로룩소티카가 북미 소매사업 확대를 위해 약 500개 매장을 운영하는 뉴룩비전그룹을 인수하기로 했다.",
+  "summary_source": "gemini",
+  "checked_at": "2026-12-28"
+ },
+ {
   "id": "news-6a4486441b",
   "title": "네덜란드 법원 “메타 스마트안경 팔지 마라”…사생활 침해 판단",
   "publisher": "전자신문 IT",
@@ -9,7 +33,7 @@
   "origin": "rss",
   "summary": "네덜란드 법원은 사생활 침해 우려를 이유로 메타 스마트안경의 즉각 판매 중단과 촬영 영상의 AI 훈련 사용을 금지했다.",
   "summary_source": "gemini",
-  "checked_at": "2026-12-27"
+  "checked_at": "2026-12-28"
  },
  {
   "id": "news-bc1b4df2fb",
@@ -33,7 +57,7 @@
   "origin": "rss",
   "summary": "글로벌테크놀로지가 광원과 구동 집적회로를 결합해 투명도 약 70%를 확보한 차량 스마트글래스용 초소형 패키지 0504 개발 완료 단계에 들어갔다.",
   "summary_source": "gemini",
-  "checked_at": "2026-12-27"
+  "checked_at": "2026-12-28"
  },
  {
   "id": "news-258a53765f",
@@ -173,7 +197,7 @@
   "origin": "rss",
   "summary": "AI 안경 인텔리전트 아이웨어에 카카오톡과 티맵이 탑재되어 음성 답장과 길 안내가 가능해진다.",
   "summary_source": "gemini",
-  "checked_at": "2026-12-27"
+  "checked_at": "2026-12-28"
  },
  {
   "id": "news-c94f4404a3",
