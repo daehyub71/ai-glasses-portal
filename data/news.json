@@ -1,5 +1,17 @@
 [
  {
+  "id": "news-11b99506a0",
+  "title": "[카드뉴스] 네덜란드가 스마트안경을 못 팔게 했어요",
+  "publisher": "ZDNet Korea",
+  "published_at": "2026-12-29",
+  "url": "https://zdnet.co.kr/view/?no=20261229094311",
+  "product_ids": [],
+  "origin": "rss",
+  "summary": "네덜란드 법원이 몰래 촬영 및 무단 수집 우려로 메타의 스마트안경 판매를 중단 명령했으며 메타는 항소를 준비하고 있다.",
+  "summary_source": "gemini",
+  "checked_at": "2026-12-30"
+ },
+ {
   "id": "news-96eec67814",
   "title": "\"옆 사람이 AI 안경 쓰면 불편\"…영국인 60% \"거부감\"[모닝폰]",
   "publisher": "이데일리",
