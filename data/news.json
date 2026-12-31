@@ -1,5 +1,19 @@
 [
  {
+  "id": "news-5f9cb218f6",
+  "title": "[테크 2027] AI 안경 시장 판 커진다…메타 수성·삼성 추격·애플 출격",
+  "publisher": "IT조선",
+  "published_at": "2027-01-01",
+  "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003862",
+  "product_ids": [
+   "samsung-gentle-monster"
+  ],
+  "origin": "rss",
+  "summary": "올해 글로벌 AI 안경 출하량이 2000만대로 전망되는 가운데 메타와 삼성전자·구글·애플 간 경쟁이 본격화되고 있다.",
+  "summary_source": "gemini",
+  "checked_at": "2027-01-01"
+ },
+ {
   "id": "news-11b99506a0",
   "title": "[카드뉴스] 네덜란드가 스마트안경을 못 팔게 했어요",
   "publisher": "ZDNet Korea",
